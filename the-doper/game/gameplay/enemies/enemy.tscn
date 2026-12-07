@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://dvgcim7f7dip"]
+
+[ext_resource type="Texture2D" uid="uid://de37rw11dqne2" path="res://assets/art/placeholderart/Enemy.png" id="1_4vldu"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ql73s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_4vldu")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ql73s"]
+size = Vector2(128, 384)
+
+[node name="Enemy" type="CharacterBody2D" unique_id=1700197730]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1862356541]
+sprite_frames = SubResource("SpriteFrames_ql73s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1131898340]
+shape = SubResource("RectangleShape2D_ql73s")
