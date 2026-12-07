@@ -1,8 +1,22 @@
 [gd_scene format=3 uid="uid://d2eph73b3d72m"]
 
 [ext_resource type="Texture2D" uid="uid://dau1x5phraiu3" path="res://assets/art/placeholderart/Player.png" id="1_ah3ur"]
-[ext_resource type="Script" uid="uid://bhlqg1k45a2ho" path="res://game/gameplay/player/player.gd" id="1_evxum"]
 [ext_resource type="Resource" uid="uid://cprbv0qh14klh" path="res://game/core/Inventory/player_inventory.tres" id="2_ekxp3"]
+
+[sub_resource type="GDScript" id="GDScript_jfacm"]
+script/source = "extends CharacterBody2D
+
+@export var inv: Inv 
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+"
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ql73s"]
 animations = [{
@@ -19,7 +33,7 @@ animations = [{
 size = Vector2(128, 384)
 
 [node name="Player" type="CharacterBody2D" unique_id=92431232]
-script = ExtResource("1_evxum")
+script = SubResource("GDScript_jfacm")
 inv = ExtResource("2_ekxp3")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=768285441]

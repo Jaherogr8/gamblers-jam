@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://dpjcxrtdcmiga"]
+
+[ext_resource type="Texture2D" uid="uid://de37rw11dqne2" path="res://assets/art/placeholderart/Enemy.png" id="1_5ne4r"]
+[ext_resource type="Script" uid="uid://b8xcb2fxt503r" path="res://game/levels/level_objects/fighter.gd" id="1_x4m2h"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ql73s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_5ne4r")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x4m2h"]
+size = Vector2(128, 384)
+
+[node name="Fighter" type="CharacterBody2D" unique_id=450108519]
+script = ExtResource("1_x4m2h")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=593068056]
+sprite_frames = SubResource("SpriteFrames_ql73s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1855383095]
+shape = SubResource("RectangleShape2D_x4m2h")
