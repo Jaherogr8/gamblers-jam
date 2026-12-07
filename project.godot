@@ -24,6 +24,11 @@ GameManager="*uid://5v0bxcu0k5aj"
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
+[layer_names]
+
+2d_physics/layer_1="World"
+2d_physics/layer_2="Players"
+
 [physics]
 
 3d/physics_engine="Jolt Physics"
