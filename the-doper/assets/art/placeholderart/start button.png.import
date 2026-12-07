@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://de37rw11dqne2"
-path="res://.godot/imported/Enemy.png-cbd581872e9e2ad1d4ffc3f5a95716f3.ctex"
+uid="uid://cvsyta6dbs855"
+path="res://.godot/imported/start button.png-3f2e2231f851af92957061c4769554bd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://shared/assets/placeholderart/Enemy.png"
-dest_files=["res://.godot/imported/Enemy.png-cbd581872e9e2ad1d4ffc3f5a95716f3.ctex"]
+source_file="res://assets/art/placeholderart/start button.png"
+dest_files=["res://.godot/imported/start button.png-3f2e2231f851af92957061c4769554bd.ctex"]
 
 [params]
 

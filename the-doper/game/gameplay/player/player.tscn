@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://d2eph73b3d72m"]
 
-[ext_resource type="Texture2D" uid="uid://dau1x5phraiu3" path="res://shared/sprites/placeholderart/Player.png" id="1_ah3ur"]
+[ext_resource type="Texture2D" uid="uid://dau1x5phraiu3" path="res://assets/art/placeholderart/Player.png" id="1_ah3ur"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ql73s"]
 animations = [{
