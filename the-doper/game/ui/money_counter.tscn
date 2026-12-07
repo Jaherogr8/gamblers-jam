@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dxt5lgrefn2l"]
+
+[ext_resource type="Script" uid="uid://drxim6661ojif" path="res://game/ui/money_counter.gd" id="1_dfqk4"]
+
+[node name="Money_counter" type="Node2D" unique_id=1518760184]
+script = ExtResource("1_dfqk4")
+
+[node name="Root" type="Control" parent="." unique_id=609198756]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Money_counter" type="Label" parent="Root" unique_id=1422242703]
+layout_mode = 0
+offset_right = 146.0
+offset_bottom = 68.0

@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://dnlm2p82ubaii"]
+
+[ext_resource type="Script" uid="uid://bafk7wsr75l5j" path="res://game/gameplay/Level/blackmarket.gd" id="1_eoyji"]
+[ext_resource type="PackedScene" uid="uid://dxt5lgrefn2l" path="res://game/ui/money_counter.tscn" id="2_ijro4"]
+
+[node name="Blackmarket" type="Control" unique_id=2010360582]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_right = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_eoyji")
+
+[node name="Shop_Layer" type="Control" parent="." unique_id=764710343]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Item_1" type="ColorRect" parent="Shop_Layer" unique_id=291659569]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 72.0
+offset_right = 168.0
+offset_bottom = 288.0
+
+[node name="Buy_1" type="Button" parent="Shop_Layer" unique_id=1988570576]
+layout_mode = 0
+offset_left = 204.0
+offset_top = 108.0
+offset_right = 718.0
+offset_bottom = 253.0
+text = "Buy 
+"
+
+[node name="HUD_Layer" type="CanvasLayer" parent="." unique_id=2053276252]
+
+[node name="HUD_Root" type="Control" parent="HUD_Layer" unique_id=450078927]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Money_counter" parent="HUD_Layer/HUD_Root" unique_id=1518760184 instance=ExtResource("2_ijro4")]
+position = Vector2(1034, 31)
+
+[connection signal="pressed" from="Shop_Layer/Buy_1" to="." method="_on_button_pressed"]
