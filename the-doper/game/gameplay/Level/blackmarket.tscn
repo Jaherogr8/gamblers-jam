@@ -2,6 +2,25 @@
 
 [ext_resource type="Script" uid="uid://bafk7wsr75l5j" path="res://game/gameplay/Level/blackmarket.gd" id="1_eoyji"]
 [ext_resource type="PackedScene" uid="uid://dxt5lgrefn2l" path="res://game/ui/money_counter.tscn" id="2_ijro4"]
+[ext_resource type="PackedScene" uid="uid://bgsu8yw8yq6gb" path="res://game/core/Inventory/inventory_ui.tscn" id="3_otibs"]
+
+[sub_resource type="GDScript" id="GDScript_ijro4"]
+script/source = "extends Button
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+
+
+func _on_pressed() -> void:
+	get_tree().change_scene_to_file(\"res://game/gameplay/Level/home_screen.tscn\")
+"
 
 [node name="Blackmarket" type="Control" unique_id=2010360582]
 layout_mode = 3
@@ -44,6 +63,24 @@ offset_right = 40.0
 offset_bottom = 40.0
 
 [node name="Money_counter" parent="HUD_Layer/HUD_Root" unique_id=1518760184 instance=ExtResource("2_ijro4")]
-position = Vector2(1034, 31)
+position = Vector2(12, 597)
+
+[node name="HUD_Root2" type="Control" parent="HUD_Layer" unique_id=1730495023]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="back_button" type="Button" parent="HUD_Layer/HUD_Root2" unique_id=559972466]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+text = "Back
+"
+script = SubResource("GDScript_ijro4")
+
+[node name="Inventory_UI" parent="." unique_id=1684626147 instance=ExtResource("3_otibs")]
+layout_mode = 1
 
 [connection signal="pressed" from="Shop_Layer/Buy_1" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="HUD_Layer/HUD_Root2/back_button" to="HUD_Layer/HUD_Root2/back_button" method="_on_pressed"]

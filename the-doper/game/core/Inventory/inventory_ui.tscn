@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bgsu8yw8yq6gb"]
+
+[ext_resource type="Script" uid="uid://cy6bm0qjdsxh" path="res://game/core/Inventory/Inv_UI.gd" id="1_6ldva"]
+
+[node name="Inventory_UI" type="Control" unique_id=1684626147]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_6ldva")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1791453153]
+layout_mode = 0
+offset_left = 852.0
+offset_right = 1152.0
+offset_bottom = 600.0
+color = Color(1, 0.2627451, 1, 1)

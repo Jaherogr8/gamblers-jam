@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://d2eph73b3d72m"]
 
 [ext_resource type="Texture2D" uid="uid://dau1x5phraiu3" path="res://assets/art/placeholderart/Player.png" id="1_ah3ur"]
+[ext_resource type="Script" uid="uid://bhlqg1k45a2ho" path="res://game/gameplay/player/player.gd" id="1_evxum"]
+[ext_resource type="Resource" uid="uid://cprbv0qh14klh" path="res://game/core/Inventory/player_inventory.tres" id="2_ekxp3"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ql73s"]
 animations = [{
@@ -17,9 +19,13 @@ animations = [{
 size = Vector2(128, 384)
 
 [node name="Player" type="CharacterBody2D" unique_id=92431232]
+script = ExtResource("1_evxum")
+inv = ExtResource("2_ekxp3")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=768285441]
 sprite_frames = SubResource("SpriteFrames_ql73s")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1723974983]
 shape = SubResource("RectangleShape2D_ql73s")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=70801779]

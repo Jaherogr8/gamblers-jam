@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="InvItem" format=3 uid="uid://dnqpiod2868sh"]
+
+[ext_resource type="Script" uid="uid://ctjqmgl0yaonj" path="res://game/core/Inventory/inventory_item.gd" id="1_uualf"]
+[ext_resource type="Texture2D" uid="uid://llak21j8vruj" path="res://assets/art/placeholderart/flask-basis-full/Flask_Empty.png" id="2_tu3vc"]
+
+[resource]
+script = ExtResource("1_uualf")
+name = "emptyFlask"
+texture = ExtResource("2_tu3vc")
+metadata/_custom_type_script = "uid://ctjqmgl0yaonj"
