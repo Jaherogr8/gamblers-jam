@@ -65,6 +65,11 @@ offset_bottom = 40.0
 [node name="Money_counter" parent="HUD_Layer/HUD_Root" unique_id=1518760184 instance=ExtResource("2_ijro4")]
 position = Vector2(12, 597)
 
+[node name="Inventory_UI" parent="HUD_Layer/HUD_Root" unique_id=1684626147 instance=ExtResource("3_otibs")]
+layout_mode = 1
+offset_left = 2.0
+offset_right = 2.0
+
 [node name="HUD_Root2" type="Control" parent="HUD_Layer" unique_id=1730495023]
 layout_mode = 3
 anchors_preset = 0
@@ -78,9 +83,6 @@ offset_bottom = 8.0
 text = "Back
 "
 script = SubResource("GDScript_ijro4")
-
-[node name="Inventory_UI" parent="." unique_id=1684626147 instance=ExtResource("3_otibs")]
-layout_mode = 1
 
 [connection signal="pressed" from="Shop_Layer/Buy_1" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="HUD_Layer/HUD_Root2/back_button" to="HUD_Layer/HUD_Root2/back_button" method="_on_pressed"]
