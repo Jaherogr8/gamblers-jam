@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://uvt7qu4w3vsk"]
 
-[ext_resource type="PackedScene" uid="uid://bcjj8r0m1vqi1" path="res://game/ui/start_menu.tscn" id="1_vmxud"]
+[ext_resource type="PackedScene" uid="uid://bcjj8r0m1vqi1" path="res://ui/start_menu.tscn" id="1_jb1b2"]
 
 [node name="MainScene" type="Node" unique_id=762124681]
 
@@ -25,7 +25,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="StartMenu" parent="HudLayer/HudRoot" unique_id=1556826220 instance=ExtResource("1_vmxud")]
+[node name="StartMenu" parent="HudLayer/HudRoot" unique_id=1556826220 instance=ExtResource("1_jb1b2")]
 layout_mode = 1
 
 [node name="PauseLayer" type="CanvasLayer" parent="." unique_id=1166525872]
