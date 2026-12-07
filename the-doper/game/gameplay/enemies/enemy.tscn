@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dvgcim7f7dip"]
 
-[ext_resource type="Texture2D" uid="uid://de37rw11dqne2" path="res://shared/sprites/placeholderart/Enemy.png" id="1_4vldu"]
+[ext_resource type="Texture2D" uid="uid://de37rw11dqne2" path="res://assets/art/placeholderart/Enemy.png" id="1_4vldu"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ql73s"]
 animations = [{

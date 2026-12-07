@@ -1,4 +1,6 @@
-extends TextureButton
+extends Control
+
+var buy_value : int =20
 
 
 # Called when the node enters the scene tree for the first time.
@@ -11,5 +13,5 @@ func _process(delta: float) -> void:
 	pass
 
 
-func _on_pressed() -> void:
-	get_tree().quit()
+func _on_button_pressed() -> void:
+	GameManager.player_money -= buy_value
