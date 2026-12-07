@@ -2,8 +2,8 @@
 
 [ext_resource type="Texture2D" uid="uid://cvsyta6dbs855" path="res://assets/art/placeholderart/start button.png" id="1_oaap6"]
 [ext_resource type="Texture2D" uid="uid://do4xl3o52vpxi" path="res://assets/art/placeholderart/quitt button.png" id="2_01t5x"]
+[ext_resource type="Script" uid="uid://mtcy6jhrq7x8" path="res://game/ui/start_game_button.gd" id="2_3p6ku"]
 [ext_resource type="Script" uid="uid://b6woihb4k60ml" path="res://game/ui/quit_game_button.gd" id="3_bsgeh"]
-[ext_resource type="Script" uid="uid://digbdsdi3ud44" path="res://game/ui/blackmarket_button.gd" id="4_3p6ku"]
 
 [node name="StartMenu" type="Control" unique_id=1556826220]
 layout_mode = 3
@@ -16,11 +16,12 @@ grow_vertical = 2
 [node name="StartGameButton" type="TextureButton" parent="." unique_id=1505924929]
 unique_name_in_owner = true
 layout_mode = 0
-offset_left = 748.0
-offset_top = 153.0
-offset_right = 1899.0
-offset_bottom = 253.0
+offset_left = 757.0
+offset_top = 246.0
+offset_right = 1908.0
+offset_bottom = 346.0
 texture_normal = ExtResource("1_oaap6")
+script = ExtResource("2_3p6ku")
 
 [node name="SettingsButton" type="MenuButton" parent="." unique_id=2101819431]
 unique_name_in_owner = true
@@ -41,14 +42,5 @@ offset_bottom = 449.0
 texture_normal = ExtResource("2_01t5x")
 script = ExtResource("3_bsgeh")
 
-[node name="Blackmarket" type="Button" parent="." unique_id=371427105]
-layout_mode = 0
-offset_left = 756.0
-offset_top = 255.0
-offset_right = 1148.0
-offset_bottom = 343.0
-text = "Blackmarket"
-script = ExtResource("4_3p6ku")
-
+[connection signal="pressed" from="StartGameButton" to="StartGameButton" method="_on_pressed"]
 [connection signal="pressed" from="QuitGameButton" to="QuitGameButton" method="_on_pressed"]
-[connection signal="pressed" from="Blackmarket" to="Blackmarket" method="_on_pressed"]

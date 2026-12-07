@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://d2b2kqi35elss"]
+
+[ext_resource type="Script" uid="uid://bpsf4y54gf6ev" path="res://game/gameplay/Level/labour_button.gd" id="1_aoycn"]
+[ext_resource type="Script" uid="uid://digbdsdi3ud44" path="res://game/ui/blackmarket_button.gd" id="2_l7uhf"]
+[ext_resource type="Script" uid="uid://dd0qvks41fjod" path="res://game/gameplay/Level/fight_in_ring_button.gd" id="3_l7uhf"]
+
+[node name="Home_screen" type="Control" unique_id=1934370782]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="Labarotory_Button" type="Button" parent="." unique_id=1997287398]
+layout_mode = 0
+offset_left = 768.0
+offset_top = 556.0
+offset_right = 1152.0
+offset_bottom = 644.0
+text = "Labarotoy"
+script = ExtResource("1_aoycn")
+
+[node name="Blackmarket_Button" type="Button" parent="." unique_id=2075690255]
+layout_mode = 0
+offset_top = 556.0
+offset_right = 384.0
+offset_bottom = 644.0
+text = "Blackmarket"
+script = ExtResource("2_l7uhf")
+
+[node name="Fight_in_Ring_Button" type="Button" parent="." unique_id=1186195315]
+layout_mode = 0
+offset_left = 384.0
+offset_top = 556.0
+offset_right = 768.0
+offset_bottom = 644.0
+text = "Fight in Ring"
+script = ExtResource("3_l7uhf")
+
+[connection signal="pressed" from="Labarotory_Button" to="Labarotory_Button" method="_on_pressed"]
+[connection signal="pressed" from="Blackmarket_Button" to="Blackmarket_Button" method="_on_pressed"]
+[connection signal="pressed" from="Fight_in_Ring_Button" to="Fight_in_Ring_Button" method="_on_pressed"]

@@ -10,3 +10,6 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	money_counter.text=str(GameManager.player_money)
+
+
+# greift auf die globale variable player_money zu und verändert sie um den Preis des Items
