@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bcjj8r0m1vqi1"]
 
-[ext_resource type="Texture2D" uid="uid://cvsyta6dbs855" path="res://shared/sprites/placeholderart/start button.png" id="1_oaap6"]
-[ext_resource type="Texture2D" path="res://shared/sprites/placeholderart/quitt button.png" id="2_01t5x"]
+[ext_resource type="Texture2D" uid="uid://cvsyta6dbs855" path="res://shared/assets/placeholderart/start button.png" id="1_oaap6"]
+[ext_resource type="Texture2D" uid="uid://do4xl3o52vpxi" path="res://shared/assets/placeholderart/quitt button.png" id="2_01t5x"]
 [ext_resource type="Script" uid="uid://b6woihb4k60ml" path="res://ui/quit_game_button.gd" id="3_bsgeh"]
 
 [node name="StartMenu" type="Control" unique_id=1556826220]

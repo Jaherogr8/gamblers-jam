@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cvsyta6dbs855"
-path="res://.godot/imported/start button.png-7b0bebca3b15877793f43928c0ffcc7d.ctex"
+path="res://.godot/imported/start button.png-e8290f45715c1d13e81765e724ab030d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://shared/sprites/placeholderart/start button.png"
-dest_files=["res://.godot/imported/start button.png-7b0bebca3b15877793f43928c0ffcc7d.ctex"]
+source_file="res://shared/assets/placeholderart/start button.png"
+dest_files=["res://.godot/imported/start button.png-e8290f45715c1d13e81765e724ab030d.ctex"]
 
 [params]
 
