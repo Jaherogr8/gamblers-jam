@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://bygsnifelm4ay"]
+
+[ext_resource type="Script" uid="uid://d218xjv0bd2qe" path="res://game/core/Inventory/inv_ui_slot.gd" id="1_3nkh6"]
+[ext_resource type="Script" uid="uid://beyhrabokkbi6" path="res://game/core/Inventory/item_display.gd" id="2_fch0k"]
+
+[node name="Slot" type="Panel" unique_id=7599683]
+custom_minimum_size = Vector2(300, 120)
+offset_right = 300.0
+offset_bottom = 120.0
+script = ExtResource("1_3nkh6")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=269170478]
+layout_mode = 0
+offset_right = 300.0
+offset_bottom = 120.0
+color = Color(0.15294118, 0.48235294, 0, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1923407350]
+custom_minimum_size = Vector2(300, 120)
+layout_mode = 0
+offset_right = 300.0
+offset_bottom = 120.0
+
+[node name="Panel" type="Panel" parent="CenterContainer" unique_id=378353060]
+layout_mode = 2
+
+[node name="ItemDisplay" type="Sprite2D" parent="CenterContainer/Panel" unique_id=738463181]
+script = ExtResource("2_fch0k")

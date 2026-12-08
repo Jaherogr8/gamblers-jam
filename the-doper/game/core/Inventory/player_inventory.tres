@@ -6,5 +6,5 @@
 
 [resource]
 script = ExtResource("3_lb88k")
-item = Array[ExtResource("1_bpl5l")]([ExtResource("2_yrgm8"), ExtResource("2_yrgm8"), ExtResource("2_yrgm8"), ExtResource("2_yrgm8"), null])
+item = Array[ExtResource("1_bpl5l")]([null, null, ExtResource("2_yrgm8"), null, null])
 metadata/_custom_type_script = "uid://b8b4b236sf3c0"
