@@ -16,8 +16,9 @@ func _process(delta: float) -> void:
 
 func _on_button_pressed() -> void:
 	
-	if GameManager.player_money>buy_value:
-		GameManager.player_money -= buy_value
+	if GameManager.player_money>item.price:
+		GameManager.player_money -= item.price
 		inv.insert(item)
+
 	else:
 		print("nicht genügend dinare"+"  scheis kapitalismus")
