@@ -5,14 +5,6 @@
 
 [node name="MainScene" type="Node" unique_id=762124681]
 
-[node name="Active" type="Node2D" parent="." unique_id=636050066]
-
-[node name="LevelRoot" type="Node2D" parent="Active" unique_id=320839715]
-
-[node name="EntityRoot" type="Node2D" parent="Active" unique_id=48929865]
-
-[node name="EffectRoot" type="Node2D" parent="Active" unique_id=918073672]
-
 [node name="HudLayer" type="CanvasLayer" parent="." unique_id=1655574117]
 process_mode = 1
 layer = 10
@@ -31,36 +23,3 @@ layout_mode = 1
 
 [node name="Money_counter" parent="HudLayer/HudRoot" unique_id=1518760184 instance=ExtResource("2_17x1q")]
 position = Vector2(1034, 31)
-
-[node name="PauseLayer" type="CanvasLayer" parent="." unique_id=1166525872]
-process_mode = 2
-layer = 20
-
-[node name="PauseRoot" type="Control" parent="PauseLayer" unique_id=555908987]
-layout_mode = 3
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-mouse_filter = 2
-
-[node name="TransistionlayerLayer" type="CanvasLayer" parent="." unique_id=144035623]
-process_mode = 3
-layer = 100
-
-[node name="TransitionRoot" type="Control" parent="TransistionlayerLayer" unique_id=580979973]
-layout_mode = 3
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-mouse_filter = 2
-
-[node name="DebugLayer" type="CanvasLayer" parent="." unique_id=640352848]
-process_mode = 3
-layer = 128
-
-[node name="DebugRoot" type="Control" parent="DebugLayer" unique_id=2089401750]
-layout_mode = 3
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-mouse_filter = 2
