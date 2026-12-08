@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bgsu8yw8yq6gb"]
 
 [ext_resource type="Script" uid="uid://cy6bm0qjdsxh" path="res://game/core/Inventory/Inv_UI.gd" id="1_6ldva"]
+[ext_resource type="Texture2D" uid="uid://c8ckqcips238n" path="res://assets/art/UI/Inventory.HUD.png" id="2_ke1fm"]
 [ext_resource type="PackedScene" uid="uid://bygsnifelm4ay" path="res://game/core/Inventory/Inv_UI_Slot.tscn" id="2_n7gpa"]
 
 [node name="Inventory_UI" type="Control" unique_id=1684626147]
@@ -22,12 +23,13 @@ offset_left = -7.0
 offset_top = 7.0
 offset_right = 293.0
 offset_bottom = 627.0
+texture = ExtResource("2_ke1fm")
 
 [node name="GridContainer" type="GridContainer" parent="Inv_bg" unique_id=1315726751]
 layout_mode = 0
-offset_left = -4.0
+offset_left = 29.0
 offset_top = -2.0
-offset_right = 296.0
+offset_right = 280.0
 offset_bottom = 614.0
 
 [node name="Slot" parent="Inv_bg/GridContainer" unique_id=7599683 instance=ExtResource("2_n7gpa")]
