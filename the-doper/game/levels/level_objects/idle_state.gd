@@ -1,0 +1,7 @@
+extends State
+@export var move_state: State
+func enter_state()-> void:
+	fighter.velocity.x = 0
+func physics_update(_delta: float)-> void:
+	if fighter.direction != 0:
+		switch_state.emit(move_state)

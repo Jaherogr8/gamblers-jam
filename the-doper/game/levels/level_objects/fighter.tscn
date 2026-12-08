@@ -2,6 +2,10 @@
 
 [ext_resource type="Texture2D" uid="uid://de37rw11dqne2" path="res://assets/art/placeholderart/Enemy.png" id="1_5ne4r"]
 [ext_resource type="Script" uid="uid://b8xcb2fxt503r" path="res://game/levels/level_objects/fighter.gd" id="1_x4m2h"]
+[ext_resource type="Script" uid="uid://blyv0ypycpasu" path="res://game/statemachine/state_machine.gd" id="3_j4xul"]
+[ext_resource type="Script" uid="uid://iqf2xmscedal" path="res://game/levels/level_objects/idle_state.gd" id="4_8rju2"]
+[ext_resource type="Script" uid="uid://3ek2c48wqgtb" path="res://game/statemachine/state.gd" id="4_iu7wv"]
+[ext_resource type="Script" uid="uid://cg4d8miwgxtor" path="res://game/levels/level_objects/move_state.gd" id="5_8rju2"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ql73s"]
 animations = [{
@@ -27,3 +31,33 @@ sprite_frames = SubResource("SpriteFrames_ql73s")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1855383095]
 scale = Vector2(2.667, 2)
 shape = SubResource("RectangleShape2D_x4m2h")
+
+[node name="StateMachine" type="Node" parent="." unique_id=1080876092 node_paths=PackedStringArray("initial_state")]
+script = ExtResource("3_j4xul")
+initial_state = NodePath("Idle")
+metadata/_custom_type_script = "uid://blyv0ypycpasu"
+
+[node name="Idle" type="Node" parent="StateMachine" unique_id=21736157 node_paths=PackedStringArray("move_state")]
+script = ExtResource("4_8rju2")
+move_state = NodePath("../Move")
+metadata/_custom_type_script = "uid://3ek2c48wqgtb"
+
+[node name="Move" type="Node" parent="StateMachine" unique_id=361768268]
+script = ExtResource("5_8rju2")
+metadata/_custom_type_script = "uid://3ek2c48wqgtb"
+
+[node name="LightAttack" type="Node" parent="StateMachine" unique_id=1457393427]
+script = ExtResource("4_iu7wv")
+metadata/_custom_type_script = "uid://3ek2c48wqgtb"
+
+[node name="HeavyAttack" type="Node" parent="StateMachine" unique_id=679734505]
+script = ExtResource("4_iu7wv")
+metadata/_custom_type_script = "uid://3ek2c48wqgtb"
+
+[node name="HitStun" type="Node" parent="StateMachine" unique_id=543843778]
+script = ExtResource("4_iu7wv")
+metadata/_custom_type_script = "uid://3ek2c48wqgtb"
+
+[node name="State6" type="Node" parent="StateMachine" unique_id=1022703455]
+script = ExtResource("4_iu7wv")
+metadata/_custom_type_script = "uid://3ek2c48wqgtb"

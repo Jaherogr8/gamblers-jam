@@ -3,12 +3,14 @@
 [ext_resource type="PackedScene" uid="uid://c08e6ftq8b8c8" path="res://game/levels/level_objects/ground.tscn" id="1_hcl3i"]
 [ext_resource type="Script" uid="uid://cad0t8ewephwm" path="res://game/levels/prototypes/fight_arena.gd" id="1_lf6ao"]
 [ext_resource type="PackedScene" uid="uid://dpjcxrtdcmiga" path="res://game/levels/level_objects/fighter.tscn" id="2_3eqbe"]
+[ext_resource type="PackedScene" uid="uid://2o6h0t5ca2j5" path="res://game/gameplay/player/player_sprites.tscn" id="3_8ac38"]
 
 [node name="Fight Arena" type="Node2D" unique_id=960036179]
 script = ExtResource("1_lf6ao")
 fighter_scene = ExtResource("2_3eqbe")
+player_animations = ExtResource("3_8ac38")
 
 [node name="Ground" parent="." unique_id=1949351130 instance=ExtResource("1_hcl3i")]
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=460241509]
-zoom = Vector2(0.1, 0.1)
+zoom = Vector2(0.2, 0.2)
