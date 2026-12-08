@@ -2,20 +2,18 @@
 
 [ext_resource type="Script" uid="uid://d218xjv0bd2qe" path="res://game/core/Inventory/inv_ui_slot.gd" id="1_3nkh6"]
 [ext_resource type="Script" uid="uid://beyhrabokkbi6" path="res://game/core/Inventory/item_display.gd" id="2_fch0k"]
-[ext_resource type="Texture2D" uid="uid://bwdu3js8pj7kk" path="res://assets/art/UI/1slot.png" id="2_g7qrt"]
 
 [node name="Slot" type="Panel" unique_id=7599683]
-offset_left = -1.0
-offset_top = -1.0
-offset_right = 204.0
+custom_minimum_size = Vector2(300, 120)
+offset_right = 300.0
 offset_bottom = 120.0
 script = ExtResource("1_3nkh6")
 
-[node name="ColorRect" type="Sprite2D" parent="." unique_id=877862959]
-position = Vector2(1, 0)
-scale = Vector2(0.99509805, 1)
-texture = ExtResource("2_g7qrt")
-centered = false
+[node name="ColorRect" type="ColorRect" parent="." unique_id=269170478]
+layout_mode = 0
+offset_right = 300.0
+offset_bottom = 120.0
+color = Color(0.15294118, 0.48235294, 0, 1)
 
 [node name="CenterContainer" type="CenterContainer" parent="." unique_id=1923407350]
 custom_minimum_size = Vector2(300, 120)
