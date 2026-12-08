@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://bygsnifelm4ay"]
+
+[ext_resource type="Script" uid="uid://d218xjv0bd2qe" path="res://locations/black_market/inventory/inv_ui_slot.gd" id="1_3nkh6"]
+[ext_resource type="Texture2D" uid="uid://bi5wjs07sbb2b" path="res://locations/black_market/inventory/art/Inventory.HUD(1).png" id="2_g7qrt"]
+
+[sub_resource type="GDScript" id="GDScript_3nkh6"]
+script/source = "extends Sprite2D
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+"
+
+[sub_resource type="LabelSettings" id="LabelSettings_dy8oy"]
+
+[node name="Slot" type="Panel" unique_id=7599683]
+self_modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(175, 120)
+offset_right = 300.0
+offset_bottom = 120.0
+script = ExtResource("1_3nkh6")
+
+[node name="ColorRect" type="Sprite2D" parent="." unique_id=42248397]
+scale = Vector2(1.5392157, 1)
+texture = ExtResource("2_g7qrt")
+centered = false
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1923407350]
+custom_minimum_size = Vector2(100, 120)
+layout_mode = 0
+offset_right = 305.0
+offset_bottom = 120.0
+
+[node name="Panel" type="Panel" parent="CenterContainer" unique_id=378353060]
+layout_mode = 2
+
+[node name="ItemDisplay" type="Sprite2D" parent="CenterContainer/Panel" unique_id=738463181]
+script = SubResource("GDScript_3nkh6")
+
+[node name="Label" type="Label" parent="CenterContainer/Panel" unique_id=240826588]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 34.0
+offset_right = 155.0
+offset_bottom = 57.0
+text = "22"
+label_settings = SubResource("LabelSettings_dy8oy")
+horizontal_alignment = 2

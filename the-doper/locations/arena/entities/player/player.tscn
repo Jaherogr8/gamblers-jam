@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://d2eph73b3d72m"]
+
+[ext_resource type="Texture2D" uid="uid://dau1x5phraiu3" path="res://shared/placeholder_assets/Player.png" id="1_ah3ur"]
+[ext_resource type="Resource" uid="uid://cprbv0qh14klh" path="res://locations/black_market/inventory/player_inventory.tres" id="2_ekxp3"]
+
+[sub_resource type="GDScript" id="GDScript_jfacm"]
+script/source = "extends CharacterBody2D
+
+@export var inv: Inv 
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+"
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ql73s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_ah3ur")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ql73s"]
+size = Vector2(128, 384)
+
+[node name="Player" type="CharacterBody2D" unique_id=92431232]
+script = SubResource("GDScript_jfacm")
+inv = ExtResource("2_ekxp3")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=768285441]
+sprite_frames = SubResource("SpriteFrames_ql73s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1723974983]
+shape = SubResource("RectangleShape2D_ql73s")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=70801779]

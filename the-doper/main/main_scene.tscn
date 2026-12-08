@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://uvt7qu4w3vsk"]
+
+[ext_resource type="PackedScene" uid="uid://d2b2kqi35elss" path="res://locations/home/home_screen.tscn" id="1_8p0yu"]
+[ext_resource type="PackedScene" uid="uid://dxt5lgrefn2l" path="res://ui/money/money_counter.tscn" id="1_v6txm"]
+
+[node name="MainScene" type="Node" unique_id=762124681]
+
+[node name="HudLayer" type="CanvasLayer" parent="." unique_id=1655574117]
+process_mode = 1
+layer = 10
+
+[node name="HudRoot" type="Control" parent="HudLayer" unique_id=978113667]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Home_screen" parent="HudLayer/HudRoot" unique_id=1934370782 instance=ExtResource("1_8p0yu")]
+layout_mode = 0
+
+[node name="Money_counter" parent="HudLayer/HudRoot" unique_id=1518760184 instance=ExtResource("1_v6txm")]
+position = Vector2(1034, 31)
