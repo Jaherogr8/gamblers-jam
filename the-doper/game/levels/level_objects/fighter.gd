@@ -15,7 +15,7 @@ func _physics_process(_delta: float) -> void:
 func set_direction(move_direction: float)-> void:
 	direction = move_direction
 func set_heavy_attack()-> void:
-	print("haevy atttack")
+	print("heavy attack")
 func set_light_attack()-> void:
 	print("light attack")
 func set_block()-> void:
