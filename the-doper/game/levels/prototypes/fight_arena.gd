@@ -10,3 +10,4 @@ func _ready() -> void:
 	player_controller.setup(player_fighter)
 	var animated_sprite = player_animations.instantiate() as AnimatedSprite2D
 	player_fighter.add_child(animated_sprite)
+	player_fighter.setup(animated_sprite)
