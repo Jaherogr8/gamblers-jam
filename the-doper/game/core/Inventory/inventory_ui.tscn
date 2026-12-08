@@ -14,6 +14,28 @@ script = ExtResource("1_6ldva")
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1791453153]
 layout_mode = 0
 offset_left = 852.0
+offset_top = 21.0
 offset_right = 1152.0
-offset_bottom = 600.0
+offset_bottom = 621.0
 color = Color(1, 0.2627451, 1, 1)
+
+[node name="white" type="ColorRect" parent="." unique_id=645426690]
+layout_mode = 0
+offset_left = 852.0
+offset_top = 21.0
+offset_right = 1152.0
+offset_bottom = 141.0
+
+[node name="white2" type="ColorRect" parent="." unique_id=1450818153]
+layout_mode = 0
+offset_left = 852.0
+offset_top = 261.0
+offset_right = 1152.0
+offset_bottom = 381.0
+
+[node name="white3" type="ColorRect" parent="." unique_id=1425127203]
+layout_mode = 0
+offset_left = 852.0
+offset_top = 501.0
+offset_right = 1152.0
+offset_bottom = 621.0
