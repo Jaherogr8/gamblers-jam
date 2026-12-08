@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b1tey0brnkt2l"]
 
-[ext_resource type="Texture2D" uid="uid://llak21j8vruj" path="res://shared/placeholder_assets/flask-basis-full/Flask_Empty.png" id="1_dtx4v"]
-[ext_resource type="Resource" uid="uid://dnqpiod2868sh" path="res://locations/black_market/inventory/empty_flask.tres" id="2_7xb3m"]
+[ext_resource type="Resource" path="res://game/core/Inventory/Items/empty_flask.tres" id="1_m126o"]
+[ext_resource type="Texture2D" path="res://assets/art/placeholderart/flask-basis-full/Flask_Empty.png" id="2_m374t"]
 
 [sub_resource type="GDScript" id="GDScript_n0m3x"]
 script/source = "extends Node2D
@@ -21,7 +21,7 @@ func _process(delta: float) -> void:
 
 [node name="empty_flask" type="Node2D" unique_id=1466385920]
 script = SubResource("GDScript_n0m3x")
-item = ExtResource("2_7xb3m")
+item = ExtResource("1_m126o")
 
 [node name="Control" type="Control" parent="." unique_id=1541623407]
 layout_mode = 3
@@ -30,4 +30,4 @@ offset_right = 40.0
 offset_bottom = 40.0
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1418283260]
-texture = ExtResource("1_dtx4v")
+texture = ExtResource("2_m374t")
