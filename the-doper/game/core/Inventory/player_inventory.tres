@@ -1,10 +1,29 @@
 [gd_resource type="Resource" script_class="Inv" format=3 uid="uid://cprbv0qh14klh"]
 
-[ext_resource type="Script" uid="uid://ctjqmgl0yaonj" path="res://game/core/Inventory/inventory_item.gd" id="1_bpl5l"]
-[ext_resource type="Resource" uid="uid://dnqpiod2868sh" path="res://game/core/Inventory/Items/empty_flask.tres" id="2_yrgm8"]
+[ext_resource type="Script" uid="uid://cuklinluqcpfc" path="res://game/core/Inventory/inv_slot.gd" id="2_qgfj7"]
 [ext_resource type="Script" uid="uid://b8b4b236sf3c0" path="res://game/core/Inventory/inventory.gd" id="3_lb88k"]
+
+[sub_resource type="Resource" id="Resource_fch0k"]
+script = ExtResource("2_qgfj7")
+metadata/_custom_type_script = "uid://cuklinluqcpfc"
+
+[sub_resource type="Resource" id="Resource_g7qrt"]
+script = ExtResource("2_qgfj7")
+metadata/_custom_type_script = "uid://cuklinluqcpfc"
+
+[sub_resource type="Resource" id="Resource_qfklo"]
+script = ExtResource("2_qgfj7")
+metadata/_custom_type_script = "uid://cuklinluqcpfc"
+
+[sub_resource type="Resource" id="Resource_o5xuu"]
+script = ExtResource("2_qgfj7")
+metadata/_custom_type_script = "uid://cuklinluqcpfc"
+
+[sub_resource type="Resource" id="Resource_xla2a"]
+script = ExtResource("2_qgfj7")
+metadata/_custom_type_script = "uid://cuklinluqcpfc"
 
 [resource]
 script = ExtResource("3_lb88k")
-item = Array[ExtResource("1_bpl5l")]([null, null, ExtResource("2_yrgm8"), null, null])
+slots = Array[ExtResource("2_qgfj7")]([SubResource("Resource_fch0k"), SubResource("Resource_g7qrt"), SubResource("Resource_qfklo"), SubResource("Resource_o5xuu"), SubResource("Resource_xla2a")])
 metadata/_custom_type_script = "uid://b8b4b236sf3c0"

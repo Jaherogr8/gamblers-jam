@@ -5,13 +5,14 @@ extends Control
 var is_open: bool= false
 
 func _ready():
+	inv.update.connect(update_slots)
 	open()
 	update_slots()
 	
 	
 func update_slots():
-	for i in range(min(inv.item.size(), slots.size())):
-		slots[i].update(inv.item[i])
+	for i in range(min(inv.slots.size(), slots.size())):
+		slots[i].update(inv.slots[i])
 
 
 func open():

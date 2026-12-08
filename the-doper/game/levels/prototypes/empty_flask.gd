@@ -1,5 +1,7 @@
-extends Sprite2D
+extends Node2D
+var player = preload("uid://d2eph73b3d72m")
 
+@export var item: InvItem
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

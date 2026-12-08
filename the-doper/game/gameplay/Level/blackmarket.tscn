@@ -2,7 +2,10 @@
 
 [ext_resource type="Script" uid="uid://bafk7wsr75l5j" path="res://game/gameplay/Level/blackmarket.gd" id="1_eoyji"]
 [ext_resource type="PackedScene" uid="uid://dxt5lgrefn2l" path="res://game/ui/money_counter.tscn" id="2_ijro4"]
+[ext_resource type="Resource" uid="uid://dnqpiod2868sh" path="res://game/core/Inventory/Items/empty_flask.tres" id="2_kvecq"]
+[ext_resource type="PackedScene" uid="uid://b1tey0brnkt2l" path="res://game/levels/prototypes/empty_flask.tscn" id="2_v372y"]
 [ext_resource type="PackedScene" uid="uid://bgsu8yw8yq6gb" path="res://game/core/Inventory/inventory_ui.tscn" id="3_otibs"]
+[ext_resource type="Resource" uid="uid://cprbv0qh14klh" path="res://game/core/Inventory/player_inventory.tres" id="3_vrnkt"]
 
 [sub_resource type="GDScript" id="GDScript_ijro4"]
 script/source = "extends Button
@@ -32,18 +35,13 @@ offset_right = 2.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_eoyji")
+item = ExtResource("2_kvecq")
+inv = ExtResource("3_vrnkt")
 
 [node name="Shop_Layer" type="Control" parent="." unique_id=764710343]
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
-
-[node name="Item_1" type="ColorRect" parent="Shop_Layer" unique_id=291659569]
-layout_mode = 0
-offset_left = 48.0
-offset_top = 72.0
-offset_right = 168.0
-offset_bottom = 288.0
 
 [node name="Buy_1" type="Button" parent="Shop_Layer" unique_id=1988570576]
 layout_mode = 0
@@ -53,6 +51,9 @@ offset_right = 718.0
 offset_bottom = 253.0
 text = "Buy 
 "
+
+[node name="empty_flask" parent="Shop_Layer" unique_id=1466385920 instance=ExtResource("2_v372y")]
+position = Vector2(92, 148)
 
 [node name="HUD_Layer" type="CanvasLayer" parent="." unique_id=2053276252]
 
