@@ -7,3 +7,4 @@ func _ready() -> void:
 	var player_controller = PlayerController.new()
 	add_child(player_controller)
 	player_controller.setup(player_fighter)
+	
