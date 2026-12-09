@@ -1,6 +1,7 @@
 class_name State extends Node
 
 signal switch_state(state: State)
+
 var fighter: Fighter
 
 func enter_state()-> void:

@@ -6,6 +6,7 @@
 [ext_resource type="Script" uid="uid://iqf2xmscedal" path="res://locations/arena/entities/statemaschine/idle_state.gd" id="4_8rju2"]
 [ext_resource type="Script" uid="uid://3ek2c48wqgtb" path="res://locations/arena/entities/statemaschine/statemachine/state.gd" id="4_iu7wv"]
 [ext_resource type="Script" uid="uid://cg4d8miwgxtor" path="res://locations/arena/entities/statemaschine/move_state.gd" id="5_8rju2"]
+[ext_resource type="Script" uid="uid://dtqq28vvq3afs" path="res://locations/arena/entities/statemaschine/block_state.gd" id="7_0wuvh"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ql73s"]
 animations = [{
@@ -37,9 +38,10 @@ script = ExtResource("3_j4xul")
 initial_state = NodePath("Idle")
 metadata/_custom_type_script = "uid://blyv0ypycpasu"
 
-[node name="Idle" type="Node" parent="StateMachine" unique_id=21736157 node_paths=PackedStringArray("move_state")]
+[node name="Idle" type="Node" parent="StateMachine" unique_id=21736157 node_paths=PackedStringArray("move_state", "block_state")]
 script = ExtResource("4_8rju2")
 move_state = NodePath("../Move")
+block_state = NodePath("../Block")
 metadata/_custom_type_script = "uid://3ek2c48wqgtb"
 
 [node name="Move" type="Node" parent="StateMachine" unique_id=361768268 node_paths=PackedStringArray("idle_state")]
@@ -59,6 +61,7 @@ metadata/_custom_type_script = "uid://3ek2c48wqgtb"
 script = ExtResource("4_iu7wv")
 metadata/_custom_type_script = "uid://3ek2c48wqgtb"
 
-[node name="State6" type="Node" parent="StateMachine" unique_id=1022703455]
-script = ExtResource("4_iu7wv")
+[node name="Block" type="Node" parent="StateMachine" unique_id=1022703455 node_paths=PackedStringArray("idle_state")]
+script = ExtResource("7_0wuvh")
+idle_state = NodePath("../Idle")
 metadata/_custom_type_script = "uid://3ek2c48wqgtb"

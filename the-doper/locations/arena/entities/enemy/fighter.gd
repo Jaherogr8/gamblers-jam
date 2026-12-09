@@ -1,6 +1,7 @@
 extends CharacterBody2D
 class_name Fighter
 @export var speed: float = 1000
+@export var blocking_speed: float = 250
 var direction: float = 0
 var light_attack : bool = false
 var heavy_attack : bool = false
@@ -23,3 +24,5 @@ func set_light_attack()-> void:
 	light_attack = true
 func set_block()-> void:
 	is_blocking = true
+func release_block()-> void:
+	is_blocking = false
