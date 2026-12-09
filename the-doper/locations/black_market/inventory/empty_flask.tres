@@ -5,6 +5,6 @@
 
 [resource]
 script = ExtResource("1_uualf")
-name = "emptyFlask"
+name = "ShopItem 1"
 texture = ExtResource("2_tu3vc")
 metadata/_custom_type_script = "uid://ctjqmgl0yaonj"
