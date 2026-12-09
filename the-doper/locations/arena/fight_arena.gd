@@ -3,6 +3,7 @@ extends Node2D
 @export var player_animations: PackedScene
 func _ready() -> void:
 	var player_fighter = fighter_scene.instantiate() as Fighter
+	player_fighter.add_to_group("player")
 	add_child(player_fighter)
 	
 	var player_controller = PlayerController.new()
