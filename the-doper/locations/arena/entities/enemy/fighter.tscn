@@ -44,9 +44,10 @@ move_state = NodePath("../Move")
 block_state = NodePath("../Block")
 metadata/_custom_type_script = "uid://3ek2c48wqgtb"
 
-[node name="Move" type="Node" parent="StateMachine" unique_id=361768268 node_paths=PackedStringArray("idle_state")]
+[node name="Move" type="Node" parent="StateMachine" unique_id=361768268 node_paths=PackedStringArray("idle_state", "block_state")]
 script = ExtResource("5_8rju2")
 idle_state = NodePath("../Idle")
+block_state = NodePath("../Block")
 metadata/_custom_type_script = "uid://3ek2c48wqgtb"
 
 [node name="LightAttack" type="Node" parent="StateMachine" unique_id=1457393427]
@@ -61,7 +62,8 @@ metadata/_custom_type_script = "uid://3ek2c48wqgtb"
 script = ExtResource("4_iu7wv")
 metadata/_custom_type_script = "uid://3ek2c48wqgtb"
 
-[node name="Block" type="Node" parent="StateMachine" unique_id=1022703455 node_paths=PackedStringArray("idle_state")]
+[node name="Block" type="Node" parent="StateMachine" unique_id=1022703455 node_paths=PackedStringArray("idle_state", "move_state")]
 script = ExtResource("7_0wuvh")
 idle_state = NodePath("../Idle")
+move_state = NodePath("../Move")
 metadata/_custom_type_script = "uid://3ek2c48wqgtb"

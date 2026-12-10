@@ -27,7 +27,7 @@ animations = [{
 }],
 "loop": 0,
 "name": &"block",
-"speed": 10.0
+"speed": 12.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -44,7 +44,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"idle",
-"speed": 10.0
+"speed": 12.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -76,12 +76,11 @@ animations = [{
 }],
 "loop": 1,
 "name": &"walk",
-"speed": 10.0
+"speed": 12.0
 }]
 
 [node name="PlayerSprites" type="AnimatedSprite2D" unique_id=493882169]
 sprite_frames = SubResource("SpriteFrames_lasee")
 animation = &"walk"
 autoplay = "idle"
-frame = 6
-frame_progress = 0.44088745
+frame_progress = 0.0038888622
