@@ -22,7 +22,7 @@ func _process(delta: float) -> void:
 [node name="Slot" type="Panel" unique_id=7599683]
 self_modulate = Color(1, 1, 1, 0)
 custom_minimum_size = Vector2(175, 120)
-offset_right = 300.0
+offset_right = 314.0
 offset_bottom = 120.0
 script = ExtResource("1_3nkh6")
 
@@ -34,8 +34,8 @@ centered = false
 [node name="CenterContainer" type="CenterContainer" parent="." unique_id=1923407350]
 custom_minimum_size = Vector2(100, 120)
 layout_mode = 0
-offset_right = 305.0
-offset_bottom = 120.0
+offset_right = 313.0
+offset_bottom = 121.0
 
 [node name="Panel" type="Panel" parent="CenterContainer" unique_id=378353060]
 layout_mode = 2
@@ -52,3 +52,12 @@ offset_bottom = 57.0
 text = "22"
 label_settings = SubResource("LabelSettings_dy8oy")
 horizontal_alignment = 2
+
+[node name="Button" type="Button" parent="." unique_id=1409742427]
+z_index = -1
+layout_mode = 0
+offset_right = 314.0
+offset_bottom = 120.0
+mouse_filter = 1
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

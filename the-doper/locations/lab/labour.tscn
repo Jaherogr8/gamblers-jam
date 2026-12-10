@@ -1,37 +1,95 @@
 [gd_scene format=3 uid="uid://c0ypy5ib18w18"]
 
-[sub_resource type="GDScript" id="GDScript_ihdvx"]
-script/source = "extends Button
+[ext_resource type="PackedScene" uid="uid://jtkk3lhanpvq" path="res://shared/objects/back_button.tscn" id="1_d62s0"]
+[ext_resource type="Script" uid="uid://l4ijmmybwash" path="res://locations/lab/labour.gd" id="1_hqaff"]
+[ext_resource type="Resource" uid="uid://cprbv0qh14klh" path="res://locations/black_market/inventory/player_inventory.tres" id="2_jxcp3"]
+[ext_resource type="PackedScene" uid="uid://bgsu8yw8yq6gb" path="res://locations/black_market/inventory/inventory_ui.tscn" id="3_bwdhg"]
+[ext_resource type="Texture2D" uid="uid://crd1d7oo5mo13" path="res://ui/Nur placeholer keine sorge/Transperent/Icon27.png" id="4_xy8rb"]
+[ext_resource type="Script" uid="uid://c2yxl1wj70lc7" path="res://locations/lab/item_hand.gd" id="5_16eib"]
 
-
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
-
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
-
-
-func _on_pressed() -> void:
-	get_tree().change_scene_to_file(\"res://locations/home/home_screen.tscn\")
-"
-
-[node name="laboratory" type="Node2D" unique_id=2087894154]
-
-[node name="HUD_Root" type="Control" parent="." unique_id=1638678997]
+[node name="laboratory" type="Control" unique_id=145478198]
 layout_mode = 3
 anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
+script = ExtResource("1_hqaff")
+inventory = ExtResource("2_jxcp3")
 
-[node name="back_button" type="Button" parent="HUD_Root" unique_id=732064827]
+[node name="back_button" parent="." unique_id=1009288893 instance=ExtResource("1_d62s0")]
 layout_mode = 0
-offset_right = 45.0
-offset_bottom = 31.0
-text = "Back
-"
-script = SubResource("GDScript_ihdvx")
 
-[connection signal="pressed" from="HUD_Root/back_button" to="HUD_Root/back_button" method="_on_pressed"]
+[node name="Inventory_UI" parent="." unique_id=1684626147 instance=ExtResource("3_bwdhg")]
+layout_mode = 1
+offset_left = 906.0
+offset_top = 2.0
+offset_right = 906.0
+offset_bottom = 2.0
+
+[node name="item_hand" type="Sprite2D" parent="." unique_id=1957707420]
+position = Vector2(877, 94)
+script = ExtResource("5_16eib")
+
+[node name="brewing_stand" type="Node" parent="." unique_id=131121435]
+
+[node name="Ingredient_a" type="Button" parent="brewing_stand" unique_id=2131052121]
+offset_left = 277.0
+offset_top = 162.0
+offset_right = 317.0
+offset_bottom = 202.0
+scale = Vector2(2, 2)
+icon = ExtResource("4_xy8rb")
+
+[node name="Ingredient_b" type="Button" parent="brewing_stand" unique_id=558653452]
+offset_left = 464.0
+offset_top = 163.0
+offset_right = 504.0
+offset_bottom = 203.0
+scale = Vector2(2, 2)
+icon = ExtResource("4_xy8rb")
+
+[node name="Booster" type="Button" parent="brewing_stand" unique_id=1729674027]
+offset_left = 78.0
+offset_top = 104.0
+offset_right = 118.0
+offset_bottom = 144.0
+scale = Vector2(2, 2)
+icon = ExtResource("4_xy8rb")
+
+[node name="Multiplier" type="Button" parent="brewing_stand" unique_id=244511813]
+offset_left = 657.0
+offset_top = 106.0
+offset_right = 697.0
+offset_bottom = 146.0
+scale = Vector2(2, 2)
+icon = ExtResource("4_xy8rb")
+
+[node name="Out_a" type="Button" parent="brewing_stand" unique_id=2068014671]
+offset_left = 172.0
+offset_top = 476.0
+offset_right = 212.0
+offset_bottom = 516.0
+scale = Vector2(2, 2)
+icon = ExtResource("4_xy8rb")
+
+[node name="Out_b" type="Button" parent="brewing_stand" unique_id=2133187600]
+offset_left = 393.0
+offset_top = 476.0
+offset_right = 433.0
+offset_bottom = 516.0
+scale = Vector2(2, 2)
+icon = ExtResource("4_xy8rb")
+
+[node name="Out_c" type="Button" parent="brewing_stand" unique_id=1714835053]
+offset_left = 605.0
+offset_top = 478.0
+offset_right = 645.0
+offset_bottom = 518.0
+scale = Vector2(2, 2)
+icon = ExtResource("4_xy8rb")
+
+[connection signal="clicked_on_ingredient" from="Inventory_UI" to="." method="_on_inventory_ui_clicked_on_ingredient"]
+[connection signal="pressed" from="brewing_stand/Ingredient_a" to="." method="_on_ingredient_a_pressed"]
+[connection signal="pressed" from="brewing_stand/Ingredient_b" to="." method="_on_ingredient_b_pressed"]
+[connection signal="pressed" from="brewing_stand/Booster" to="." method="_on_booster_pressed"]
+[connection signal="pressed" from="brewing_stand/Multiplier" to="." method="_on_multiplier_pressed"]
+[connection signal="pressed" from="brewing_stand/Out_a" to="." method="_on_out_a_pressed"]
+[connection signal="pressed" from="brewing_stand/Out_b" to="." method="_on_out_b_pressed"]
+[connection signal="pressed" from="brewing_stand/Out_c" to="." method="_on_out_c_pressed"]

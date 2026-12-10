@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bpsf4y54gf6ev" path="res://locations/home/labour_button.gd" id="1_aoycn"]
 [ext_resource type="Script" uid="uid://digbdsdi3ud44" path="res://locations/home/blackmarket_button.gd" id="2_l7uhf"]
 [ext_resource type="Script" uid="uid://dd0qvks41fjod" path="res://locations/home/fight_in_ring_button.gd" id="3_l7uhf"]
+[ext_resource type="PackedScene" uid="uid://dxt5lgrefn2l" path="res://ui/money/money_counter.tscn" id="4_boen7"]
 
 [node name="Home_screen" type="Control" unique_id=1934370782]
 layout_mode = 3
@@ -33,6 +34,9 @@ offset_right = 768.0
 offset_bottom = 644.0
 text = "Fight in Ring"
 script = ExtResource("3_l7uhf")
+
+[node name="Money_counter" parent="." unique_id=1518760184 instance=ExtResource("4_boen7")]
+position = Vector2(1034, 31)
 
 [connection signal="pressed" from="Labarotory_Button" to="Labarotory_Button" method="_on_pressed"]
 [connection signal="pressed" from="Blackmarket_Button" to="Blackmarket_Button" method="_on_pressed"]
