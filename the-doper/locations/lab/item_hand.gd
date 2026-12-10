@@ -1,5 +1,5 @@
-extends Sprite2D
+extends TextureRect
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	global_position = get_global_mouse_position()
+	global_position = get_global_mouse_position() - size/2

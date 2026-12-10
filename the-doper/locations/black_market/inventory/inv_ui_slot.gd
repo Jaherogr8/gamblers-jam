@@ -21,5 +21,4 @@ func update(slot: InvSlot):
 
 
 func _on_button_pressed() -> void:
-	if current.item:
 		slot_pressed.emit(current)
