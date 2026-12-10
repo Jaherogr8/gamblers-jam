@@ -1,6 +1,6 @@
 extends Panel
 
-@onready var item_visual: Sprite2D= $CenterContainer/Panel/ItemDisplay
+@onready var item_visual: TextureRect= $CenterContainer/Panel/ItemDisplay
 @onready var amount_text: Label = $CenterContainer/Panel/Label
 
 var current: InvSlot

@@ -1,7 +1,7 @@
 extends Control
 
 @onready var inv: Inv = preload("res://locations/black_market/inventory/player_inventory.tres")
-@onready var slots: Array = $Inv_bg/GridContainer.get_children()
+@onready var slots: Array = $Inv_bg/GridContainer/VBoxContainer.get_children()
 var is_open: bool= false
 signal clicked_on_ingredient(inv_slot: InvSlot)
 
@@ -10,7 +10,7 @@ func _ready():
 	open()
 	update_slots()
 	
-	for slot in $Inv_bg/GridContainer.get_children():
+	for slot in slots:
 		slot.slot_pressed.connect(_on_slot_pressed)
 
 func update_slots():

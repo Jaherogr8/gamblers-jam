@@ -10,10 +10,11 @@ var out_b: InvItem
 var out_c: InvItem
 
 @export var inventory: Inv
+@export var dopings: Inv
 
 func _on_inventory_ui_clicked_on_ingredient(inv_slot: InvSlot) -> void:
 	var temp = item_in_hand
-	if inv_slot.item:
+	if inv_slot.item and inv_slot.item:
 		$item_hand.texture = inv_slot.item.texture
 		item_in_hand = inv_slot.item
 		inventory.remove(inv_slot.item)
@@ -26,7 +27,7 @@ func _on_inventory_ui_clicked_on_ingredient(inv_slot: InvSlot) -> void:
 
 
 func _on_ingredient_a_pressed() -> void:
-	if item_in_hand == null or item_in_hand.cathegory == 1:
+	if item_in_hand == null or item_in_hand.category == 1:
 		var temp = item_in_hand
 		item_in_hand = ingredient_a
 		ingredient_a = temp
@@ -42,7 +43,7 @@ func _on_ingredient_a_pressed() -> void:
 			$item_hand.texture = null
 
 func _on_ingredient_b_pressed() -> void:
-	if item_in_hand == null or item_in_hand.cathegory == 1:
+	if item_in_hand == null or item_in_hand.category == 1:
 		var temp = item_in_hand
 		item_in_hand = ingredient_b
 		ingredient_b = temp
@@ -58,7 +59,7 @@ func _on_ingredient_b_pressed() -> void:
 			$item_hand.texture = null
 
 func _on_booster_pressed() -> void:
-	if item_in_hand == null or item_in_hand.cathegory == 3:
+	if item_in_hand == null or item_in_hand.category == 3:
 		var temp = item_in_hand
 		item_in_hand = booster
 		booster = temp
@@ -74,7 +75,7 @@ func _on_booster_pressed() -> void:
 			$item_hand.texture = null
 
 func _on_multiplier_pressed() -> void:
-	if item_in_hand == null or item_in_hand.cathegory == 2:
+	if item_in_hand == null or item_in_hand.category == 2:
 		var temp = item_in_hand
 		item_in_hand = multiplier
 		multiplier = temp
@@ -90,7 +91,7 @@ func _on_multiplier_pressed() -> void:
 			$item_hand.texture = null
 
 func _on_out_a_pressed() -> void:
-	if item_in_hand == null or item_in_hand.cathegory == 0:
+	if item_in_hand == null or item_in_hand.category == 0:
 		var temp = item_in_hand
 		item_in_hand = out_a
 		out_a = temp
@@ -106,7 +107,7 @@ func _on_out_a_pressed() -> void:
 			$item_hand.texture = null
 
 func _on_out_b_pressed() -> void:
-	if item_in_hand == null or item_in_hand.cathegory == 0:
+	if item_in_hand == null or item_in_hand.category == 0:
 		var temp = item_in_hand
 		item_in_hand = out_b
 		out_b = temp
@@ -122,7 +123,7 @@ func _on_out_b_pressed() -> void:
 			$item_hand.texture = null
 
 func _on_out_c_pressed() -> void:
-	if item_in_hand == null or item_in_hand.cathegory == 0:
+	if item_in_hand == null or item_in_hand.category == 0:
 		var temp = item_in_hand
 		item_in_hand = out_c
 		out_c = temp
@@ -136,3 +137,26 @@ func _on_out_c_pressed() -> void:
 			$item_hand.texture = item_in_hand.texture
 		else:
 			$item_hand.texture = null
+
+
+func _on_back_button_pressed() -> void:
+	if ingredient_a:
+		inventory.insert(ingredient_a)
+	if ingredient_b:
+		inventory.insert(ingredient_b)
+	if booster:
+		inventory.insert(booster)
+	if multiplier:
+		inventory.insert(multiplier)
+	if out_a:
+		if out_a.inventory == 0:
+			inventory.insert(out_a)
+		else:
+			pass
+	if out_b:
+		inventory.insert(out_b)
+	if out_c:
+		inventory.insert(out_c)
+	if item_in_hand:
+		inventory.insert(item_in_hand)
+	get_tree().current_scene.change_scene("res://locations/home/home_screen.tscn")

@@ -1,11 +1,11 @@
-[gd_scene format=3 uid="uid://b1tey0brnkt2l"]
+[gd_scene format=3 uid="uid://27qkr0efyv32"]
 
-[ext_resource type="Resource" uid="uid://drrvoxfet8r58" path="res://locations/black_market/inventory/2. shop item.tres" id="1_m126o"]
+[ext_resource type="Resource" uid="uid://drrvoxfet8r58" path="res://locations/black_market/inventory/items/2. shop item.tres" id="1_m126o"]
 [ext_resource type="Texture2D" uid="uid://crd1d7oo5mo13" path="res://ui/Nur placeholer keine sorge/Transperent/Icon27.png" id="1_wbymh"]
 
 [sub_resource type="GDScript" id="GDScript_n0m3x"]
-script/source = "extends Node2D
-@onready var sprite_2d: Sprite2D = $Sprite2D
+script/source = "extends Control
+@onready var sprite_2d: TextureRect = $Sprite2D
 
 @export var item: InvItem
 
@@ -18,17 +18,21 @@ func _process(delta: float) -> void:
 	pass
 "
 
-[node name="empty_flask" type="Node2D" unique_id=1466385920]
+[node name="empty_flask" type="Control" unique_id=1488921675]
+custom_minimum_size = Vector2(160, 160)
+layout_mode = 3
+anchor_right = 0.13900001
+anchor_bottom = 0.24700001
+offset_right = -0.12802124
+offset_bottom = -0.055999756
 script = SubResource("GDScript_n0m3x")
 item = ExtResource("1_m126o")
 
-[node name="Control" type="Control" parent="." unique_id=1541623407]
-layout_mode = 3
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1418283260]
-position = Vector2(15, 19)
-scale = Vector2(2, 2)
+[node name="Sprite2D" type="TextureRect" parent="." unique_id=331827708]
+custom_minimum_size = Vector2(160, 160)
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 80.0
 texture = ExtResource("1_wbymh")
+expand_mode = 1
+stretch_mode = 5

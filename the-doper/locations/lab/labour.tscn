@@ -14,6 +14,7 @@ inventory = ExtResource("2_jxcp3")
 
 [node name="back_button" parent="." unique_id=1009288893 instance=ExtResource("1_d62s0")]
 layout_mode = 0
+script = null
 
 [node name="Inventory_UI" parent="." unique_id=1684626147 instance=ExtResource("3_bwdhg")]
 layout_mode = 1
@@ -142,6 +143,7 @@ offset_bottom = 40.0
 expand_mode = 1
 stretch_mode = 5
 
+[connection signal="pressed" from="back_button" to="." method="_on_back_button_pressed"]
 [connection signal="clicked_on_ingredient" from="Inventory_UI" to="." method="_on_inventory_ui_clicked_on_ingredient"]
 [connection signal="pressed" from="brewing_stand/Ingredient_a" to="." method="_on_ingredient_a_pressed"]
 [connection signal="pressed" from="brewing_stand/Ingredient_b" to="." method="_on_ingredient_b_pressed"]
