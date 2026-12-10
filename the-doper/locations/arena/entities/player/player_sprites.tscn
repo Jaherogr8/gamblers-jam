@@ -80,7 +80,9 @@ animations = [{
 }]
 
 [node name="PlayerSprites" type="AnimatedSprite2D" unique_id=493882169]
+position = Vector2(-1, 0)
 sprite_frames = SubResource("SpriteFrames_lasee")
 animation = &"walk"
 autoplay = "idle"
 frame_progress = 0.0038888622
+offset = Vector2(1, 0)

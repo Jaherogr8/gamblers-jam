@@ -1,13 +1,13 @@
 [gd_scene format=3 uid="uid://dm5leoe0gkkbv"]
 
-[ext_resource type="Texture2D" uid="uid://de37rw11dqne2" path="res://shared/placeholder_assets/Enemy.png" id="1_4vldu"]
 [ext_resource type="Script" uid="uid://c3qfhy6yw70ji" path="res://locations/arena/entities/enemy/enemy_controller.gd" id="1_5nrqd"]
+[ext_resource type="Texture2D" uid="uid://dnbhaa6dubgca" path="res://ui/Nur placeholer keine sorge/enemy_uoacejpoder.png" id="2_5nrqd"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ql73s"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("1_4vldu")
+"texture": ExtResource("2_5nrqd")
 }],
 "loop": 1,
 "name": &"default",
