@@ -7,6 +7,8 @@ func _physics_process(delta: float) -> void:
 	if not fighter:
 		return
 	var move_direction : float = Input.get_axis("laufe_links", "laufe_rechts")
+	if Input.is_action_just_released("heavy_attack"):
+		deactivate_heavy_attack()
 	if Input.is_action_just_pressed("heavy_attack"):
 		heavy_attack()
 	if Input.is_action_just_pressed("light_attack"):
@@ -28,3 +30,5 @@ func deactivate_block()-> void:
 	fighter.release_block()
 func deactivate_light_attack()-> void:
 	fighter.deactivat_light_attack()
+func deactivate_heavy_attack()-> void:
+	fighter.deactivate_heavy_attack()

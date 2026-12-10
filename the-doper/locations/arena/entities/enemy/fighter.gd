@@ -29,3 +29,6 @@ func release_block()-> void:
 	is_blocking = false
 func deactivat_light_attack()-> void:
 	light_attack = false
+func deactivate_heavy_attack()-> void:
+	print("test")
+	heavy_attack = false
