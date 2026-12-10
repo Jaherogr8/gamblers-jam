@@ -38,4 +38,8 @@ func _ready() -> void:
 	enemy_fighter.global_position= enemy_spawn
 	enemy_controller.setup(enemy_fighter)
 
+	var enemy_animation = enemy_animation.instantiate() as AnimatedSprite2D
+	enemy_fighter.add_child(animated_sprite)
+	enemy_fighter.setup(animated_sprite)
+
 	

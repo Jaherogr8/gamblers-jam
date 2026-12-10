@@ -1,23 +1,29 @@
 [gd_scene format=3 uid="uid://d0spjtaok8h82"]
 
-[ext_resource type="Texture2D" uid="uid://crd1d7oo5mo13" path="res://ui/Nur placeholer keine sorge/Transperent/Icon27.png" id="1_06i51"]
-[ext_resource type="Texture2D" uid="uid://scghl0le33it" path="res://ui/Nur placeholer keine sorge/Transperent/Icon28.png" id="2_x7p2m"]
+[ext_resource type="Texture2D" uid="uid://dnbhaa6dubgca" path="res://ui/Nur placeholer keine sorge/enemy_uoacejpoder.png" id="1_31bd0"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_dy8oy"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("1_06i51")
-}, {
-"duration": 1.0,
-"texture": ExtResource("2_x7p2m")
+"texture": ExtResource("1_31bd0")
 }],
 "loop": 1,
 "name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_31bd0")
+}, {
+"duration": 1.0,
+"texture": null
+}],
+"loop": 1,
+"name": &"walk",
 "speed": 5.0
 }]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" unique_id=629179376]
 sprite_frames = SubResource("SpriteFrames_dy8oy")
-animation = &"idle"
-autoplay = "idle"
+animation = &"walk"
