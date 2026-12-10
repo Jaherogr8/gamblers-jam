@@ -4,7 +4,6 @@
 [ext_resource type="Script" uid="uid://l4ijmmybwash" path="res://locations/lab/labour.gd" id="1_hqaff"]
 [ext_resource type="Resource" uid="uid://cprbv0qh14klh" path="res://locations/black_market/inventory/player_inventory.tres" id="2_jxcp3"]
 [ext_resource type="PackedScene" uid="uid://bgsu8yw8yq6gb" path="res://locations/black_market/inventory/inventory_ui.tscn" id="3_bwdhg"]
-[ext_resource type="Texture2D" uid="uid://crd1d7oo5mo13" path="res://ui/Nur placeholer keine sorge/Transperent/Icon27.png" id="4_xy8rb"]
 [ext_resource type="Script" uid="uid://c2yxl1wj70lc7" path="res://locations/lab/item_hand.gd" id="5_16eib"]
 
 [node name="laboratory" type="Control" unique_id=145478198]
@@ -23,8 +22,17 @@ offset_top = 2.0
 offset_right = 906.0
 offset_bottom = 2.0
 
-[node name="item_hand" type="Sprite2D" parent="." unique_id=1957707420]
-position = Vector2(877, 94)
+[node name="item_hand" type="TextureRect" parent="." unique_id=1718695853]
+z_index = 2
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 0
+offset_left = 877.0
+offset_top = 94.0
+offset_right = 877.0
+offset_bottom = 94.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
 script = ExtResource("5_16eib")
 
 [node name="brewing_stand" type="Node" parent="." unique_id=131121435]
@@ -35,7 +43,14 @@ offset_top = 162.0
 offset_right = 317.0
 offset_bottom = 202.0
 scale = Vector2(2, 2)
-icon = ExtResource("4_xy8rb")
+
+[node name="TextureRect" type="TextureRect" parent="brewing_stand/Ingredient_a" unique_id=1616335036]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+expand_mode = 1
+stretch_mode = 5
 
 [node name="Ingredient_b" type="Button" parent="brewing_stand" unique_id=558653452]
 offset_left = 464.0
@@ -43,7 +58,14 @@ offset_top = 163.0
 offset_right = 504.0
 offset_bottom = 203.0
 scale = Vector2(2, 2)
-icon = ExtResource("4_xy8rb")
+
+[node name="TextureRect" type="TextureRect" parent="brewing_stand/Ingredient_b" unique_id=682152793]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+expand_mode = 1
+stretch_mode = 5
 
 [node name="Booster" type="Button" parent="brewing_stand" unique_id=1729674027]
 offset_left = 78.0
@@ -51,7 +73,14 @@ offset_top = 104.0
 offset_right = 118.0
 offset_bottom = 144.0
 scale = Vector2(2, 2)
-icon = ExtResource("4_xy8rb")
+
+[node name="TextureRect" type="TextureRect" parent="brewing_stand/Booster" unique_id=1896616545]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+expand_mode = 1
+stretch_mode = 5
 
 [node name="Multiplier" type="Button" parent="brewing_stand" unique_id=244511813]
 offset_left = 657.0
@@ -59,7 +88,14 @@ offset_top = 106.0
 offset_right = 697.0
 offset_bottom = 146.0
 scale = Vector2(2, 2)
-icon = ExtResource("4_xy8rb")
+
+[node name="TextureRect" type="TextureRect" parent="brewing_stand/Multiplier" unique_id=51719567]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+expand_mode = 1
+stretch_mode = 5
 
 [node name="Out_a" type="Button" parent="brewing_stand" unique_id=2068014671]
 offset_left = 172.0
@@ -67,7 +103,14 @@ offset_top = 476.0
 offset_right = 212.0
 offset_bottom = 516.0
 scale = Vector2(2, 2)
-icon = ExtResource("4_xy8rb")
+
+[node name="TextureRect" type="TextureRect" parent="brewing_stand/Out_a" unique_id=796826361]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+expand_mode = 1
+stretch_mode = 5
 
 [node name="Out_b" type="Button" parent="brewing_stand" unique_id=2133187600]
 offset_left = 393.0
@@ -75,7 +118,14 @@ offset_top = 476.0
 offset_right = 433.0
 offset_bottom = 516.0
 scale = Vector2(2, 2)
-icon = ExtResource("4_xy8rb")
+
+[node name="TextureRect" type="TextureRect" parent="brewing_stand/Out_b" unique_id=303335625]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+expand_mode = 1
+stretch_mode = 5
 
 [node name="Out_c" type="Button" parent="brewing_stand" unique_id=1714835053]
 offset_left = 605.0
@@ -83,7 +133,14 @@ offset_top = 478.0
 offset_right = 645.0
 offset_bottom = 518.0
 scale = Vector2(2, 2)
-icon = ExtResource("4_xy8rb")
+
+[node name="TextureRect" type="TextureRect" parent="brewing_stand/Out_c" unique_id=2035773071]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+expand_mode = 1
+stretch_mode = 5
 
 [connection signal="clicked_on_ingredient" from="Inventory_UI" to="." method="_on_inventory_ui_clicked_on_ingredient"]
 [connection signal="pressed" from="brewing_stand/Ingredient_a" to="." method="_on_ingredient_a_pressed"]

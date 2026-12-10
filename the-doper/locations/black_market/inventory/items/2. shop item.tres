@@ -8,4 +8,5 @@ script = ExtResource("1_seuhn")
 name = "Shop Item 2"
 texture = ExtResource("2_j87vu")
 price = 5
+cathegory = 1
 metadata/_custom_type_script = "uid://ctjqmgl0yaonj"

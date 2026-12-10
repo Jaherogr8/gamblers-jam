@@ -9,13 +9,13 @@ signal update
 
 func insert(item: InvItem):
 
-	var itemslots = slots.filter(func(slot): return slot.item == item)
+	var itemslots: Array = slots.filter(func(slot): return slot.item == item)
 	
 	if !itemslots.is_empty():
 		itemslots[0].amount += 1
 
 	else:
-		var emptyslots = slots.filter(func(slot): return slot.item== null)
+		var emptyslots: Array = slots.filter(func(slot): return slot.item== null)
 
 		if !emptyslots.is_empty():
 			emptyslots[0].item= item
@@ -24,9 +24,12 @@ func insert(item: InvItem):
 	update.emit()
 
 func remove(item: InvItem):
-	var itemslots = slots.filter(func(slot): return slot.item == item)
-	var itemslot
+	var itemslots: = slots.filter(func(slot): return slot.item == item)
+	var itemslot: InvSlot
 	
 	if !itemslots.is_empty():
 		itemslot = itemslots[0]
 		itemslot.amount -= 1
+		if itemslot.amount <= 0:
+			itemslot.item = null
+		update.emit()
