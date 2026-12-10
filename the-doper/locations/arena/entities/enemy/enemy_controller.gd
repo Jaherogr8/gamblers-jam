@@ -1,17 +1,10 @@
 extends CharacterBody2D 
-
 class_name EnemyController
-
 var fighter : Fighter
-
 var distance_to_player: float 
-
 var player: Fighter
-
 var relative_pos_to_player
-
 var hit_range=50
-
 var move_direction=0
 
 func setup(assigned_fighter: Fighter)-> void:
