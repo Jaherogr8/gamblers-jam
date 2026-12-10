@@ -1,8 +1,11 @@
 extends CharacterBody2D
 class_name Fighter
+
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
+
 @export var speed: float = 1000
 @export var blocking_speed: float = 250
+
 var direction: float = 0
 var light_attack : bool = false
 var heavy_attack : bool = false

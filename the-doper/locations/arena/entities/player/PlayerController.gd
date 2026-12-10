@@ -1,8 +1,10 @@
 extends Node
 class_name PlayerController
 var fighter : Fighter
+
 func setup(assigned_fighter: Fighter)-> void:
 	fighter = assigned_fighter
+
 func _physics_process(delta: float) -> void:
 	if not fighter:
 		return

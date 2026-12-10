@@ -1,8 +1,5 @@
 [gd_scene format=3 uid="uid://umlj83pp5nws"]
 
-[ext_resource type="Script" path="res://game/core/Inventory/inv_ui_slot.gd" id="1_00b4n"]
-[ext_resource type="Texture2D" path="res://assets/art/Inventory.HUD(1).png" id="2_wxh3r"]
-
 [sub_resource type="GDScript" id="GDScript_3nkh6"]
 script/source = "extends Sprite2D
 
@@ -24,11 +21,9 @@ self_modulate = Color(1, 1, 1, 0)
 custom_minimum_size = Vector2(175, 120)
 offset_right = 300.0
 offset_bottom = 120.0
-script = ExtResource("1_00b4n")
 
 [node name="ColorRect" type="Sprite2D" parent="." unique_id=42248397]
 scale = Vector2(1.5392157, 1)
-texture = ExtResource("2_wxh3r")
 centered = false
 
 [node name="CenterContainer" type="CenterContainer" parent="." unique_id=1923407350]

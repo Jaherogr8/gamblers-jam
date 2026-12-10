@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://jtkk3lhanpvq"]
+
+[ext_resource type="Script" uid="uid://df5o521ou88y1" path="res://shared/objects/back_button.gd" id="1_24737"]
+
+[node name="back_button" type="Button" unique_id=1009288893]
+offset_right = 45.0
+offset_bottom = 31.0
+text = "Back
+"
+script = ExtResource("1_24737")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

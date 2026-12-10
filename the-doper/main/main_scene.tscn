@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://uvt7qu4w3vsk"]
 
 [ext_resource type="PackedScene" uid="uid://d2b2kqi35elss" path="res://locations/home/home_screen.tscn" id="1_8p0yu"]
-[ext_resource type="PackedScene" uid="uid://dxt5lgrefn2l" path="res://ui/money/money_counter.tscn" id="1_v6txm"]
 [ext_resource type="Script" uid="uid://gsels61a7d8n" path="res://main/main_scene.gd" id="1_wqact"]
 
 [node name="MainScene" type="Node" unique_id=762124681]
@@ -12,6 +11,3 @@ home = ExtResource("1_8p0yu")
 process_mode = 1
 
 [node name="global" type="CanvasLayer" parent="." unique_id=948123650]
-
-[node name="Money_counter" parent="global" unique_id=1518760184 instance=ExtResource("1_v6txm")]
-position = Vector2(1034, 31)

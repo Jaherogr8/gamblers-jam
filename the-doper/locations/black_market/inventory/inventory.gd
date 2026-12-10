@@ -22,3 +22,11 @@ func insert(item: InvItem):
 			emptyslots[0].amount=1
 
 	update.emit()
+
+func remove(item: InvItem):
+	var itemslots = slots.filter(func(slot): return slot.item == item)
+	var itemslot
+	
+	if !itemslots.is_empty():
+		itemslot = itemslots[0]
+		itemslot.amount -= 1
