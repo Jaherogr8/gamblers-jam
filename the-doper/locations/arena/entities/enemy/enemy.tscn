@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dm5leoe0gkkbv"]
 
 [ext_resource type="Texture2D" uid="uid://de37rw11dqne2" path="res://shared/placeholder_assets/Enemy.png" id="1_4vldu"]
+[ext_resource type="Script" uid="uid://c3qfhy6yw70ji" path="res://locations/arena/entities/enemy/enemy_controller.gd" id="1_5nrqd"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ql73s"]
 animations = [{
@@ -17,6 +18,7 @@ animations = [{
 size = Vector2(128, 384)
 
 [node name="Enemy" type="CharacterBody2D" unique_id=1700197730]
+script = ExtResource("1_5nrqd")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1862356541]
 sprite_frames = SubResource("SpriteFrames_ql73s")
