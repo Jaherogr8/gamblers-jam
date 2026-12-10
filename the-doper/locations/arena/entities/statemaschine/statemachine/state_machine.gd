@@ -26,5 +26,5 @@ func change_state(new_state: State)-> void:
 	active_state = new_state
 	if active_state:
 		active_state.enter_state()
-		print("state_changed")
+		print("state_changed to"+str(active_state))
 		

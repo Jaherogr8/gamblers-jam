@@ -1,0 +1,16 @@
+extends State
+@export var move_state: State
+@export var idle_state: State
+func enter_state()-> void:
+	fighter.animated_sprite.play("light_attack")
+	fighter.animation_player.play("light_attack")
+
+
+func _on_animation_player_animation_finished(anim_name: StringName) -> void:
+	print("Animation finished: "+ anim_name)
+	if anim_name != "light_attack":
+		return
+	if fighter.direction != 0:
+		switch_state.emit(move_state)
+	else:
+		switch_state.emit(idle_state)
