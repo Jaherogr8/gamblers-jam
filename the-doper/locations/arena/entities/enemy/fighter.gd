@@ -1,5 +1,6 @@
 extends CharacterBody2D
 class_name Fighter
+@onready var animation_player: AnimationPlayer = $AnimationPlayer
 @export var speed: float = 1000
 @export var blocking_speed: float = 250
 var direction: float = 0
@@ -26,3 +27,5 @@ func set_block()-> void:
 	is_blocking = true
 func release_block()-> void:
 	is_blocking = false
+func deactivat_light_attack()-> void:
+	light_attack = false

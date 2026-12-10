@@ -10,17 +10,21 @@ func _physics_process(delta: float) -> void:
 	if Input.is_action_just_pressed("heavy_attack"):
 		heavy_attack()
 	if Input.is_action_just_pressed("light_attack"):
-		light_attack()
+		activate_light_attack()
 	if Input.is_action_pressed("block"):
-		block()
+		activate_block()
+	if Input.is_action_just_released("light_attack"):
+		deactivate_light_attack()
 	if Input.is_action_just_released("block"):
-		released_block()
+		deactivate_block()
 	fighter.set_direction(move_direction)
 func heavy_attack()-> void:
 	fighter.set_heavy_attack()
-func light_attack()-> void:
+func activate_light_attack()-> void:
 	fighter.set_light_attack()
-func block()-> void:
+func activate_block()-> void:
 	fighter.set_block()
-func released_block()-> void:
+func deactivate_block()-> void:
 	fighter.release_block()
+func deactivate_light_attack()-> void:
+	fighter.deactivat_light_attack()
