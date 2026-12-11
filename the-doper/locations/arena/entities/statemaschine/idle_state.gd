@@ -18,3 +18,4 @@ func physics_update(_delta: float)-> void:
 		switch_state.emit(block_state) 
 	if fighter.got_hit:
 		switch_state.emit(got_hit)
+	

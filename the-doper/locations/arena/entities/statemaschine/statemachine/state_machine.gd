@@ -29,5 +29,6 @@ func change_state(new_state: State)-> void:
 	active_state = new_state
 	if active_state:
 		active_state.enter_state()
-		print("state_changed to"+str(active_state))
-		
+		print("state_changed to "+str(active_state))
+		fighter.state_changed(active_state)
+	

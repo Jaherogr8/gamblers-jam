@@ -8,9 +8,10 @@ var relative_pos_to_player: float
 var hit_range: int=500
 var move_direction: int=0
 var distance_to_nearest_wall: float
-
+var step :  int
 var pos_wall_left: int =1152
 var pos_wall_right: int = 0
+
 
 func setup(assigned_fighter: Fighter)-> void:
 	fighter = assigned_fighter
@@ -26,7 +27,6 @@ func _physics_process(delta: float) -> void:
 	check_distance_to_wall()
 	if distance_to_player> hit_range:
 		move_in_range()
-
 
 func bait() -> void:
 	get_move_direction()
@@ -66,5 +66,23 @@ func get_move_direction():
 	else:
 		move_direction=0
 
+
 func dodge() -> void:
-	pass
+	pass 
+	
+
+func move_backwards(step):
+	get_move_direction()
+	fighter.set_direction(-move_direction)
+	await get_tree().create_timer(step).timeout
+	fighter.set_direction(0)
+	
+func move_forwards(step):
+	get_move_direction()
+	fighter.set_direction(move_direction)
+	await get_tree().create_timer(step).timeout
+	fighter.set_direction(0)
+
+func get_player_state() -> State:
+	var state: State = player.active_state
+	return state
