@@ -5,4 +5,5 @@ enum ItemType{
 	ingredient,
 	multiplier,
 	booster,
+	doping,
 }

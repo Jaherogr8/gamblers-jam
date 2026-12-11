@@ -5,6 +5,7 @@
 [ext_resource type="Resource" uid="uid://dnqpiod2868sh" path="res://locations/black_market/inventory/items/empty_flask.tres" id="2_kvecq"]
 [ext_resource type="PackedScene" uid="uid://27qkr0efyv32" path="res://locations/black_market/empty_flask.tscn" id="2_v372y"]
 [ext_resource type="Resource" uid="uid://drrvoxfet8r58" path="res://locations/black_market/inventory/items/2. shop item.tres" id="2_waqim"]
+[ext_resource type="Script" uid="uid://ctjqmgl0yaonj" path="res://locations/black_market/inventory/inventory_item.gd" id="3_g3mlo"]
 [ext_resource type="PackedScene" uid="uid://bgsu8yw8yq6gb" path="res://locations/black_market/inventory/inventory_ui.tscn" id="3_otibs"]
 [ext_resource type="Resource" uid="uid://cprbv0qh14klh" path="res://locations/black_market/inventory/player_inventory.tres" id="3_vrnkt"]
 [ext_resource type="PackedScene" uid="uid://jtkk3lhanpvq" path="res://shared/objects/back_button.tscn" id="7_1hy3f"]
@@ -19,15 +20,14 @@ offset_right = 2.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_eoyji")
-item1 = ExtResource("2_kvecq")
 inv = ExtResource("3_vrnkt")
-item2 = ExtResource("2_waqim")
+items = Array[ExtResource("3_g3mlo")]([ExtResource("2_kvecq"), ExtResource("2_waqim"), ExtResource("2_kvecq"), ExtResource("2_kvecq"), ExtResource("2_waqim"), ExtResource("2_waqim"), ExtResource("2_waqim"), ExtResource("2_waqim"), ExtResource("2_waqim"), ExtResource("2_waqim")])
 
 [node name="Shop_Layer" type="ScrollContainer" parent="." unique_id=1762868241]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 0
 offset_left = 86.0
-offset_top = 35.0
+offset_top = 68.0
 offset_right = 694.0
 offset_bottom = 649.0
 
@@ -41,7 +41,7 @@ layout_mode = 2
 text = "Buy 
 "
 
-[node name="item" parent="Shop_Layer/VBoxContainer" unique_id=193006816 instance=ExtResource("2_v372y")]
+[node name="item1" parent="Shop_Layer/VBoxContainer" unique_id=193006816 instance=ExtResource("2_v372y")]
 layout_mode = 2
 item = ExtResource("2_kvecq")
 
@@ -141,5 +141,15 @@ layout_mode = 0
 
 [node name="Inventory_UI" parent="Inventorylayer" unique_id=1684626147 instance=ExtResource("3_otibs")]
 
-[connection signal="pressed" from="Shop_Layer/VBoxContainer/Buy_1" to="." method="_on_button_pressed"]
-[connection signal="pressed" from="Shop_Layer/VBoxContainer/Buy 2" to="." method="_on_buy_2_pressed"]
+[node name="Label" type="Label" parent="." unique_id=2024655397]
+visible = false
+layout_mode = 0
+offset_left = 91.0
+offset_top = 5.0
+offset_right = 696.0
+offset_bottom = 63.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 32
+text = "NOT ENOUGH MONEY!"
+horizontal_alignment = 1
+vertical_alignment = 1

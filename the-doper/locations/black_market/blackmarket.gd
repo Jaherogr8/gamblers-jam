@@ -1,27 +1,19 @@
 extends Control
-
-var buy_value : int =20
-
-@export var item1: InvItem
 @export var inv: Inv
-@export var item2: InvItem
+@onready var buttons: Array = $Shop_Layer/VBoxContainer.get_children().filter(func(node): return node is Button)
 
-func _on_button_pressed() -> void:
-	
-	if GameManager.player_money>=item1.price:
-		GameManager.player_money -= item1.price
-		inv.insert(item1)
+@export var items: Array[InvItem]
 
+func _ready() -> void:
+	for i in buttons.size():
+		buttons[i].pressed.connect(_on_buttton_pressed.bind(i))
 
+func _on_buttton_pressed(index: int):
+	var item = items.get(index)
+	if GameManager.player_money >= item.price:
+		inv.insert(item)
+		GameManager.player_money -= item.price
 	else:
-		print("nicht genügend dinare"+"  scheiß kapitalismus")
-
-
-func _on_buy_2_pressed() -> void:
-		if GameManager.player_money>=item2.price:
-			GameManager.player_money -= item2.price
-			inv.insert(item2)
-
-
-		else:
-			print("nicht genügend dinare"+"  scheiß kapitalismus")
+		$Label.visible = true
+		await get_tree().create_timer(1).timeout
+		$Label.visible = false
