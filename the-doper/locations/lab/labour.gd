@@ -8,13 +8,87 @@ var multiplier: InvItem
 var out_a: InvItem
 var out_b: InvItem
 var out_c: InvItem
-
 @export var inventory: Inv
 @export var dopings: Inv
 
+var white_powder: InvItem = preload("res://locations/black_market/inventory/items/White Powder.tres")
+var leaf: InvItem = preload("res://locations/black_market/inventory/items/Blue Leaf.tres")
+var chem: InvItem = preload("res://locations/black_market/inventory/items/Di-Hydrogen-2,2,3-carbonoxide.tres")
+var plutonium: InvItem = preload("res://locations/black_market/inventory/items/Plutonium.tres")
+
+var speed: InvItem = preload("res://locations/black_market/inventory/dopings/speed.tres")
+var strength: InvItem = preload("res://locations/black_market/inventory/dopings/strength.tres")
+var resistance: InvItem = preload("res://locations/black_market/inventory/dopings/resistance.tres")
+var cooldown: InvItem = preload("res://locations/black_market/inventory/dopings/cooldown.tres")
+var block_percentage: InvItem = preload("res://locations/black_market/inventory/dopings/block_percentage.tres")
+var strong_hit_chance: InvItem = preload("res://locations/black_market/inventory/dopings/strong_hit_percentage.tres")
+
+func _on_brew_pressed() -> void:
+	var outputs: Array = [out_a, out_b, out_c].filter(func(res): return res != null)
+	var inputs: Array = [ingredient_a, ingredient_b]#
+	var output: InvItem
+	var strength = booster.strength if booster else 1
+	
+	if !ingredient_a or !ingredient_b or outputs.is_empty() or ingredient_a == ingredient_b:
+		$Label.visible = true
+		await get_tree().create_timer(1).timeout
+		$Label.visible = false
+		return
+		
+	if inputs.has(white_powder) and inputs.has(leaf):
+		output = speed
+	elif inputs.has(plutonium) and inputs.has(chem):
+		output = strength
+	elif inputs.has(white_powder) and inputs.has(chem):
+		output = resistance
+	elif inputs.has(leaf) and inputs.has(plutonium):
+		output = cooldown
+	elif inputs.has(leaf) and inputs.has(chem):
+		output = block_percentage
+	elif inputs.has(white_powder) and inputs.has(plutonium):
+		output = strong_hit_chance
+	else:
+		return
+
+	var result: InvItem
+	var exists: InvItem = dopings.contains(output.name, strength)
+	result = exists if exists and exists.strength == strength else output.duplicate()
+	result.strength = booster.strength if booster else 1
+	var i = multiplier.strength if multiplier else 1
+	if outputs.size() < i:
+		i = outputs.size()
+		
+	if i > 0 and out_a:
+		out_a = result
+		$brewing_stand/Out_a/TextureRect.texture = output.texture
+		i -= 1
+	if i > 0 and out_b:
+		out_b = result
+		$brewing_stand/Out_b/TextureRect.texture = output.texture
+		i -= 1
+	if i > 0 and out_c:
+		out_c = result
+		$brewing_stand/Out_c/TextureRect.texture = output.texture
+		i -= 1
+
+	clear_input()
+	print(result.strength)
+
+func clear_input():
+	ingredient_a = null
+	$brewing_stand/Ingredient_a/TextureRect.texture = null
+	ingredient_b = null
+	$brewing_stand/Ingredient_b/TextureRect.texture = null
+	booster = null
+	$brewing_stand/Booster/TextureRect.texture = null
+	multiplier = null
+	$brewing_stand/Multiplier/TextureRect.texture = null
+
 func _on_inventory_ui_clicked_on_ingredient(inv_slot: InvSlot, inv: Inv) -> void:
 	var temp = item_in_hand
-	if inv_slot.item and inv_slot.item:
+	if item_in_hand and (inv == inventory and item_in_hand.category == 4 or inv == dopings and item_in_hand.category != 4) :
+		return
+	if inv_slot.item and item_in_hand != inv_slot.item:
 		$item_hand.texture = inv_slot.item.texture
 		item_in_hand = inv_slot.item
 		inv.remove(inv_slot.item)
@@ -164,7 +238,7 @@ func _on_back_button_pressed() -> void:
 		else:
 			dopings.insert(out_c)
 	if item_in_hand:
-		if out_c.category != 4:
+		if item_in_hand.category != 4:
 			inventory.insert(item_in_hand)
 		else:
 			dopings.insert(item_in_hand)
