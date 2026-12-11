@@ -39,5 +39,3 @@ func _ready() -> void:
 	var enemy_animation = enemy_animation.instantiate() as AnimatedSprite2D
 	enemy_fighter.add_child(animated_sprite)
 	enemy_fighter.setup(animated_sprite)
-
-	
