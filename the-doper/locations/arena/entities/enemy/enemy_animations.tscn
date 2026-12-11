@@ -1,9 +1,27 @@
 [gd_scene format=3 uid="uid://d0spjtaok8h82"]
 
 [ext_resource type="Texture2D" uid="uid://dnbhaa6dubgca" path="res://ui/Nur placeholer keine sorge/enemy_uoacejpoder.png" id="1_31bd0"]
+[ext_resource type="Texture2D" uid="uid://cm0c4go17uc64" path="res://shared/placeholder_assets/enemy/enemy_walk_frame0000.png" id="2_b52jv"]
+[ext_resource type="Texture2D" uid="uid://ciqgtnnpjj4aa" path="res://shared/placeholder_assets/enemy/enemy_walk_frame0001.png" id="3_dpba3"]
+[ext_resource type="Texture2D" uid="uid://ceyu3l066ecng" path="res://shared/placeholder_assets/enemy/enemy_walk_frame0002.png" id="4_3hp53"]
+[ext_resource type="Texture2D" uid="uid://djjl3n77me78y" path="res://shared/placeholder_assets/enemy/enemy_walk_frame0003.png" id="5_mpwia"]
+[ext_resource type="Texture2D" uid="uid://dirwphxehirsr" path="res://shared/placeholder_assets/enemy/enemy_walk_frame0004.png" id="6_piraj"]
+[ext_resource type="Texture2D" uid="uid://d3k2ktatdefrj" path="res://shared/placeholder_assets/enemy/enemy_walk_frame0005.png" id="7_4d2ac"]
+[ext_resource type="Texture2D" uid="uid://dspvo7odjlay4" path="res://shared/placeholder_assets/enemy/enemy_walk_frame0006.png" id="8_mo2j0"]
+[ext_resource type="Texture2D" uid="uid://iowlccpaaw6m" path="res://shared/placeholder_assets/enemy/enemy_walk_frame0007.png" id="9_5ie07"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_dy8oy"]
 animations = [{
+"frames": [],
+"loop": 1,
+"name": &"block",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"heavy_attack",
+"speed": 5.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": ExtResource("1_31bd0")
@@ -12,18 +30,41 @@ animations = [{
 "name": &"idle",
 "speed": 5.0
 }, {
+"frames": [],
+"loop": 1,
+"name": &"light_attack",
+"speed": 5.0
+}, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("1_31bd0")
+"texture": ExtResource("2_b52jv")
 }, {
 "duration": 1.0,
-"texture": null
+"texture": ExtResource("3_dpba3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_3hp53")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_mpwia")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_piraj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_4d2ac")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_mo2j0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_5ie07")
 }],
 "loop": 1,
 "name": &"walk",
-"speed": 5.0
+"speed": 12.0
 }]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" unique_id=629179376]
 sprite_frames = SubResource("SpriteFrames_dy8oy")
-animation = &"walk"
+animation = &"block"

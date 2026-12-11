@@ -8,23 +8,22 @@
 [ext_resource type="Texture2D" uid="uid://dhpjvwpg7cxcp" path="res://shared/placeholder_assets/player/frame0002.png" id="3_wm5p0"]
 [ext_resource type="Texture2D" uid="uid://v2gl4fkit3rb" path="res://shared/placeholder_assets/player/frame0003.png" id="4_f55l6"]
 [ext_resource type="Texture2D" uid="uid://co7clhdpj5gpp" path="res://shared/placeholder_assets/player/heavy_attack_frame0001.png" id="4_l24m6"]
-[ext_resource type="Texture2D" uid="uid://cgnl2dcsbrdwo" path="res://shared/placeholder_assets/player/walk_frame0000.png" id="5_4ub0m"]
+[ext_resource type="Texture2D" uid="uid://cg72ntj68u3oe" path="res://shared/placeholder_assets/player/walk_frame0000.png" id="5_4ub0m"]
 [ext_resource type="Texture2D" uid="uid://3yyjnt6d4och" path="res://shared/placeholder_assets/player/heavy_attack_frame0002.png" id="5_x2ua3"]
-[ext_resource type="Texture2D" uid="uid://hfkjk5p0sygb" path="res://shared/placeholder_assets/player/walk_frame0001.png" id="6_cdfbr"]
+[ext_resource type="Texture2D" uid="uid://c84h1qifcvw4n" path="res://shared/placeholder_assets/player/walk_frame0001.png" id="6_cdfbr"]
 [ext_resource type="Texture2D" uid="uid://cbawnclgsp0qk" path="res://shared/placeholder_assets/player/heavy_attack_frame0003.png" id="6_ng3js"]
 [ext_resource type="Texture2D" uid="uid://bqj03re62jmwp" path="res://shared/placeholder_assets/player/heavy_attack_frame0004.png" id="7_l2hmk"]
-[ext_resource type="Texture2D" uid="uid://0ohsqfebwkyw" path="res://shared/placeholder_assets/player/walk_frame0002.png" id="7_u0k0k"]
-[ext_resource type="Texture2D" uid="uid://caxe8nnriyxyt" path="res://shared/placeholder_assets/player/walk_frame0003.png" id="8_4t04u"]
+[ext_resource type="Texture2D" uid="uid://cgy6qslxalmgt" path="res://shared/placeholder_assets/player/walk_frame0002.png" id="7_u0k0k"]
+[ext_resource type="Texture2D" uid="uid://b82bppasd1wvv" path="res://shared/placeholder_assets/player/walk_frame0003.png" id="8_4t04u"]
 [ext_resource type="Texture2D" uid="uid://dpccx11gy7ssw" path="res://shared/placeholder_assets/player/heavy_attack_frame0005.png" id="8_4v3fg"]
-[ext_resource type="Texture2D" uid="uid://5vjccuxvp40u" path="res://shared/placeholder_assets/player/walk_frame0004.png" id="9_4ek02"]
+[ext_resource type="Texture2D" uid="uid://cu368xf5hj7f1" path="res://shared/placeholder_assets/player/walk_frame0004.png" id="9_4ek02"]
 [ext_resource type="Texture2D" uid="uid://txboxv0jdpi7" path="res://shared/placeholder_assets/player/heavy_attack_frame0006.png" id="9_nqp6d"]
 [ext_resource type="Texture2D" uid="uid://dpmao8vt2o1aa" path="res://shared/placeholder_assets/player/heavy_attack_frame0007.png" id="10_t6kx7"]
-[ext_resource type="Texture2D" uid="uid://c1onvrencuun2" path="res://shared/placeholder_assets/player/walk_frame0005.png" id="10_ujq0b"]
+[ext_resource type="Texture2D" uid="uid://cpvqbsol125cs" path="res://shared/placeholder_assets/player/walk_frame0005.png" id="10_ujq0b"]
 [ext_resource type="Texture2D" uid="uid://pd13pfqfpc8w" path="res://shared/placeholder_assets/player/heavy_attack_frame0008.png" id="11_33qh8"]
-[ext_resource type="Texture2D" uid="uid://bjewk07cptajn" path="res://shared/placeholder_assets/player/walk_frame0006.png" id="11_xnl3d"]
+[ext_resource type="Texture2D" uid="uid://cbs8886d3nt5t" path="res://shared/placeholder_assets/player/walk_frame0006.png" id="11_xnl3d"]
 [ext_resource type="Texture2D" uid="uid://dbc05fmyknflj" path="res://shared/placeholder_assets/player/heavy_attack_frame0009.png" id="12_jcn4h"]
-[ext_resource type="Texture2D" uid="uid://d15neyy5vnxqo" path="res://shared/placeholder_assets/player/walk_frame0007.png" id="12_x7yl7"]
-[ext_resource type="Texture2D" uid="uid://bv2tnimhjvppu" path="res://shared/placeholder_assets/player/walk_frame0008.png" id="13_0stkg"]
+[ext_resource type="Texture2D" uid="uid://gdosyudf8np" path="res://shared/placeholder_assets/player/walk_frame0007.png" id="12_x7yl7"]
 [ext_resource type="Texture2D" uid="uid://cwvaep2vwdgqn" path="res://shared/placeholder_assets/player/light_attack_frame0000.png" id="17_l2hmk"]
 [ext_resource type="Texture2D" uid="uid://dp5vc15d65lv5" path="res://shared/placeholder_assets/player/light_attack_frame0001.png" id="18_4v3fg"]
 [ext_resource type="Texture2D" uid="uid://bud5535lioh32" path="res://shared/placeholder_assets/player/light_attack_frame0002.png" id="19_nqp6d"]
@@ -136,9 +135,6 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("12_x7yl7")
-}, {
-"duration": 1.0,
-"texture": ExtResource("13_0stkg")
 }],
 "loop": 1,
 "name": &"walk",
@@ -148,6 +144,8 @@ animations = [{
 [node name="PlayerSprites" type="AnimatedSprite2D" unique_id=493882169]
 position = Vector2(-1, 0)
 sprite_frames = SubResource("SpriteFrames_lasee")
-animation = &"light_attack"
+animation = &"walk"
 autoplay = "idle"
+frame = 1
+frame_progress = 0.8011368
 offset = Vector2(1, 0)
