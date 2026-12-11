@@ -1,14 +1,16 @@
 [gd_scene format=3 uid="uid://cycv8xb7afogt"]
 
+[ext_resource type="Script" uid="uid://dv6scu80ca1xs" path="res://locations/lab/doping_inv.gd" id="1_6fgam"]
 [ext_resource type="PackedScene" uid="uid://b5nyrt1ppv7q2" path="res://locations/black_market/inventory/doping_slot.tscn" id="1_iyhl3"]
 
-[node name="Control" type="Control" unique_id=25341911]
+[node name="doping_inv" type="Control" unique_id=25341911]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_6fgam")
 
 [node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=23040239]
 layout_mode = 0

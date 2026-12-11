@@ -23,6 +23,7 @@ GameManager="*uid://5v0bxcu0k5aj"
 
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+mouse_cursor/custom_image="uid://f505mxxny7xl"
 
 [input]
 

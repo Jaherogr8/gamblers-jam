@@ -12,17 +12,17 @@ var out_c: InvItem
 @export var inventory: Inv
 @export var dopings: Inv
 
-func _on_inventory_ui_clicked_on_ingredient(inv_slot: InvSlot) -> void:
+func _on_inventory_ui_clicked_on_ingredient(inv_slot: InvSlot, inv: Inv) -> void:
 	var temp = item_in_hand
 	if inv_slot.item and inv_slot.item:
 		$item_hand.texture = inv_slot.item.texture
 		item_in_hand = inv_slot.item
-		inventory.remove(inv_slot.item)
+		inv.remove(inv_slot.item)
 	else:
 		item_in_hand = null
 		$item_hand.texture = null
 	if temp:
-		inventory.insert(temp)
+		inv.insert(temp)
 
 
 

@@ -1,0 +1,51 @@
+﻿[No]
+Path=my-cursor (13).cur
+
+[SizeAll]
+Path=my-cursor (12).cur
+
+[SizeWE]
+Path=my-cursor (11).cur
+
+[SizeNS]
+Path=my-cursor (10).cur
+
+[Person]
+Path=my-cursor (9).cur
+
+[Pin]
+Path=my-cursor (8).cur
+
+[Hand]
+Path=Link (7).cur
+
+[SizeNESW]
+Path=NEResize (3).cur
+
+[Arrow]
+Path=Normal (3).cur
+
+[SizeNWSE]
+Path=NWResize (3).cur
+
+[NWPen]
+Path=pencil (3).cur
+
+[Crosshair]
+Path=Precision (4).cur
+
+[IBeam]
+Path=Text (6).cur
+
+[Wait]
+Path=Wait_32-48-64 (4).ani
+
+[UpArrow]
+Path=Alternate (5).cur
+
+[AppStarting]
+Path=AppStarting_32-48-64 (4).ani
+
+[Help]
+Path=Help (6).cur
+

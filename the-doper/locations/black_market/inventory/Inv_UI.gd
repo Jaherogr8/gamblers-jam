@@ -27,4 +27,4 @@ func close():
 	is_open = false
 	
 func _on_slot_pressed(inv_slot: InvSlot):
-	clicked_on_ingredient.emit(inv_slot)
+	clicked_on_ingredient.emit(inv_slot, inv)

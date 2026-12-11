@@ -160,3 +160,4 @@ offset_right = -21.0
 [connection signal="pressed" from="brewing_stand/Out_a" to="." method="_on_out_a_pressed"]
 [connection signal="pressed" from="brewing_stand/Out_b" to="." method="_on_out_b_pressed"]
 [connection signal="pressed" from="brewing_stand/Out_c" to="." method="_on_out_c_pressed"]
+[connection signal="clicked_on_ingredient" from="dopings" to="." method="_on_inventory_ui_clicked_on_ingredient"]
