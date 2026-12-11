@@ -1,6 +1,5 @@
 [gd_scene format=3 uid="uid://dpjcxrtdcmiga"]
 
-[ext_resource type="Texture2D" uid="uid://de37rw11dqne2" path="res://shared/placeholder_assets/Enemy.png" id="1_5ne4r"]
 [ext_resource type="Script" uid="uid://b8xcb2fxt503r" path="res://locations/arena/entities/enemy/fighter.gd" id="1_x4m2h"]
 [ext_resource type="Script" uid="uid://blyv0ypycpasu" path="res://locations/arena/entities/statemaschine/statemachine/state_machine.gd" id="3_j4xul"]
 [ext_resource type="Script" uid="uid://iqf2xmscedal" path="res://locations/arena/entities/statemaschine/idle_state.gd" id="4_8rju2"]
@@ -9,17 +8,6 @@
 [ext_resource type="Script" uid="uid://doqelvj4qiwfa" path="res://locations/arena/entities/statemaschine/light_attack_state.gd" id="6_gs1ad"]
 [ext_resource type="Script" uid="uid://dtqq28vvq3afs" path="res://locations/arena/entities/statemaschine/block_state.gd" id="7_0wuvh"]
 [ext_resource type="Script" uid="uid://cuvvkr6urqcmu" path="res://locations/arena/entities/statemaschine/heavy_attack_idle.gd" id="7_uuj2u"]
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_ql73s"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("1_5ne4r")
-}],
-"loop": 1,
-"name": &"default",
-"speed": 5.0
-}]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_x4m2h"]
 size = Vector2(128, 384)
@@ -42,12 +30,6 @@ _data = {
 
 [node name="Fighter" type="CharacterBody2D" unique_id=450108519]
 script = ExtResource("1_x4m2h")
-
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=593068056]
-position = Vector2(684, -88)
-scale = Vector2(2.671875, 2)
-sprite_frames = SubResource("SpriteFrames_ql73s")
-offset = Vector2(-256, 44)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1855383095]
 scale = Vector2(2.667, 2)

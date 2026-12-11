@@ -1,9 +1,12 @@
 [gd_scene format=3 uid="uid://d0spjtaok8h82"]
 
-[ext_resource type="Texture2D" uid="uid://dnbhaa6dubgca" path="res://ui/Nur placeholer keine sorge/enemy_uoacejpoder.png" id="1_31bd0"]
+[ext_resource type="Texture2D" uid="uid://pjfr7lesrqvr" path="res://shared/placeholder_assets/enemy/enemy_idle_frame0000.png" id="1_mpwia"]
 [ext_resource type="Texture2D" uid="uid://cm0c4go17uc64" path="res://shared/placeholder_assets/enemy/enemy_walk_frame0000.png" id="2_b52jv"]
+[ext_resource type="Texture2D" uid="uid://dmvj8jk4ip0ts" path="res://shared/placeholder_assets/enemy/enemy_idle_frame0001.png" id="2_piraj"]
+[ext_resource type="Texture2D" uid="uid://crgy80x5hms5l" path="res://shared/placeholder_assets/enemy/enemy_idle_frame0002.png" id="3_4d2ac"]
 [ext_resource type="Texture2D" uid="uid://ciqgtnnpjj4aa" path="res://shared/placeholder_assets/enemy/enemy_walk_frame0001.png" id="3_dpba3"]
 [ext_resource type="Texture2D" uid="uid://ceyu3l066ecng" path="res://shared/placeholder_assets/enemy/enemy_walk_frame0002.png" id="4_3hp53"]
+[ext_resource type="Texture2D" uid="uid://dmn7dyio6wong" path="res://shared/placeholder_assets/enemy/enemy_idle_frame0003.png" id="4_mo2j0"]
 [ext_resource type="Texture2D" uid="uid://djjl3n77me78y" path="res://shared/placeholder_assets/enemy/enemy_walk_frame0003.png" id="5_mpwia"]
 [ext_resource type="Texture2D" uid="uid://dirwphxehirsr" path="res://shared/placeholder_assets/enemy/enemy_walk_frame0004.png" id="6_piraj"]
 [ext_resource type="Texture2D" uid="uid://d3k2ktatdefrj" path="res://shared/placeholder_assets/enemy/enemy_walk_frame0005.png" id="7_4d2ac"]
@@ -24,11 +27,20 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("1_31bd0")
+"texture": ExtResource("1_mpwia")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_piraj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_4d2ac")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_mo2j0")
 }],
 "loop": 1,
 "name": &"idle",
-"speed": 5.0
+"speed": 13.0
 }, {
 "frames": [],
 "loop": 1,
@@ -67,4 +79,5 @@ animations = [{
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" unique_id=629179376]
 sprite_frames = SubResource("SpriteFrames_dy8oy")
-animation = &"block"
+animation = &"idle"
+frame_progress = 0.42435944
