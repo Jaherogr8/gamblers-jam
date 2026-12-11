@@ -1,5 +1,5 @@
 extends Node
-var player_money : int = 50
+var player_money : int = 5000
 var player_strength : int = 0
 var player_health : int = 0
 var player_stamina: int = 0
