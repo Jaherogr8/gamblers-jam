@@ -2,6 +2,7 @@ extends CharacterBody2D
 class_name Fighter
 
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
+@onready var hitbox: Area2D = $Hitbox
 
 @export var speed: float = 1000
 @export var blocking_speed: float = 250
@@ -22,6 +23,20 @@ func _physics_process(_delta: float) -> void:
 	move_and_slide()
 func set_direction(move_direction: float)-> void:
 	direction = move_direction
+	var spriteframes: = get_child(5)
+
+
+	if !spriteframes== animated_sprite:
+		
+		print("dein scheiß spriteframe ist kein spriteframe")
+		return
+	if move_direction==1:
+		spriteframes.flip_h=false
+
+	if move_direction==-1:
+		spriteframes.flip_h=true
+
+
 func set_heavy_attack()-> void:
 	heavy_attack = true
 func set_light_attack()-> void:
@@ -35,3 +50,7 @@ func deactivat_light_attack()-> void:
 func deactivate_heavy_attack()-> void:
 	print("test")
 	heavy_attack = false
+
+
+func _on_hurt_box_entered(area: Area2D) -> void:
+	print("du wurdest gefingert")

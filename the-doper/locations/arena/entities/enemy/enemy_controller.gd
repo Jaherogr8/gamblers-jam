@@ -5,7 +5,7 @@ var fighter : Fighter
 var distance_to_player: float 
 var player: Fighter
 var relative_pos_to_player: float
-var hit_range: int=50
+var hit_range: int=500
 var move_direction: int=0
 var distance_to_nearest_wall: float
 
@@ -21,6 +21,7 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _physics_process(delta: float) -> void:
+	fighter.set_direction(0)
 	check_distance_to_player()
 	check_distance_to_wall()
 	if distance_to_player> hit_range:

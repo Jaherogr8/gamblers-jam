@@ -10,11 +10,18 @@
 [ext_resource type="Script" uid="uid://cuvvkr6urqcmu" path="res://locations/arena/entities/statemaschine/heavy_attack_idle.gd" id="7_uuj2u"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_x4m2h"]
-size = Vector2(128, 384)
+size = Vector2(104.23697, 437)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kpr0l"]
+size = Vector2(364, 874)
 
 [sub_resource type="Animation" id="Animation_uuj2u"]
 resource_name = "heavy_attack"
 length = 0.8333350434618071
+step = 0.016666668
+
+[sub_resource type="Animation" id="Animation_8qltm"]
+resource_name = "idle"
 step = 0.016666668
 
 [sub_resource type="Animation" id="Animation_gs1ad"]
@@ -22,10 +29,29 @@ resource_name = "light_attack"
 length = 0.33333334
 step = 0.016666668
 
+[sub_resource type="Animation" id="Animation_lsim4"]
+resource_name = "walk"
+length = 12.0
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CollisionShape2D:shape")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 1,
+"values": []
+}
+
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_uuj2u"]
 _data = {
 &"heavy_attack": SubResource("Animation_uuj2u"),
-&"light_attack": SubResource("Animation_gs1ad")
+&"idle": SubResource("Animation_8qltm"),
+&"light_attack": SubResource("Animation_gs1ad"),
+&"walk": SubResource("Animation_lsim4")
 }
 
 [node name="Fighter" type="CharacterBody2D" unique_id=450108519]
@@ -34,6 +60,13 @@ script = ExtResource("1_x4m2h")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1855383095]
 scale = Vector2(2.667, 2)
 shape = SubResource("RectangleShape2D_x4m2h")
+
+[node name="HurtBox" type="Area2D" parent="." unique_id=70040987]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HurtBox" unique_id=545855231]
+shape = SubResource("RectangleShape2D_kpr0l")
 
 [node name="StateMachine" type="Node" parent="." unique_id=1080876092 node_paths=PackedStringArray("initial_state")]
 script = ExtResource("3_j4xul")
@@ -80,6 +113,13 @@ metadata/_custom_type_script = "uid://3ek2c48wqgtb"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=921595771]
 libraries/ = SubResource("AnimationLibrary_uuj2u")
+autoplay = &"walk"
 
+[node name="Hitbox" type="Area2D" parent="." unique_id=831343658]
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=1443893945]
+
+[connection signal="area_entered" from="HurtBox" to="." method="_on_hurt_box_entered"]
 [connection signal="animation_finished" from="AnimationPlayer" to="StateMachine/LightAttack" method="_on_animation_player_animation_finished"]
 [connection signal="animation_finished" from="AnimationPlayer" to="StateMachine/HeavyAttack" method="_on_animation_player_animation_finished"]

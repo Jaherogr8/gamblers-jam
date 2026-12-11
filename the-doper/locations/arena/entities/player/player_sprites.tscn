@@ -79,16 +79,16 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("13_ng3js")
-}, {
-"duration": 1.0,
 "texture": ExtResource("14_l2hmk")
 }, {
 "duration": 1.0,
-"texture": ExtResource("15_4v3fg")
+"texture": ExtResource("13_ng3js")
 }, {
 "duration": 1.0,
 "texture": ExtResource("16_nqp6d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_4v3fg")
 }],
 "loop": 1,
 "name": &"idle",
@@ -142,7 +142,6 @@ animations = [{
 }]
 
 [node name="PlayerSprites" type="AnimatedSprite2D" unique_id=493882169]
-position = Vector2(-1, 0)
 sprite_frames = SubResource("SpriteFrames_lasee")
 animation = &"idle"
 autoplay = "idle"

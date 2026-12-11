@@ -3,7 +3,7 @@ extends Node2D
 @export var fighter_scene: PackedScene
 @export var enemy_scene: PackedScene
 @export var player_animations: PackedScene
-@export var enemy_animation: PackedScene
+@export var enemy_animations: PackedScene
 
 var player_spawn: Vector2 =Vector2(100, 20)
 var enemy_spawn: Vector2 = Vector2(00,20)
@@ -36,6 +36,6 @@ func _ready() -> void:
 	add_child(enemy_controller)
 	enemy_controller.setup(enemy_fighter)
 	#enemy_animation
-	var enemy_animation = enemy_animation.instantiate() as AnimatedSprite2D
-	enemy_fighter.add_child(animated_sprite)
-	enemy_fighter.setup(animated_sprite)
+	var animated_sprite_2 = enemy_animations.instantiate() as AnimatedSprite2D
+	enemy_fighter.add_child(animated_sprite_2)
+	enemy_fighter.setup(animated_sprite_2)
