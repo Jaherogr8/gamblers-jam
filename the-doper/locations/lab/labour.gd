@@ -149,10 +149,10 @@ func _on_back_button_pressed() -> void:
 	if multiplier:
 		inventory.insert(multiplier)
 	if out_a:
-		if out_a.inventory == 0:
+		if out_a.category != 4:
 			inventory.insert(out_a)
 		else:
-			pass
+			dopings.insert(out_a)
 	if out_b:
 		inventory.insert(out_b)
 	if out_c:

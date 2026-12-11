@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://3pt4yyo82ty2"]
+
+[ext_resource type="Script" uid="uid://dxhr3a4gxhhjk" path="res://locations/black_market/inventory/buy.gd" id="1_7q6tg"]
+
+[node name="buy" type="Button" unique_id=1312756608]
+script = ExtResource("1_7q6tg")
