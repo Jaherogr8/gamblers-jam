@@ -3,10 +3,12 @@ class_name Fighter
 
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 @onready var hitbox: Area2D = $Hitbox
+@onready var state_machine: StateMachine = $StateMachine
 
 @export var speed: float = 1000
 @export var blocking_speed: float = 250
 var got_hit: bool
+var active_state : State
 var direction: float = 0
 var light_attack : bool = false
 var heavy_attack : bool = false
@@ -55,4 +57,8 @@ func deactivate_heavy_attack()-> void:
 func _on_hurt_box_entered(area: Area2D) -> void:
 	got_hit=true
 	print("du wurdest gefingert")
+	
+func state_changed(state: State) -> void:
+	active_state = state
+	
 	

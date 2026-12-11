@@ -76,12 +76,13 @@ script = ExtResource("3_j4xul")
 initial_state = NodePath("Idle")
 metadata/_custom_type_script = "uid://blyv0ypycpasu"
 
-[node name="Idle" type="Node" parent="StateMachine" unique_id=21736157 node_paths=PackedStringArray("move_state", "block_state", "light_attack_state", "heavy_attack_state")]
+[node name="Idle" type="Node" parent="StateMachine" unique_id=21736157 node_paths=PackedStringArray("move_state", "block_state", "light_attack_state", "heavy_attack_state", "got_hit")]
 script = ExtResource("4_8rju2")
 move_state = NodePath("../Move")
 block_state = NodePath("../Block")
 light_attack_state = NodePath("../LightAttack")
 heavy_attack_state = NodePath("../HeavyAttack")
+got_hit = NodePath("../Got_Hit")
 metadata/_custom_type_script = "uid://3ek2c48wqgtb"
 
 [node name="Move" type="Node" parent="StateMachine" unique_id=361768268 node_paths=PackedStringArray("idle_state", "block_state", "light_attack_state", "heavy_attack_state")]
