@@ -7,11 +7,16 @@
 [ext_resource type="Texture2D" uid="uid://dmvj8jk4ip0ts" path="res://shared/placeholder_assets/enemy/enemy_idle_frame0001.png" id="2_piraj"]
 [ext_resource type="Texture2D" uid="uid://crgy80x5hms5l" path="res://shared/placeholder_assets/enemy/enemy_idle_frame0002.png" id="3_4d2ac"]
 [ext_resource type="Texture2D" uid="uid://ciqgtnnpjj4aa" path="res://shared/placeholder_assets/enemy/enemy_walk_frame0001.png" id="3_dpba3"]
+[ext_resource type="Texture2D" uid="uid://q42kqn3faxv2" path="res://shared/placeholder_assets/enemy/enemy_hurt_frame0000.png" id="3_qyvcm"]
 [ext_resource type="Texture2D" uid="uid://ceyu3l066ecng" path="res://shared/placeholder_assets/enemy/enemy_walk_frame0002.png" id="4_3hp53"]
+[ext_resource type="Texture2D" uid="uid://h85w83t0tcrb" path="res://shared/placeholder_assets/enemy/enemy_hurt_frame0001.png" id="4_5wpba"]
 [ext_resource type="Texture2D" uid="uid://dmn7dyio6wong" path="res://shared/placeholder_assets/enemy/enemy_idle_frame0003.png" id="4_mo2j0"]
 [ext_resource type="Texture2D" uid="uid://djjl3n77me78y" path="res://shared/placeholder_assets/enemy/enemy_walk_frame0003.png" id="5_mpwia"]
+[ext_resource type="Texture2D" uid="uid://bymcwhjinp1ph" path="res://shared/placeholder_assets/enemy/enemy_hurt_frame0002.png" id="5_yv4yp"]
+[ext_resource type="Texture2D" uid="uid://dpdoled4nif23" path="res://shared/placeholder_assets/enemy/enemy_hurt_frame0003.png" id="6_ncy0l"]
 [ext_resource type="Texture2D" uid="uid://dirwphxehirsr" path="res://shared/placeholder_assets/enemy/enemy_walk_frame0004.png" id="6_piraj"]
 [ext_resource type="Texture2D" uid="uid://d3k2ktatdefrj" path="res://shared/placeholder_assets/enemy/enemy_walk_frame0005.png" id="7_4d2ac"]
+[ext_resource type="Texture2D" uid="uid://xuhuxg1egy5p" path="res://shared/placeholder_assets/enemy/enemy_hurt_frame0004.png" id="7_mspbm"]
 [ext_resource type="Texture2D" uid="uid://hi4wxpossdo5" path="res://shared/placeholder_assets/enemy/enemy_light_attack_frame0001.png" id="7_wxky3"]
 [ext_resource type="Texture2D" uid="uid://d2pargfx6qaqv" path="res://shared/placeholder_assets/enemy/enemy_light_attack_frame0002.png" id="8_06tbt"]
 [ext_resource type="Texture2D" uid="uid://dspvo7odjlay4" path="res://shared/placeholder_assets/enemy/enemy_walk_frame0006.png" id="8_mo2j0"]
@@ -36,6 +41,26 @@ animations = [{
 "loop": 1,
 "name": &"heavy_attack",
 "speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_qyvcm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_5wpba")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_yv4yp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_ncy0l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_mspbm")
+}],
+"loop": 0,
+"name": &"hurt",
+"speed": 12.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -103,4 +128,6 @@ animations = [{
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" unique_id=629179376]
 sprite_frames = SubResource("SpriteFrames_dy8oy")
-animation = &"light_attack"
+animation = &"hurt"
+frame = 4
+frame_progress = 1.0
