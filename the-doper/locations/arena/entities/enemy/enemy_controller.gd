@@ -25,8 +25,8 @@ func _physics_process(delta: float) -> void:
 	check_distance_to_wall()
 	if distance_to_player> hit_range:
 		move_in_range()
-	print(player.position, "player_position")
-	print(distance_to_player)
+
+
 func bait() -> void:
 	get_move_direction()
 	var bait_factor=10
@@ -46,12 +46,10 @@ func light_attack() -> void:
 	
 func check_distance_to_wall() :
 	distance_to_nearest_wall =  min(abs(global_position.x-pos_wall_left), abs(global_position.x- pos_wall_right))
-	print(global_position,  "global_position")
-	print(position, "position")
-	
+
 
 func check_distance_to_player():
-	distance_to_player= global_position.distance_to(player.position)
+	distance_to_player= fighter.global_position.distance_to(player.position)
 	
 func move_in_range():
 	get_move_direction()
@@ -66,3 +64,6 @@ func get_move_direction():
 		move_direction=1
 	else:
 		move_direction=0
+
+func dodge() -> void:
+	pass
