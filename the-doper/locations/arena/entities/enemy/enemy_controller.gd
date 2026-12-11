@@ -47,11 +47,11 @@ func light_attack() -> void:
 func check_distance_to_wall() :
 	distance_to_nearest_wall =  min(abs(global_position.x-pos_wall_left), abs(global_position.x- pos_wall_right))
 	print(global_position,  "global_position")
-	print(position, "position")
+	print(fighter.position, "position")
 	
 
 func check_distance_to_player():
-	distance_to_player= global_position.distance_to(player.position)
+	distance_to_player= fighter.global_position.distance_to(player.position)
 	
 func move_in_range():
 	get_move_direction()
