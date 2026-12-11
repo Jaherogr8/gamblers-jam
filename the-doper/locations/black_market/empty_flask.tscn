@@ -1,32 +1,16 @@
-[gd_scene format=3 uid="uid://27qkr0efyv32"]
+[gd_scene format=3 uid="uid://5vfc6i1d8ia3"]
 
-[ext_resource type="Resource" uid="uid://drrvoxfet8r58" path="res://locations/black_market/inventory/items/2. shop item.tres" id="1_m126o"]
+[ext_resource type="Script" uid="uid://cwp8sxqu8cpcq" path="res://locations/black_market/shop_item.gd" id="1_m126o"]
 [ext_resource type="Texture2D" uid="uid://crd1d7oo5mo13" path="res://ui/Nur placeholer keine sorge/Transperent/Icon27.png" id="1_wbymh"]
 
-[sub_resource type="GDScript" id="GDScript_n0m3x"]
-script/source = "extends Control
-@onready var sprite_2d: TextureRect = $Sprite2D
-
-@export var item: InvItem
-
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	sprite_2d.texture=item.texture
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
-"
-
-[node name="empty_flask" type="Control" unique_id=1488921675]
+[node name="shop_item" type="Control" unique_id=1488921675]
 custom_minimum_size = Vector2(160, 160)
 layout_mode = 3
 anchor_right = 0.13900001
 anchor_bottom = 0.24700001
 offset_right = -0.12802124
 offset_bottom = -0.055999756
-script = SubResource("GDScript_n0m3x")
-item = ExtResource("1_m126o")
+script = ExtResource("1_m126o")
 
 [node name="Sprite2D" type="TextureRect" parent="." unique_id=331827708]
 custom_minimum_size = Vector2(160, 160)
@@ -36,3 +20,19 @@ offset_bottom = 80.0
 texture = ExtResource("1_wbymh")
 expand_mode = 1
 stretch_mode = 5
+
+[node name="price" type="Label" parent="." unique_id=511537436]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 128.0
+offset_right = 176.0
+offset_bottom = 151.0
+text = "$$"
+
+[node name="name" type="Label" parent="." unique_id=1635287512]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 10.0
+offset_right = 180.0
+offset_bottom = 33.0
+text = "name"

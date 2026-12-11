@@ -10,7 +10,7 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
 
-	money_counter.text =str(GameManager.player_money)
+	money_counter.text = str(GameManager.player_money) + "$"
 
 		
 

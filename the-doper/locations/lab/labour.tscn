@@ -4,13 +4,16 @@
 [ext_resource type="Script" uid="uid://l4ijmmybwash" path="res://locations/lab/labour.gd" id="1_hqaff"]
 [ext_resource type="Resource" uid="uid://cprbv0qh14klh" path="res://locations/black_market/inventory/player_inventory.tres" id="2_jxcp3"]
 [ext_resource type="PackedScene" uid="uid://bgsu8yw8yq6gb" path="res://locations/black_market/inventory/inventory_ui.tscn" id="3_bwdhg"]
+[ext_resource type="Resource" uid="uid://b6fyrygh8jfqm" path="res://locations/black_market/inventory/dopings.tres" id="3_jxcp3"]
 [ext_resource type="Script" uid="uid://c2yxl1wj70lc7" path="res://locations/lab/item_hand.gd" id="5_16eib"]
+[ext_resource type="PackedScene" uid="uid://cycv8xb7afogt" path="res://locations/black_market/inventory/doping_inv.tscn" id="7_7ebxr"]
 
 [node name="laboratory" type="Control" unique_id=145478198]
 layout_mode = 3
 anchors_preset = 0
 script = ExtResource("1_hqaff")
 inventory = ExtResource("2_jxcp3")
+dopings = ExtResource("3_jxcp3")
 
 [node name="back_button" parent="." unique_id=1009288893 instance=ExtResource("1_d62s0")]
 layout_mode = 0
@@ -40,9 +43,9 @@ script = ExtResource("5_16eib")
 
 [node name="Ingredient_a" type="Button" parent="brewing_stand" unique_id=2131052121]
 offset_left = 277.0
-offset_top = 162.0
+offset_top = 211.0
 offset_right = 317.0
-offset_bottom = 202.0
+offset_bottom = 251.0
 scale = Vector2(2, 2)
 
 [node name="TextureRect" type="TextureRect" parent="brewing_stand/Ingredient_a" unique_id=1616335036]
@@ -55,9 +58,9 @@ stretch_mode = 5
 
 [node name="Ingredient_b" type="Button" parent="brewing_stand" unique_id=558653452]
 offset_left = 464.0
-offset_top = 163.0
+offset_top = 212.0
 offset_right = 504.0
-offset_bottom = 203.0
+offset_bottom = 252.0
 scale = Vector2(2, 2)
 
 [node name="TextureRect" type="TextureRect" parent="brewing_stand/Ingredient_b" unique_id=682152793]
@@ -70,9 +73,9 @@ stretch_mode = 5
 
 [node name="Booster" type="Button" parent="brewing_stand" unique_id=1729674027]
 offset_left = 78.0
-offset_top = 104.0
+offset_top = 153.0
 offset_right = 118.0
-offset_bottom = 144.0
+offset_bottom = 193.0
 scale = Vector2(2, 2)
 
 [node name="TextureRect" type="TextureRect" parent="brewing_stand/Booster" unique_id=1896616545]
@@ -85,9 +88,9 @@ stretch_mode = 5
 
 [node name="Multiplier" type="Button" parent="brewing_stand" unique_id=244511813]
 offset_left = 657.0
-offset_top = 106.0
+offset_top = 155.0
 offset_right = 697.0
-offset_bottom = 146.0
+offset_bottom = 195.0
 scale = Vector2(2, 2)
 
 [node name="TextureRect" type="TextureRect" parent="brewing_stand/Multiplier" unique_id=51719567]
@@ -100,9 +103,9 @@ stretch_mode = 5
 
 [node name="Out_a" type="Button" parent="brewing_stand" unique_id=2068014671]
 offset_left = 172.0
-offset_top = 476.0
+offset_top = 525.0
 offset_right = 212.0
-offset_bottom = 516.0
+offset_bottom = 565.0
 scale = Vector2(2, 2)
 
 [node name="TextureRect" type="TextureRect" parent="brewing_stand/Out_a" unique_id=796826361]
@@ -115,9 +118,9 @@ stretch_mode = 5
 
 [node name="Out_b" type="Button" parent="brewing_stand" unique_id=2133187600]
 offset_left = 393.0
-offset_top = 476.0
+offset_top = 525.0
 offset_right = 433.0
-offset_bottom = 516.0
+offset_bottom = 565.0
 scale = Vector2(2, 2)
 
 [node name="TextureRect" type="TextureRect" parent="brewing_stand/Out_b" unique_id=303335625]
@@ -130,9 +133,9 @@ stretch_mode = 5
 
 [node name="Out_c" type="Button" parent="brewing_stand" unique_id=1714835053]
 offset_left = 605.0
-offset_top = 478.0
+offset_top = 527.0
 offset_right = 645.0
-offset_bottom = 518.0
+offset_bottom = 567.0
 scale = Vector2(2, 2)
 
 [node name="TextureRect" type="TextureRect" parent="brewing_stand/Out_c" unique_id=2035773071]
@@ -142,6 +145,11 @@ offset_right = 40.0
 offset_bottom = 40.0
 expand_mode = 1
 stretch_mode = 5
+
+[node name="dopings" parent="." unique_id=25341911 instance=ExtResource("7_7ebxr")]
+layout_mode = 1
+offset_left = -21.0
+offset_right = -21.0
 
 [connection signal="pressed" from="back_button" to="." method="_on_back_button_pressed"]
 [connection signal="clicked_on_ingredient" from="Inventory_UI" to="." method="_on_inventory_ui_clicked_on_ingredient"]

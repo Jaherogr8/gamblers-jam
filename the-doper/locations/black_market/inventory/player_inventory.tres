@@ -23,7 +23,27 @@ metadata/_custom_type_script = "uid://cuklinluqcpfc"
 script = ExtResource("2_qgfj7")
 metadata/_custom_type_script = "uid://cuklinluqcpfc"
 
+[sub_resource type="Resource" id="Resource_4bi10"]
+script = ExtResource("2_qgfj7")
+metadata/_custom_type_script = "uid://cuklinluqcpfc"
+
+[sub_resource type="Resource" id="Resource_acp8k"]
+script = ExtResource("2_qgfj7")
+metadata/_custom_type_script = "uid://cuklinluqcpfc"
+
+[sub_resource type="Resource" id="Resource_tdtl5"]
+script = ExtResource("2_qgfj7")
+metadata/_custom_type_script = "uid://cuklinluqcpfc"
+
+[sub_resource type="Resource" id="Resource_0qpto"]
+script = ExtResource("2_qgfj7")
+metadata/_custom_type_script = "uid://cuklinluqcpfc"
+
+[sub_resource type="Resource" id="Resource_celu4"]
+script = ExtResource("2_qgfj7")
+metadata/_custom_type_script = "uid://cuklinluqcpfc"
+
 [resource]
 script = ExtResource("3_lb88k")
-slots = Array[ExtResource("2_qgfj7")]([SubResource("Resource_fch0k"), SubResource("Resource_g7qrt"), SubResource("Resource_qfklo"), SubResource("Resource_o5xuu"), SubResource("Resource_xla2a")])
+slots = Array[ExtResource("2_qgfj7")]([SubResource("Resource_fch0k"), SubResource("Resource_g7qrt"), SubResource("Resource_qfklo"), SubResource("Resource_o5xuu"), SubResource("Resource_xla2a"), SubResource("Resource_4bi10"), SubResource("Resource_acp8k"), SubResource("Resource_tdtl5"), SubResource("Resource_0qpto"), SubResource("Resource_celu4")])
 metadata/_custom_type_script = "uid://b8b4b236sf3c0"

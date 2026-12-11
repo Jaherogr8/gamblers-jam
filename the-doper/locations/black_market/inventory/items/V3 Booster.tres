@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="InvItem" format=3 uid="uid://d0fjad0ub5imd"]
+
+[ext_resource type="Script" uid="uid://ctjqmgl0yaonj" path="res://locations/black_market/inventory/inventory_item.gd" id="1_mxsgt"]
+[ext_resource type="Texture2D" uid="uid://bujqmruas2jxf" path="res://shared/placeholder_assets/flask-basis-full/Flask_Cork.png" id="2_0uwl2"]
+
+[resource]
+script = ExtResource("1_mxsgt")
+name = "V3 Booster"
+texture = ExtResource("2_0uwl2")
+price = 9
+category = 3
+metadata/_custom_type_script = "uid://ctjqmgl0yaonj"

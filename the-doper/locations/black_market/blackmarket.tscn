@@ -2,13 +2,21 @@
 
 [ext_resource type="Script" uid="uid://bafk7wsr75l5j" path="res://locations/black_market/blackmarket.gd" id="1_eoyji"]
 [ext_resource type="PackedScene" uid="uid://dxt5lgrefn2l" path="res://ui/money/money_counter.tscn" id="2_ijro4"]
-[ext_resource type="Resource" uid="uid://dnqpiod2868sh" path="res://locations/black_market/inventory/items/empty_flask.tres" id="2_kvecq"]
-[ext_resource type="PackedScene" uid="uid://27qkr0efyv32" path="res://locations/black_market/empty_flask.tscn" id="2_v372y"]
-[ext_resource type="Resource" uid="uid://drrvoxfet8r58" path="res://locations/black_market/inventory/items/2. shop item.tres" id="2_waqim"]
+[ext_resource type="PackedScene" uid="uid://5vfc6i1d8ia3" path="res://locations/black_market/empty_flask.tscn" id="2_v372y"]
 [ext_resource type="Script" uid="uid://ctjqmgl0yaonj" path="res://locations/black_market/inventory/inventory_item.gd" id="3_g3mlo"]
 [ext_resource type="PackedScene" uid="uid://bgsu8yw8yq6gb" path="res://locations/black_market/inventory/inventory_ui.tscn" id="3_otibs"]
 [ext_resource type="Resource" uid="uid://cprbv0qh14klh" path="res://locations/black_market/inventory/player_inventory.tres" id="3_vrnkt"]
+[ext_resource type="Resource" uid="uid://cjdvm2nuc005w" path="res://locations/black_market/inventory/items/Flask.tres" id="4_dgomr"]
+[ext_resource type="Resource" uid="uid://bjg063u67xi7f" path="res://locations/black_market/inventory/items/X2 Multiplier.tres" id="5_1wcmb"]
+[ext_resource type="Resource" uid="uid://bgchcgmf8ef1j" path="res://locations/black_market/inventory/items/X3 Multiplier.tres" id="6_a7avo"]
 [ext_resource type="PackedScene" uid="uid://jtkk3lhanpvq" path="res://shared/objects/back_button.tscn" id="7_1hy3f"]
+[ext_resource type="Resource" uid="uid://m5vg1hr5m81r" path="res://locations/black_market/inventory/items/V2 Booster.tres" id="7_5c0jf"]
+[ext_resource type="Resource" uid="uid://d0fjad0ub5imd" path="res://locations/black_market/inventory/items/V3 Booster.tres" id="8_hfbkp"]
+[ext_resource type="Resource" uid="uid://dwfnkjdwx7s3j" path="res://locations/black_market/inventory/items/V11 Booster.tres" id="9_kw5et"]
+[ext_resource type="Resource" uid="uid://ctuo266ple2d0" path="res://locations/black_market/inventory/items/White Powder.tres" id="10_5jdt6"]
+[ext_resource type="Resource" uid="uid://bdim52krpao2c" path="res://locations/black_market/inventory/items/Blue Leaf.tres" id="11_xt414"]
+[ext_resource type="Resource" uid="uid://d0revw76517ws" path="res://locations/black_market/inventory/items/Di-Hydrogen-2,2,3-carbonoxide.tres" id="12_ue7vn"]
+[ext_resource type="Resource" uid="uid://udn227f2iab" path="res://locations/black_market/inventory/items/Plutonium.tres" id="13_bicvr"]
 
 [node name="Blackmarket" type="Control" unique_id=2010360582]
 layout_mode = 3
@@ -21,7 +29,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_eoyji")
 inv = ExtResource("3_vrnkt")
-items = Array[ExtResource("3_g3mlo")]([ExtResource("2_kvecq"), ExtResource("2_waqim"), ExtResource("2_kvecq"), ExtResource("2_kvecq"), ExtResource("2_waqim"), ExtResource("2_waqim"), ExtResource("2_waqim"), ExtResource("2_waqim"), ExtResource("2_waqim"), ExtResource("2_waqim")])
+items = Array[ExtResource("3_g3mlo")]([ExtResource("4_dgomr"), ExtResource("5_1wcmb"), ExtResource("6_a7avo"), ExtResource("7_5c0jf"), ExtResource("8_hfbkp"), ExtResource("9_kw5et"), ExtResource("10_5jdt6"), ExtResource("11_xt414"), ExtResource("12_ue7vn"), ExtResource("13_bicvr")])
 
 [node name="Shop_Layer" type="ScrollContainer" parent="." unique_id=1762868241]
 custom_minimum_size = Vector2(500, 0)
@@ -41,9 +49,9 @@ layout_mode = 2
 text = "Buy 
 "
 
-[node name="item1" parent="Shop_Layer/VBoxContainer" unique_id=193006816 instance=ExtResource("2_v372y")]
+[node name="item1" parent="Shop_Layer/VBoxContainer" unique_id=1488921675 instance=ExtResource("2_v372y")]
 layout_mode = 2
-item = ExtResource("2_kvecq")
+item = ExtResource("4_dgomr")
 
 [node name="Buy 2" type="Button" parent="Shop_Layer/VBoxContainer" unique_id=676693859]
 layout_mode = 2
@@ -52,14 +60,16 @@ text = "Buy
 
 [node name="item2" parent="Shop_Layer/VBoxContainer" unique_id=1205276538 instance=ExtResource("2_v372y")]
 layout_mode = 2
+item = ExtResource("5_1wcmb")
 
 [node name="Buy 3" type="Button" parent="Shop_Layer/VBoxContainer" unique_id=1001404305]
 layout_mode = 2
 text = "Buy
 "
 
-[node name="item3" parent="Shop_Layer/VBoxContainer" unique_id=1488921675 instance=ExtResource("2_v372y")]
+[node name="item3" parent="Shop_Layer/VBoxContainer" unique_id=1310205092 instance=ExtResource("2_v372y")]
 layout_mode = 2
+item = ExtResource("6_a7avo")
 
 [node name="Buy 4" type="Button" parent="Shop_Layer/VBoxContainer" unique_id=343538511]
 layout_mode = 2
@@ -68,6 +78,7 @@ text = "Buy
 
 [node name="item4" parent="Shop_Layer/VBoxContainer" unique_id=223068389 instance=ExtResource("2_v372y")]
 layout_mode = 2
+item = ExtResource("7_5c0jf")
 
 [node name="Buy 5" type="Button" parent="Shop_Layer/VBoxContainer" unique_id=539712050]
 layout_mode = 2
@@ -76,6 +87,7 @@ text = "Buy
 
 [node name="item5" parent="Shop_Layer/VBoxContainer" unique_id=2058799889 instance=ExtResource("2_v372y")]
 layout_mode = 2
+item = ExtResource("8_hfbkp")
 
 [node name="Buy 6" type="Button" parent="Shop_Layer/VBoxContainer" unique_id=1563191863]
 layout_mode = 2
@@ -84,6 +96,7 @@ text = "Buy
 
 [node name="item6" parent="Shop_Layer/VBoxContainer" unique_id=1056171985 instance=ExtResource("2_v372y")]
 layout_mode = 2
+item = ExtResource("9_kw5et")
 
 [node name="Buy 7" type="Button" parent="Shop_Layer/VBoxContainer" unique_id=285485862]
 layout_mode = 2
@@ -92,6 +105,7 @@ text = "Buy
 
 [node name="item7" parent="Shop_Layer/VBoxContainer" unique_id=205048680 instance=ExtResource("2_v372y")]
 layout_mode = 2
+item = ExtResource("10_5jdt6")
 
 [node name="Buy 8" type="Button" parent="Shop_Layer/VBoxContainer" unique_id=1052869049]
 layout_mode = 2
@@ -100,6 +114,7 @@ text = "Buy
 
 [node name="item8" parent="Shop_Layer/VBoxContainer" unique_id=1736265576 instance=ExtResource("2_v372y")]
 layout_mode = 2
+item = ExtResource("11_xt414")
 
 [node name="Buy 9" type="Button" parent="Shop_Layer/VBoxContainer" unique_id=374672264]
 layout_mode = 2
@@ -108,6 +123,7 @@ text = "Buy
 
 [node name="item9" parent="Shop_Layer/VBoxContainer" unique_id=644402293 instance=ExtResource("2_v372y")]
 layout_mode = 2
+item = ExtResource("12_ue7vn")
 
 [node name="Buy 10" type="Button" parent="Shop_Layer/VBoxContainer" unique_id=918385630]
 layout_mode = 2
@@ -116,6 +132,7 @@ text = "Buy
 
 [node name="item10" parent="Shop_Layer/VBoxContainer" unique_id=495427710 instance=ExtResource("2_v372y")]
 layout_mode = 2
+item = ExtResource("13_bicvr")
 
 [node name="HUD_Layer" type="CanvasLayer" parent="." unique_id=2053276252]
 

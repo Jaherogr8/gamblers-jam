@@ -154,9 +154,18 @@ func _on_back_button_pressed() -> void:
 		else:
 			dopings.insert(out_a)
 	if out_b:
-		inventory.insert(out_b)
+		if out_b.category != 4:
+			inventory.insert(out_b)
+		else:
+			dopings.insert(out_b)
 	if out_c:
-		inventory.insert(out_c)
+		if out_c.category != 4:
+			inventory.insert(out_c)
+		else:
+			dopings.insert(out_c)
 	if item_in_hand:
-		inventory.insert(item_in_hand)
+		if out_c.category != 4:
+			inventory.insert(item_in_hand)
+		else:
+			dopings.insert(item_in_hand)
 	get_tree().current_scene.change_scene("res://locations/home/home_screen.tscn")
