@@ -3,6 +3,7 @@ extends State
 @export var block_state: State
 @export var light_attack_state: State
 @export var heavy_attack_state: State
+@export var got_hit: State
 func enter_state()-> void:
 	fighter.animated_sprite.play("idle")
 	fighter.velocity.x = 0
@@ -15,3 +16,6 @@ func physics_update(_delta: float)-> void:
 		switch_state.emit(move_state)
 	if fighter.is_blocking == true:
 		switch_state.emit(block_state) 
+	if fighter.got_hit:
+		switch_state.emit(got_hit)
+	

@@ -12,7 +12,7 @@ script = ExtResource("1_lf6ao")
 fighter_scene = ExtResource("2_3eqbe")
 enemy_scene = ExtResource("3_xuag8")
 player_animations = ExtResource("3_8ac38")
-enemy_animation = ExtResource("5_kd3y4")
+enemy_animations = ExtResource("5_kd3y4")
 
 [node name="Ground" parent="." unique_id=1949351130 instance=ExtResource("1_hcl3i")]
 
