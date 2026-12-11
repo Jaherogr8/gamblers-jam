@@ -8,6 +8,7 @@
 [ext_resource type="Script" uid="uid://doqelvj4qiwfa" path="res://locations/arena/entities/statemaschine/light_attack_state.gd" id="6_gs1ad"]
 [ext_resource type="Script" uid="uid://dtqq28vvq3afs" path="res://locations/arena/entities/statemaschine/block_state.gd" id="7_0wuvh"]
 [ext_resource type="Script" uid="uid://cuvvkr6urqcmu" path="res://locations/arena/entities/statemaschine/heavy_attack_idle.gd" id="7_uuj2u"]
+[ext_resource type="Script" uid="uid://7wijikguh7fl" path="res://locations/arena/entities/statemaschine/got_hit_state.gd" id="9_uuj2u"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_x4m2h"]
 size = Vector2(104.23697, 437)
@@ -53,6 +54,8 @@ _data = {
 &"light_attack": SubResource("Animation_gs1ad"),
 &"walk": SubResource("Animation_lsim4")
 }
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wshgw"]
 
 [node name="Fighter" type="CharacterBody2D" unique_id=450108519]
 script = ExtResource("1_x4m2h")
@@ -111,6 +114,10 @@ idle_state = NodePath("../Idle")
 move_state = NodePath("../Move")
 metadata/_custom_type_script = "uid://3ek2c48wqgtb"
 
+[node name="Got_Hit" type="Node" parent="StateMachine" unique_id=1952822478]
+script = ExtResource("9_uuj2u")
+metadata/_custom_type_script = "uid://3ek2c48wqgtb"
+
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=921595771]
 libraries/ = SubResource("AnimationLibrary_uuj2u")
 autoplay = &"walk"
@@ -119,6 +126,7 @@ autoplay = &"walk"
 collision_mask = 0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=1443893945]
+shape = SubResource("RectangleShape2D_wshgw")
 
 [connection signal="area_entered" from="HurtBox" to="." method="_on_hurt_box_entered"]
 [connection signal="animation_finished" from="AnimationPlayer" to="StateMachine/LightAttack" method="_on_animation_player_animation_finished"]

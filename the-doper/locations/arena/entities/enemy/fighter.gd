@@ -6,7 +6,7 @@ class_name Fighter
 
 @export var speed: float = 1000
 @export var blocking_speed: float = 250
-
+var got_hit: bool
 var direction: float = 0
 var light_attack : bool = false
 var heavy_attack : bool = false
@@ -53,4 +53,6 @@ func deactivate_heavy_attack()-> void:
 
 
 func _on_hurt_box_entered(area: Area2D) -> void:
+	got_hit=true
 	print("du wurdest gefingert")
+	

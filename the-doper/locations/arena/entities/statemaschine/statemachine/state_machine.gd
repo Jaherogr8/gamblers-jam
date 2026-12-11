@@ -5,10 +5,13 @@ var fighter: Fighter
 func _ready() -> void:
 	if fighter == null and get_parent() is Fighter:
 		fighter= get_parent()
+	
 	fighter = get_parent() as Fighter
+	
 	for child_state: State in get_children():
 		child_state.fighter = fighter
 		child_state.switch_state.connect(change_state)
+	
 	if initial_state:
 		active_state = initial_state
 	change_state(active_state)
