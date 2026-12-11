@@ -69,7 +69,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"light_attack",
-"speed": 5.0
+"speed": 12.0
 }, {
 "frames": [{
 "duration": 1.0,
