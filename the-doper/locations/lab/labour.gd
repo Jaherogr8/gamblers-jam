@@ -27,7 +27,7 @@ func _on_brew_pressed() -> void:
 	var outputs: Array = [out_a, out_b, out_c].filter(func(res): return res != null)
 	var inputs: Array = [ingredient_a, ingredient_b]#
 	var output: InvItem
-	var strength = booster.strength if booster else 1
+	var power = booster.strength if booster else 1
 	
 	if !ingredient_a or !ingredient_b or outputs.is_empty() or ingredient_a == ingredient_b:
 		$Label.visible = true
@@ -51,8 +51,8 @@ func _on_brew_pressed() -> void:
 		return
 
 	var result: InvItem
-	var exists: InvItem = dopings.contains(output.name, strength)
-	result = exists if exists and exists.strength == strength else output.duplicate()
+	var exists: InvItem = dopings.contains(output.name, power)
+	result = exists if exists and exists.strength == power else output.duplicate()
 	result.strength = booster.strength if booster else 1
 	var i = multiplier.strength if multiplier else 1
 	if outputs.size() < i:
