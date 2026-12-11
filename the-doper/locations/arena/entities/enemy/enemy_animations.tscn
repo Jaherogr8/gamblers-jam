@@ -12,8 +12,12 @@
 [ext_resource type="Texture2D" uid="uid://djjl3n77me78y" path="res://shared/placeholder_assets/enemy/enemy_walk_frame0003.png" id="5_mpwia"]
 [ext_resource type="Texture2D" uid="uid://dirwphxehirsr" path="res://shared/placeholder_assets/enemy/enemy_walk_frame0004.png" id="6_piraj"]
 [ext_resource type="Texture2D" uid="uid://d3k2ktatdefrj" path="res://shared/placeholder_assets/enemy/enemy_walk_frame0005.png" id="7_4d2ac"]
+[ext_resource type="Texture2D" uid="uid://hi4wxpossdo5" path="res://shared/placeholder_assets/enemy/enemy_light_attack_frame0001.png" id="7_wxky3"]
+[ext_resource type="Texture2D" uid="uid://d2pargfx6qaqv" path="res://shared/placeholder_assets/enemy/enemy_light_attack_frame0002.png" id="8_06tbt"]
 [ext_resource type="Texture2D" uid="uid://dspvo7odjlay4" path="res://shared/placeholder_assets/enemy/enemy_walk_frame0006.png" id="8_mo2j0"]
 [ext_resource type="Texture2D" uid="uid://iowlccpaaw6m" path="res://shared/placeholder_assets/enemy/enemy_walk_frame0007.png" id="9_5ie07"]
+[ext_resource type="Texture2D" uid="uid://htcx2yglq0ka" path="res://shared/placeholder_assets/enemy/enemy_light_attack_frame0003.png" id="9_tb1hh"]
+[ext_resource type="Texture2D" uid="uid://do4susc4j0aox" path="res://shared/placeholder_assets/enemy/enemy_light_attack_frame0004.png" id="10_fds3w"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_dy8oy"]
 animations = [{
@@ -50,7 +54,19 @@ animations = [{
 "name": &"idle",
 "speed": 13.0
 }, {
-"frames": [],
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_wxky3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_06tbt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_tb1hh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_fds3w")
+}],
 "loop": 1,
 "name": &"light_attack",
 "speed": 5.0
@@ -87,4 +103,4 @@ animations = [{
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" unique_id=629179376]
 sprite_frames = SubResource("SpriteFrames_dy8oy")
-animation = &"block"
+animation = &"light_attack"

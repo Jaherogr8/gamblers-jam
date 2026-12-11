@@ -24,10 +24,10 @@
 [ext_resource type="Texture2D" uid="uid://c3w5bu13q37ov" path="res://shared/placeholder_assets/player/idle_frame0001.png" id="14_l2hmk"]
 [ext_resource type="Texture2D" uid="uid://c8djx7oa5gyel" path="res://shared/placeholder_assets/player/idle_frame0002.png" id="15_4v3fg"]
 [ext_resource type="Texture2D" uid="uid://c10rsj0sleo7c" path="res://shared/placeholder_assets/player/idle_frame0003.png" id="16_nqp6d"]
-[ext_resource type="Texture2D" uid="uid://cwvaep2vwdgqn" path="res://shared/placeholder_assets/player/light_attack_frame0000.png" id="17_l2hmk"]
-[ext_resource type="Texture2D" uid="uid://dp5vc15d65lv5" path="res://shared/placeholder_assets/player/light_attack_frame0001.png" id="18_4v3fg"]
-[ext_resource type="Texture2D" uid="uid://bud5535lioh32" path="res://shared/placeholder_assets/player/light_attack_frame0002.png" id="19_nqp6d"]
-[ext_resource type="Texture2D" uid="uid://cahkpwqw4cu5p" path="res://shared/placeholder_assets/player/light_attack_frame0003.png" id="20_t6kx7"]
+[ext_resource type="Texture2D" uid="uid://brnuniy5kd6wq" path="res://shared/placeholder_assets/player/light_attack_frame0000.png" id="17_l2hmk"]
+[ext_resource type="Texture2D" uid="uid://y7kbe3jdjf6l" path="res://shared/placeholder_assets/player/light_attack_frame0001.png" id="18_4v3fg"]
+[ext_resource type="Texture2D" uid="uid://dlryyqk8hfhis" path="res://shared/placeholder_assets/player/light_attack_frame0002.png" id="19_nqp6d"]
+[ext_resource type="Texture2D" uid="uid://b55ggifl4qq7e" path="res://shared/placeholder_assets/player/light_attack_frame0003.png" id="20_t6kx7"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_lasee"]
 animations = [{
@@ -143,8 +143,8 @@ animations = [{
 
 [node name="PlayerSprites" type="AnimatedSprite2D" unique_id=493882169]
 sprite_frames = SubResource("SpriteFrames_lasee")
-animation = &"block"
+animation = &"light_attack"
 autoplay = "idle"
-frame = 1
+frame = 3
 frame_progress = 1.0
 offset = Vector2(1, 0)
