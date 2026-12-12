@@ -33,3 +33,8 @@ func remove(item: InvItem):
 		if itemslot.amount <= 0:
 			itemslot.item = null
 		update.emit()
+
+func contains(name: String, strength: int):
+	for i in slots:
+		if i.item and i.item.name == name and i.item.strength == strength:
+			return i.item

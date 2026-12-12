@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="InvItem" format=3 uid="uid://dvwfwyi6xgmx0"]
+
+[ext_resource type="Script" uid="uid://ctjqmgl0yaonj" path="res://locations/black_market/inventory/inventory_item.gd" id="1_saypf"]
+[ext_resource type="Texture2D" uid="uid://dnf85cg151c3d" path="res://ui/Nur placeholer keine sorge/Transperent/Icon41.png" id="2_3gdq2"]
+
+[resource]
+script = ExtResource("1_saypf")
+name = "cooldown"
+texture = ExtResource("2_3gdq2")
+price = -1
+category = 4
+strength = 1
+metadata/_custom_type_script = "uid://ctjqmgl0yaonj"
