@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bafk7wsr75l5j" path="res://locations/black_market/blackmarket.gd" id="1_eoyji"]
 [ext_resource type="PackedScene" uid="uid://dxt5lgrefn2l" path="res://ui/money/money_counter.tscn" id="2_ijro4"]
-[ext_resource type="PackedScene" uid="uid://27qkr0efyv32" path="res://locations/black_market/empty_flask.tscn" id="2_v372y"]
+[ext_resource type="PackedScene" uid="uid://27qkr0efyv32" path="res://locations/black_market/shop_item.tscn" id="2_v372y"]
 [ext_resource type="Script" uid="uid://ctjqmgl0yaonj" path="res://locations/black_market/inventory/inventory_item.gd" id="3_g3mlo"]
 [ext_resource type="PackedScene" uid="uid://bgsu8yw8yq6gb" path="res://locations/black_market/inventory/inventory_ui.tscn" id="3_otibs"]
 [ext_resource type="Resource" uid="uid://cprbv0qh14klh" path="res://locations/black_market/inventory/player_inventory.tres" id="3_vrnkt"]
@@ -17,6 +17,7 @@
 [ext_resource type="Resource" uid="uid://bdim52krpao2c" path="res://locations/black_market/inventory/items/Blue Leaf.tres" id="11_xt414"]
 [ext_resource type="Resource" uid="uid://d0revw76517ws" path="res://locations/black_market/inventory/items/Di-Hydrogen-2,2,3-carbonoxide.tres" id="12_ue7vn"]
 [ext_resource type="Resource" uid="uid://udn227f2iab" path="res://locations/black_market/inventory/items/Plutonium.tres" id="13_bicvr"]
+[ext_resource type="Texture2D" uid="uid://dy1t4niufmyy3" path="res://shared/backgrounds/blackmarktet_background.png" id="18_1wcmb"]
 
 [node name="Blackmarket" type="Control" unique_id=2010360582]
 layout_mode = 3
@@ -157,6 +158,10 @@ layout_mode = 0
 [node name="Inventorylayer" type="CanvasLayer" parent="." unique_id=1737913609]
 
 [node name="Inventory_UI" parent="Inventorylayer" unique_id=1684626147 instance=ExtResource("3_otibs")]
+offset_left = 1671.0
+offset_top = 2.0
+offset_right = 819.0
+offset_bottom = -26.0
 
 [node name="Label" type="Label" parent="." unique_id=2024655397]
 visible = false
@@ -170,3 +175,9 @@ theme_override_font_sizes/font_size = 32
 text = "NOT ENOUGH MONEY!"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=812529498]
+z_index = -1
+position = Vector2(958, 540)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("18_1wcmb")

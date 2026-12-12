@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="InvItem" format=3 uid="uid://bdim52krpao2c"]
 
 [ext_resource type="Script" uid="uid://ctjqmgl0yaonj" path="res://locations/black_market/inventory/inventory_item.gd" id="1_xd5xb"]
-[ext_resource type="Texture2D" uid="uid://bvqrox8y0u4s6" path="res://shared/finished_assets/blue_leaf.png" id="2_xd5xb"]
+[ext_resource type="Texture2D" uid="uid://bvqrox8y0u4s6" path="res://shared/item_assets/blue_leaf.png" id="2_xd5xb"]
 
 [resource]
 script = ExtResource("1_xd5xb")
