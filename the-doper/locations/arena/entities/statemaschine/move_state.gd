@@ -17,5 +17,29 @@ func physics_update(_delta: float)-> void:
 		switch_state.emit(idle_state)
 	if fighter.is_blocking == true:
 		switch_state.emit(block_state)
+	var fighter_children: Array= fighter.get_children()
+	var fighter_animation: Array 
+	for element in fighter_children:
+		if element is AnimatedSprite2D :
+			fighter_animation.append(element)
+			
+			
+	if !fighter_animation.size()==0:
+		if fighter.direction== 1:
+			fighter_animation[0].flip_h= false
+			fighter.hitbox.scale.x= 1
+
+		if fighter.direction == -1:
+			fighter_animation[0].flip_h =true 
+			fighter.hitbox.scale.x = -1
+
+		else:
+			#print(fighter.direction)
+			#print("das lief nicht wie erwartet")
+			pass
+	
+
+
+
 func exit_state()-> void:
 	fighter.velocity = Vector2.ZERO

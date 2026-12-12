@@ -21,7 +21,7 @@ length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("Hitbox:monitoring")
+tracks/0/path = NodePath("Hitbox/hitbox_shape:disabled")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -47,11 +47,11 @@ step = 0.016666668
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("Hitbox:monitoring")
+tracks/0/path = NodePath("Hitbox/hitbox_shape:disabled")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0.10633274, 0.18972905),
+"times": PackedFloat32Array(0.10613016, 0.1728517),
 "transitions": PackedFloat32Array(1, 1),
 "update": 1,
 "values": [true, false]
@@ -87,12 +87,10 @@ _data = {
 script = ExtResource("1_x4m2h")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1855383095]
-visible = false
 scale = Vector2(2.667, 2)
 shape = SubResource("RectangleShape2D_x4m2h")
 
 [node name="HurtBox" type="Area2D" parent="." unique_id=70040987]
-collision_layer = 0
 collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="HurtBox" unique_id=545855231]
@@ -151,10 +149,12 @@ libraries/ = SubResource("AnimationLibrary_uuj2u")
 autoplay = &"walk"
 
 [node name="Hitbox" type="Area2D" parent="." unique_id=831343658]
-collision_mask = 0
+collision_layer = 2
+monitoring = false
 
 [node name="hitbox_shape" type="CollisionPolygon2D" parent="Hitbox" unique_id=647970865]
 polygon = PackedVector2Array(-42, -102, -11, -265, 226, -329, 516, -359, 497, -144, 94, -41)
+disabled = true
 
 [connection signal="area_entered" from="HurtBox" to="." method="_on_hurt_box_entered"]
 [connection signal="animation_finished" from="AnimationPlayer" to="StateMachine/LightAttack" method="_on_animation_player_animation_finished"]
