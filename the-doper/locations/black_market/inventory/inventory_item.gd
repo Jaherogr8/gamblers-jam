@@ -5,7 +5,6 @@ class_name InvItem
 @export var texture: Texture2D
 @export var price: int = 1
 @export var category: Enums.ItemType
-@export var strength: int
 #item resource
 
 

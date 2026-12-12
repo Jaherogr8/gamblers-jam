@@ -9,5 +9,4 @@ name = "V11  Booster"
 texture = ExtResource("2_px1op")
 price = 10
 category = 3
-strength = 11
 metadata/_custom_type_script = "uid://ctjqmgl0yaonj"

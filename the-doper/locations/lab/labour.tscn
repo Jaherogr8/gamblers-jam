@@ -146,29 +146,10 @@ offset_bottom = 40.0
 expand_mode = 1
 stretch_mode = 5
 
-[node name="BREW!" type="Button" parent="brewing_stand" unique_id=448664214]
-offset_left = 346.0
-offset_top = 354.0
-offset_right = 503.0
-offset_bottom = 453.0
-theme_override_font_sizes/font_size = 80
-text = "brew"
-
 [node name="dopings" parent="." unique_id=25341911 instance=ExtResource("7_7ebxr")]
 layout_mode = 1
 offset_left = -21.0
 offset_right = -21.0
-
-[node name="Label" type="Label" parent="." unique_id=1005821695]
-visible = false
-layout_mode = 0
-offset_left = 347.0
-offset_top = 472.0
-offset_right = 549.0
-offset_bottom = 514.0
-theme_override_colors/font_color = Color(1, 0, 0, 1)
-theme_override_font_sizes/font_size = 30
-text = "missing parts!"
 
 [connection signal="pressed" from="back_button" to="." method="_on_back_button_pressed"]
 [connection signal="clicked_on_ingredient" from="Inventory_UI" to="." method="_on_inventory_ui_clicked_on_ingredient"]
@@ -179,5 +160,4 @@ text = "missing parts!"
 [connection signal="pressed" from="brewing_stand/Out_a" to="." method="_on_out_a_pressed"]
 [connection signal="pressed" from="brewing_stand/Out_b" to="." method="_on_out_b_pressed"]
 [connection signal="pressed" from="brewing_stand/Out_c" to="." method="_on_out_c_pressed"]
-[connection signal="pressed" from="brewing_stand/BREW!" to="." method="_on_brew_pressed"]
 [connection signal="clicked_on_ingredient" from="dopings" to="." method="_on_inventory_ui_clicked_on_ingredient"]
