@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://5vfc6i1d8ia3"]
+[gd_scene format=3 uid="uid://27qkr0efyv32"]
 
 [ext_resource type="Script" uid="uid://cwp8sxqu8cpcq" path="res://locations/black_market/shop_item.gd" id="1_m126o"]
 [ext_resource type="Texture2D" uid="uid://crd1d7oo5mo13" path="res://ui/Nur placeholer keine sorge/Transperent/Icon27.png" id="1_wbymh"]
