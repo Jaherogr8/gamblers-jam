@@ -18,13 +18,13 @@ var step :  int
 var pos_wall_left: int =1152
 var pos_wall_right: int = 0
 var behaviour_mode: int  # 1 gleich attack; 0 = defense
-
+var test = 1
 func setup(assigned_fighter: Fighter)-> void:
 	fighter = assigned_fighter
 
 func _ready() -> void:
 	player = get_tree().get_first_node_in_group("player")
-	
+
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -41,15 +41,15 @@ func _physics_process(delta: float) -> void:
 		behaviour_mode=0 # neutral man läuft in attack range und schaut was man machen kann-> switched mit gewisser wahrscheinlichkait in den aggressiv mode und probiert den spieler mit ner light attack anzugreifen
 	
 	if behaviour_mode==-1:
-		block()
-		move_backwards(0.5)
-		behaviour_mode= 1
+		pass
 	if behaviour_mode == 0:
 		var prob: int =randi_range(0, 2)
 		if prob<2:
 			behaviour_mode= 1 # mit 50 % wahrscheinlichkeit wechselt der enemy in aggressive mode und greift mit light attacks an
 		else:
 			behaviour_mode= -1 #sonst wechselt die ai in den abwehr modus und blockt/läuft zurück
+
+	
 
 func bait() -> void:
 	get_move_direction()
@@ -113,3 +113,10 @@ func move_forwards(step):
 func get_player_state() -> State:
 	var state: State = player.active_state
 	return state
+
+func get_knockback(time) ->  void:
+	get_move_direction()
+	for i in range(0, time):
+		fighter.set_direction(-(move_direction))
+		await get_tree().create_timer(1/60).timeout
+		fighter.set_direction(0)
