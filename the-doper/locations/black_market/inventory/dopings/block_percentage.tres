@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="InvItem" format=3 uid="uid://cwutqsgcnitu"]
 
 [ext_resource type="Script" uid="uid://ctjqmgl0yaonj" path="res://locations/black_market/inventory/inventory_item.gd" id="1_25uj5"]
-[ext_resource type="Texture2D" uid="uid://cbvyxggiljukn" path="res://ui/Nur placeholer keine sorge/Transperent/Icon36.png" id="2_vchnd"]
+[ext_resource type="Texture2D" uid="uid://bhe8s1g878bwo" path="res://shared/item_assets/potion_1.png" id="2_vchnd"]
 
 [resource]
 script = ExtResource("1_25uj5")
