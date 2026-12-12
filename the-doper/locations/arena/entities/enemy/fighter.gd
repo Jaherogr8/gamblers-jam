@@ -56,8 +56,8 @@ func get_type() -> String:
 			return "enemy"
 		if element.name == "PlayerFighter":
 			return "player"
-		else: 
-			return "none"
+		
+	return "none"
 func _on_hurt_box_entered(area: Area2D) -> void:
 	got_hit=true
 	print("du wurdest gefingert")

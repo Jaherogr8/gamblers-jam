@@ -85,8 +85,6 @@ _data = {
 
 [node name="Fighter" type="CharacterBody2D" unique_id=450108519]
 script = ExtResource("1_x4m2h")
-speed = null
-blocking_speed = null
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1855383095]
 scale = Vector2(2.667, 2)
