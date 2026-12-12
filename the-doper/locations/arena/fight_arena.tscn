@@ -10,6 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://1dvrqcsmff1h" path="res://shared/backgrounds/arena_background_people_vor.png" id="8_sjkcn"]
 [ext_resource type="Texture2D" uid="uid://yni2n4eu34n" path="res://shared/backgrounds/arena_background_people_middle.png" id="9_w32ri"]
 [ext_resource type="Texture2D" uid="uid://c5mj8pgqp86m8" path="res://shared/backgrounds/arena_background_people_back.png" id="10_di4j2"]
+[ext_resource type="Texture2D" uid="uid://cs2q1ej0skpmh" path="res://shared/backgrounds/arena_background_back_background.png" id="11_di4j2"]
 
 [node name="FightArena" type="Node2D" unique_id=960036179]
 script = ExtResource("1_lf6ao")
@@ -20,31 +21,35 @@ enemy_animations = ExtResource("5_kd3y4")
 camera = ExtResource("6_hurya")
 
 [node name="ArenaLayer" type="Parallax2D" parent="." unique_id=578932041]
+scroll_scale = Vector2(1, 0)
 
 [node name="Sprite2D" type="Sprite2D" parent="ArenaLayer" unique_id=1012009063]
-scale = Vector2(0.5, 0.5)
 texture = ExtResource("7_hurya")
 
 [node name="PeopleVorLayer" type="Parallax2D" parent="." unique_id=557952934]
-scroll_scale = Vector2(0.8, 0.8)
+scroll_scale = Vector2(0.8, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="PeopleVorLayer" unique_id=1302696872]
+[node name="Sprite2D2" type="Sprite2D" parent="PeopleVorLayer" unique_id=1302696872]
 z_index = -1
-scale = Vector2(0.5, 0.5)
 texture = ExtResource("8_sjkcn")
 
 [node name="PeopleMiddleLayer" type="Parallax2D" parent="." unique_id=2031012107]
-scroll_scale = Vector2(0.7, 0.7)
+scroll_scale = Vector2(0.7, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="PeopleMiddleLayer" unique_id=218667210]
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=218667210]
 z_index = -2
-scale = Vector2(0.5, 0.5)
 texture = ExtResource("9_w32ri")
 
 [node name="PeopleBackLayer" type="Parallax2D" parent="." unique_id=2077390662]
-scroll_scale = Vector2(0.6, 0.6)
+scroll_scale = Vector2(0.6, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="PeopleBackLayer" unique_id=1041216502]
+[node name="Sprite2D4" type="Sprite2D" parent="PeopleBackLayer" unique_id=1041216502]
 z_index = -3
-scale = Vector2(0.5, 0.5)
 texture = ExtResource("10_di4j2")
+
+[node name="BackgroundLayer" type="Parallax2D" parent="." unique_id=506534334]
+scroll_scale = Vector2(0.2, 0)
+
+[node name="Sprite2D5" type="Sprite2D" parent="BackgroundLayer" unique_id=1178873559]
+z_index = -4
+texture = ExtResource("11_di4j2")
