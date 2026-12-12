@@ -16,6 +16,21 @@ size = Vector2(104.23697, 437)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kpr0l"]
 size = Vector2(364, 874)
 
+[sub_resource type="Animation" id="Animation_jnsrb"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Hitbox:monitoring")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
 [sub_resource type="Animation" id="Animation_uuj2u"]
 resource_name = "heavy_attack"
 length = 0.8333350434618071
@@ -29,6 +44,18 @@ step = 0.016666668
 resource_name = "light_attack"
 length = 0.33333334
 step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Hitbox:monitoring")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.10633274, 0.18972905),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
 
 [sub_resource type="Animation" id="Animation_lsim4"]
 resource_name = "walk"
@@ -49,18 +76,18 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_uuj2u"]
 _data = {
+&"RESET": SubResource("Animation_jnsrb"),
 &"heavy_attack": SubResource("Animation_uuj2u"),
 &"idle": SubResource("Animation_8qltm"),
 &"light_attack": SubResource("Animation_gs1ad"),
 &"walk": SubResource("Animation_lsim4")
 }
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_wshgw"]
-
 [node name="Fighter" type="CharacterBody2D" unique_id=450108519]
 script = ExtResource("1_x4m2h")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1855383095]
+visible = false
 scale = Vector2(2.667, 2)
 shape = SubResource("RectangleShape2D_x4m2h")
 
@@ -126,8 +153,8 @@ autoplay = &"walk"
 [node name="Hitbox" type="Area2D" parent="." unique_id=831343658]
 collision_mask = 0
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=1443893945]
-shape = SubResource("RectangleShape2D_wshgw")
+[node name="hitbox_shape" type="CollisionPolygon2D" parent="Hitbox" unique_id=647970865]
+polygon = PackedVector2Array(-42, -102, -11, -265, 226, -329, 516, -359, 497, -144, 94, -41)
 
 [connection signal="area_entered" from="HurtBox" to="." method="_on_hurt_box_entered"]
 [connection signal="animation_finished" from="AnimationPlayer" to="StateMachine/LightAttack" method="_on_animation_player_animation_finished"]

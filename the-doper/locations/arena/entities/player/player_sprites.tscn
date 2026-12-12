@@ -145,6 +145,5 @@ animations = [{
 sprite_frames = SubResource("SpriteFrames_lasee")
 animation = &"light_attack"
 autoplay = "idle"
-frame = 3
-frame_progress = 1.0
+frame = 1
 offset = Vector2(1, 0)

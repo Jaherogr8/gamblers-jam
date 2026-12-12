@@ -1,5 +1,6 @@
 extends CharacterBody2D
 class_name Fighter
+@onready var hitbox_shape: CollisionPolygon2D = $Hitbox/hitbox_shape
 
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 @onready var hitbox: Area2D = $Hitbox
@@ -18,7 +19,7 @@ func setup(sprite: AnimatedSprite2D)-> void:
 	animated_sprite = sprite
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
+	hitbox.monitoring = false
 
 
 func _physics_process(_delta: float) -> void:
@@ -26,7 +27,7 @@ func _physics_process(_delta: float) -> void:
 func set_direction(move_direction: float)-> void:
 	direction = move_direction
 	var spriteframes: = get_child(5)
-
+	
 
 	if !spriteframes== animated_sprite:
 		
@@ -34,14 +35,18 @@ func set_direction(move_direction: float)-> void:
 		return
 	if move_direction==1:
 		spriteframes.flip_h=false
+		hitbox_shape.scale.x = 1
 
 	if move_direction==-1:
 		spriteframes.flip_h=true
+		hitbox_shape.scale.x = -1
 
 
 func set_heavy_attack()-> void:
 	heavy_attack = true
 func set_light_attack()-> void:
+	animation_player.play("light_attack")
+	
 	light_attack = true
 func set_block()-> void:
 	is_blocking = true

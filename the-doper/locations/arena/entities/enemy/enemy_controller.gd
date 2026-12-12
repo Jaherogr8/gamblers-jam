@@ -1,6 +1,12 @@
 extends CharacterBody2D 
 class_name EnemyController
 var fighter : Fighter
+@onready var move_state: State = $StateMachine/Move
+@onready var light_attack_state: State = $StateMachine/LightAttack
+@onready var heavy_attack_state: State = $StateMachine/HeavyAttack
+@onready var hit_stun_state: State = $StateMachine/HitStun
+@onready var block_state: State = $StateMachine/Block
+@onready var got_hit_state: State = $StateMachine/Got_Hit
 
 var distance_to_player: float 
 var player: Fighter
@@ -11,13 +17,14 @@ var distance_to_nearest_wall: float
 var step :  int
 var pos_wall_left: int =1152
 var pos_wall_right: int = 0
-
+var behaviour_mode: int  # 1 gleich attack; 0 = defense
 
 func setup(assigned_fighter: Fighter)-> void:
 	fighter = assigned_fighter
 
 func _ready() -> void:
 	player = get_tree().get_first_node_in_group("player")
+	
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -25,8 +32,24 @@ func _physics_process(delta: float) -> void:
 	fighter.set_direction(0)
 	check_distance_to_player()
 	check_distance_to_wall()
-	if distance_to_player> hit_range:
-		move_in_range()
+	var player_state = get_player_state()
+	if player_state == light_attack_state or player_state == heavy_attack_state: #  hier wird defensiv geblockt und nach hinter gelaufen um der attack auszuweichen
+		behaviour_mode=-1
+	elif player_state == block_state:  #block vom spieler wird mit heavy_attack bestraft(behavior_mode=ultraaggressiv)
+		behaviour_mode = 2
+	else:
+		behaviour_mode=0 # neutral man läuft in attack range und schaut was man machen kann-> switched mit gewisser wahrscheinlichkait in den aggressiv mode und probiert den spieler mit ner light attack anzugreifen
+	
+	if behaviour_mode==-1:
+		block()
+		move_backwards(0.5)
+		behaviour_mode= 1
+	if behaviour_mode == 0:
+		var prob: int =randi_range(0, 2)
+		if prob<2:
+			behaviour_mode= 1 # mit 50 % wahrscheinlichkeit wechselt der enemy in aggressive mode und greift mit light attacks an
+		else:
+			behaviour_mode= -1 #sonst wechselt die ai in den abwehr modus und blockt/läuft zurück
 
 func bait() -> void:
 	get_move_direction()
@@ -44,6 +67,10 @@ func light_attack() -> void:
 	fighter.set_light_attack()
 	await get_tree().create_timer(0.3333).timeout
 	fighter.deactivate_light_attack()
+	
+func block() ->void:
+	fighter.set_block()
+	
 	
 func check_distance_to_wall() :
 	distance_to_nearest_wall =  min(abs(global_position.x-pos_wall_left), abs(global_position.x- pos_wall_right))
