@@ -9,72 +9,61 @@ layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 848.0
-offset_top = 4.0
-offset_right = -4.0
-offset_bottom = -24.0
+offset_left = 1704.0
+offset_top = 8.0
+offset_right = -216.0
+offset_bottom = -1072.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_6ldva")
 
-[node name="Inv_bg" type="NinePatchRect" parent="." unique_id=1934485128]
+[node name="GridContainer" type="ScrollContainer" parent="." unique_id=918562990]
 layout_mode = 0
-offset_left = -95.0
-offset_top = -31.0
-offset_right = 277.0
-offset_bottom = 623.0
+offset_left = 26.0
+offset_top = 175.0
+offset_right = 216.0
+offset_bottom = 1072.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="GridContainer" unique_id=744523843]
+layout_mode = 2
+
+[node name="Slot" parent="GridContainer/VBoxContainer" unique_id=7599683 instance=ExtResource("2_n7gpa")]
+layout_mode = 2
+
+[node name="Slot2" parent="GridContainer/VBoxContainer" unique_id=449465313 instance=ExtResource("2_n7gpa")]
+layout_mode = 2
+
+[node name="Slot3" parent="GridContainer/VBoxContainer" unique_id=539818413 instance=ExtResource("2_n7gpa")]
+layout_mode = 2
+
+[node name="Slot4" parent="GridContainer/VBoxContainer" unique_id=1412418150 instance=ExtResource("2_n7gpa")]
+layout_mode = 2
+
+[node name="Slot5" parent="GridContainer/VBoxContainer" unique_id=439470244 instance=ExtResource("2_n7gpa")]
+layout_mode = 2
+
+[node name="Slot6" parent="GridContainer/VBoxContainer" unique_id=620139343 instance=ExtResource("2_n7gpa")]
+layout_mode = 2
+
+[node name="Slot7" parent="GridContainer/VBoxContainer" unique_id=1655131573 instance=ExtResource("2_n7gpa")]
+layout_mode = 2
+
+[node name="Slot8" parent="GridContainer/VBoxContainer" unique_id=123300643 instance=ExtResource("2_n7gpa")]
+layout_mode = 2
+
+[node name="Slot9" parent="GridContainer/VBoxContainer" unique_id=1511998799 instance=ExtResource("2_n7gpa")]
+layout_mode = 2
+
+[node name="Slot10" parent="GridContainer/VBoxContainer" unique_id=2290696 instance=ExtResource("2_n7gpa")]
+layout_mode = 2
+
+[node name="Sprite2D" type="TextureRect" parent="." unique_id=223424486]
+layout_mode = 0
+offset_left = 24.999985
+offset_top = 145.0
+offset_right = 305.0
+offset_bottom = 189.30766
+scale = Vector2(0.65, 0.65)
 texture = ExtResource("2_ke1fm")
-patch_margin_left = 10
-patch_margin_top = 10
-patch_margin_right = 10
-patch_margin_bottom = 10
-
-[node name="GridContainer" type="ScrollContainer" parent="Inv_bg" unique_id=918562990]
-layout_mode = 0
-offset_left = 27.0
-offset_top = 61.0
-offset_right = 344.0
-offset_bottom = 677.0
-
-[node name="VBoxContainer" type="VBoxContainer" parent="Inv_bg/GridContainer" unique_id=744523843]
-layout_mode = 2
-
-[node name="Slot" parent="Inv_bg/GridContainer/VBoxContainer" unique_id=7599683 instance=ExtResource("2_n7gpa")]
-custom_minimum_size = Vector2(314, 120)
-layout_mode = 2
-
-[node name="Slot2" parent="Inv_bg/GridContainer/VBoxContainer" unique_id=1520044044 instance=ExtResource("2_n7gpa")]
-custom_minimum_size = Vector2(314, 120)
-layout_mode = 2
-
-[node name="Slot3" parent="Inv_bg/GridContainer/VBoxContainer" unique_id=721621443 instance=ExtResource("2_n7gpa")]
-custom_minimum_size = Vector2(314, 120)
-layout_mode = 2
-
-[node name="Slot4" parent="Inv_bg/GridContainer/VBoxContainer" unique_id=1742689472 instance=ExtResource("2_n7gpa")]
-custom_minimum_size = Vector2(314, 120)
-layout_mode = 2
-
-[node name="Slot5" parent="Inv_bg/GridContainer/VBoxContainer" unique_id=974765476 instance=ExtResource("2_n7gpa")]
-custom_minimum_size = Vector2(314, 120)
-layout_mode = 2
-
-[node name="Slot6" parent="Inv_bg/GridContainer/VBoxContainer" unique_id=2105528606 instance=ExtResource("2_n7gpa")]
-custom_minimum_size = Vector2(314, 120)
-layout_mode = 2
-
-[node name="Slot7" parent="Inv_bg/GridContainer/VBoxContainer" unique_id=251721963 instance=ExtResource("2_n7gpa")]
-custom_minimum_size = Vector2(314, 120)
-layout_mode = 2
-
-[node name="Slot8" parent="Inv_bg/GridContainer/VBoxContainer" unique_id=1258982059 instance=ExtResource("2_n7gpa")]
-custom_minimum_size = Vector2(314, 120)
-layout_mode = 2
-
-[node name="Slot9" parent="Inv_bg/GridContainer/VBoxContainer" unique_id=1610606022 instance=ExtResource("2_n7gpa")]
-custom_minimum_size = Vector2(314, 120)
-layout_mode = 2
-
-[node name="Slot10" parent="Inv_bg/GridContainer/VBoxContainer" unique_id=1647546437 instance=ExtResource("2_n7gpa")]
-custom_minimum_size = Vector2(314, 120)
-layout_mode = 2
+expand_mode = 1
+stretch_mode = 4

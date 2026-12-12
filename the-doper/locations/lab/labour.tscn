@@ -21,14 +21,12 @@ script = null
 
 [node name="Inventory_UI" parent="." unique_id=1684626147 instance=ExtResource("3_bwdhg")]
 layout_mode = 1
-offset_left = 906.0
-offset_top = 2.0
-offset_right = 906.0
-offset_bottom = 2.0
+offset_right = 1704.0
+offset_bottom = 8.0
 
 [node name="item_hand" type="TextureRect" parent="." unique_id=1718695853]
 z_index = 2
-custom_minimum_size = Vector2(80, 80)
+custom_minimum_size = Vector2(160, 160)
 layout_mode = 0
 offset_left = 877.0
 offset_top = 94.0
@@ -42,130 +40,146 @@ script = ExtResource("5_16eib")
 [node name="brewing_stand" type="Node" parent="." unique_id=131121435]
 
 [node name="Ingredient_a" type="Button" parent="brewing_stand" unique_id=2131052121]
-offset_left = 277.0
-offset_top = 211.0
-offset_right = 317.0
-offset_bottom = 251.0
+offset_left = 559.0
+offset_top = 381.0
+offset_right = 639.0
+offset_bottom = 461.0
 scale = Vector2(2, 2)
+metadata/_edit_use_anchors_ = true
 
 [node name="TextureRect" type="TextureRect" parent="brewing_stand/Ingredient_a" unique_id=1616335036]
 custom_minimum_size = Vector2(40, 40)
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_right = 80.0
+offset_bottom = 80.0
 expand_mode = 1
 stretch_mode = 5
+metadata/_edit_use_anchors_ = true
 
 [node name="Ingredient_b" type="Button" parent="brewing_stand" unique_id=558653452]
-offset_left = 464.0
-offset_top = 212.0
-offset_right = 504.0
-offset_bottom = 252.0
+offset_left = 870.0
+offset_top = 396.0
+offset_right = 950.0
+offset_bottom = 476.0
 scale = Vector2(2, 2)
+metadata/_edit_use_anchors_ = true
 
 [node name="TextureRect" type="TextureRect" parent="brewing_stand/Ingredient_b" unique_id=682152793]
 custom_minimum_size = Vector2(40, 40)
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_right = 80.0
+offset_bottom = 80.0
 expand_mode = 1
 stretch_mode = 5
+metadata/_edit_use_anchors_ = true
 
 [node name="Booster" type="Button" parent="brewing_stand" unique_id=1729674027]
-offset_left = 78.0
-offset_top = 153.0
-offset_right = 118.0
-offset_bottom = 193.0
+offset_left = 249.0
+offset_top = 263.0
+offset_right = 329.0
+offset_bottom = 343.0
 scale = Vector2(2, 2)
+metadata/_edit_use_anchors_ = true
 
 [node name="TextureRect" type="TextureRect" parent="brewing_stand/Booster" unique_id=1896616545]
 custom_minimum_size = Vector2(40, 40)
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_right = 80.0
+offset_bottom = 80.0
 expand_mode = 1
 stretch_mode = 5
+metadata/_edit_use_anchors_ = true
 
 [node name="Multiplier" type="Button" parent="brewing_stand" unique_id=244511813]
-offset_left = 657.0
-offset_top = 155.0
-offset_right = 697.0
-offset_bottom = 195.0
+offset_left = 1237.0
+offset_top = 291.0
+offset_right = 1317.0
+offset_bottom = 371.0
 scale = Vector2(2, 2)
+metadata/_edit_use_anchors_ = true
 
 [node name="TextureRect" type="TextureRect" parent="brewing_stand/Multiplier" unique_id=51719567]
 custom_minimum_size = Vector2(40, 40)
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_right = 80.0
+offset_bottom = 80.0
 expand_mode = 1
 stretch_mode = 5
+metadata/_edit_use_anchors_ = true
 
 [node name="Out_a" type="Button" parent="brewing_stand" unique_id=2068014671]
-offset_left = 172.0
-offset_top = 525.0
-offset_right = 212.0
-offset_bottom = 565.0
+offset_left = 342.0
+offset_top = 824.0
+offset_right = 422.0
+offset_bottom = 904.0
 scale = Vector2(2, 2)
+metadata/_edit_use_anchors_ = true
 
 [node name="TextureRect" type="TextureRect" parent="brewing_stand/Out_a" unique_id=796826361]
 custom_minimum_size = Vector2(40, 40)
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_right = 80.0
+offset_bottom = 80.0
 expand_mode = 1
 stretch_mode = 5
+metadata/_edit_use_anchors_ = true
 
 [node name="Out_b" type="Button" parent="brewing_stand" unique_id=2133187600]
-offset_left = 393.0
-offset_top = 525.0
-offset_right = 433.0
-offset_bottom = 565.0
+offset_left = 745.0
+offset_top = 815.0
+offset_right = 825.0
+offset_bottom = 895.0
 scale = Vector2(2, 2)
+metadata/_edit_use_anchors_ = true
 
 [node name="TextureRect" type="TextureRect" parent="brewing_stand/Out_b" unique_id=303335625]
 custom_minimum_size = Vector2(40, 40)
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_right = 80.0
+offset_bottom = 80.0
 expand_mode = 1
 stretch_mode = 5
+metadata/_edit_use_anchors_ = true
 
 [node name="Out_c" type="Button" parent="brewing_stand" unique_id=1714835053]
-offset_left = 605.0
-offset_top = 527.0
-offset_right = 645.0
-offset_bottom = 567.0
+offset_left = 1241.0
+offset_top = 817.0
+offset_right = 1321.0
+offset_bottom = 897.0
 scale = Vector2(2, 2)
+metadata/_edit_use_anchors_ = true
 
 [node name="TextureRect" type="TextureRect" parent="brewing_stand/Out_c" unique_id=2035773071]
 custom_minimum_size = Vector2(40, 40)
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_right = 80.0
+offset_bottom = 80.0
 expand_mode = 1
 stretch_mode = 5
+metadata/_edit_use_anchors_ = true
 
 [node name="BREW!" type="Button" parent="brewing_stand" unique_id=448664214]
-offset_left = 346.0
-offset_top = 354.0
-offset_right = 503.0
-offset_bottom = 453.0
+offset_left = 713.0
+offset_top = 630.0
+offset_right = 917.0
+offset_bottom = 748.0
 theme_override_font_sizes/font_size = 80
 text = "brew"
+metadata/_edit_use_anchors_ = true
 
-[node name="dopings" parent="." unique_id=25341911 instance=ExtResource("7_7ebxr")]
+[node name="doping_inv" parent="." unique_id=25341911 instance=ExtResource("7_7ebxr")]
 layout_mode = 1
 offset_left = -21.0
+offset_top = -5.0
 offset_right = -21.0
+offset_bottom = -5.0
 
 [node name="Label" type="Label" parent="." unique_id=1005821695]
-visible = false
 layout_mode = 0
-offset_left = 347.0
-offset_top = 472.0
-offset_right = 549.0
-offset_bottom = 514.0
+offset_left = 715.0
+offset_top = 748.0
+offset_right = 917.0
+offset_bottom = 790.0
 theme_override_colors/font_color = Color(1, 0, 0, 1)
 theme_override_font_sizes/font_size = 30
 text = "missing parts!"
@@ -180,4 +194,4 @@ text = "missing parts!"
 [connection signal="pressed" from="brewing_stand/Out_b" to="." method="_on_out_b_pressed"]
 [connection signal="pressed" from="brewing_stand/Out_c" to="." method="_on_out_c_pressed"]
 [connection signal="pressed" from="brewing_stand/BREW!" to="." method="_on_brew_pressed"]
-[connection signal="clicked_on_ingredient" from="dopings" to="." method="_on_inventory_ui_clicked_on_ingredient"]
+[connection signal="clicked_on_ingredient" from="doping_inv" to="." method="_on_inventory_ui_clicked_on_ingredient"]

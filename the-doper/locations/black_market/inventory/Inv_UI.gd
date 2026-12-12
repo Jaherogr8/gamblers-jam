@@ -1,7 +1,7 @@
 extends Control
 
 @onready var inv: Inv = preload("res://locations/black_market/inventory/player_inventory.tres")
-@onready var slots: Array = $Inv_bg/GridContainer/VBoxContainer.get_children()
+@onready var slots: Array = $GridContainer/VBoxContainer.get_children()
 var is_open: bool= false
 signal clicked_on_ingredient(inv_slot: InvSlot)
 

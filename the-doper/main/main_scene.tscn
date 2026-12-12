@@ -2,6 +2,15 @@
 
 [ext_resource type="PackedScene" uid="uid://d2b2kqi35elss" path="res://locations/home/home_screen.tscn" id="1_8p0yu"]
 [ext_resource type="Script" uid="uid://gsels61a7d8n" path="res://main/main_scene.gd" id="1_wqact"]
+[ext_resource type="Script" uid="uid://cy4jiqsbhn1el" path="res://shared/objects/info_text.gd" id="3_wqact"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8mjr4"]
+bg_color = Color(0, 0, 0, 0.28235295)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 0, 0, 1)
 
 [node name="MainScene" type="Node" unique_id=762124681]
 script = ExtResource("1_wqact")
@@ -11,3 +20,10 @@ home = ExtResource("1_8p0yu")
 process_mode = 1
 
 [node name="global" type="CanvasLayer" parent="." unique_id=948123650]
+
+[node name="info_text" type="Label" parent="global" unique_id=1140657828]
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_8mjr4")
+text = "TextTextText"
+script = ExtResource("3_wqact")

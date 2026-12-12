@@ -38,7 +38,7 @@ layout_mode = 0
 offset_left = 86.0
 offset_top = 68.0
 offset_right = 694.0
-offset_bottom = 649.0
+offset_bottom = 1080.0
 
 [node name="VBoxContainer" type="GridContainer" parent="Shop_Layer" unique_id=1448660954]
 layout_mode = 2
@@ -144,7 +144,7 @@ offset_right = 40.0
 offset_bottom = 40.0
 
 [node name="Money_counter" parent="HUD_Layer/HUD_Root" unique_id=1518760184 instance=ExtResource("2_ijro4")]
-position = Vector2(12, 597)
+position = Vector2(1920, 0)
 
 [node name="HUD_Root2" type="Control" parent="HUD_Layer" unique_id=1730495023]
 layout_mode = 3

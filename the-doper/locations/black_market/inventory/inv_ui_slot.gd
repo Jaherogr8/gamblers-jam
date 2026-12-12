@@ -1,7 +1,7 @@
 extends Panel
 
-@onready var item_visual: TextureRect= $CenterContainer/Panel/ItemDisplay
-@onready var amount_text: Label = $CenterContainer/Panel/Label
+@onready var item_visual: TextureRect= $ItemDisplay
+@onready var amount_text: Label = $Label
 
 var current: InvSlot
 
@@ -22,3 +22,10 @@ func update(slot: InvSlot):
 
 func _on_button_pressed() -> void:
 		slot_pressed.emit(current)
+
+
+func _on_texture_rect_mouse_entered() -> void:
+	pass
+
+func _on_texture_rect_mouse_exited() -> void:
+	pass

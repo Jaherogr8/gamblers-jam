@@ -11,32 +11,36 @@ anchors_preset = 0
 
 [node name="Labarotory_Button" type="Button" parent="." unique_id=1997287398]
 layout_mode = 0
-offset_left = 768.0
-offset_top = 556.0
-offset_right = 1152.0
-offset_bottom = 644.0
+offset_left = 1280.0
+offset_top = 930.0
+offset_right = 1920.0
+offset_bottom = 1080.0
+theme_override_font_sizes/font_size = 32
 text = "Labarotoy"
 script = ExtResource("1_aoycn")
 
 [node name="Blackmarket_Button" type="Button" parent="." unique_id=2075690255]
 layout_mode = 0
-offset_top = 556.0
-offset_right = 384.0
-offset_bottom = 644.0
+offset_top = 930.0
+offset_right = 640.0
+offset_bottom = 1080.0
+theme_override_font_sizes/font_size = 32
 text = "Blackmarket"
 script = ExtResource("2_l7uhf")
 
 [node name="Fight_in_Ring_Button" type="Button" parent="." unique_id=1186195315]
 layout_mode = 0
-offset_left = 384.0
-offset_top = 556.0
-offset_right = 768.0
-offset_bottom = 644.0
+offset_left = 640.0
+offset_top = 930.0
+offset_right = 1280.0
+offset_bottom = 1080.0
+theme_override_font_sizes/font_size = 32
 text = "Fight in Ring"
 script = ExtResource("3_l7uhf")
 
 [node name="Money_counter" parent="." unique_id=1518760184 instance=ExtResource("4_boen7")]
-position = Vector2(1034, 31)
+position = Vector2(1920, 0)
+scale = Vector2(2, 2)
 
 [connection signal="pressed" from="Labarotory_Button" to="Labarotory_Button" method="_on_pressed"]
 [connection signal="pressed" from="Blackmarket_Button" to="Blackmarket_Button" method="_on_pressed"]
