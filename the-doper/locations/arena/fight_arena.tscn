@@ -1,11 +1,12 @@
 [gd_scene format=3 uid="uid://ceqay3udsskah"]
 
-[ext_resource type="PackedScene" uid="uid://c08e6ftq8b8c8" path="res://locations/arena/ground.tscn" id="1_hcl3i"]
 [ext_resource type="Script" uid="uid://cad0t8ewephwm" path="res://locations/arena/fight_arena.gd" id="1_lf6ao"]
 [ext_resource type="PackedScene" uid="uid://dpjcxrtdcmiga" path="res://locations/arena/entities/enemy/fighter.tscn" id="2_3eqbe"]
 [ext_resource type="PackedScene" uid="uid://2o6h0t5ca2j5" path="res://locations/arena/entities/player/player_sprites.tscn" id="3_8ac38"]
 [ext_resource type="PackedScene" uid="uid://dm5leoe0gkkbv" path="res://locations/arena/entities/enemy/enemy.tscn" id="3_xuag8"]
 [ext_resource type="PackedScene" uid="uid://d0spjtaok8h82" path="res://locations/arena/entities/enemy/enemy_animations.tscn" id="5_kd3y4"]
+[ext_resource type="PackedScene" uid="uid://b7ygf5fckqaym" path="res://game/gameplay/camera/camera_2d.tscn" id="6_hurya"]
+[ext_resource type="Texture2D" uid="uid://cxphh4wp8whrv" path="res://shared/backgrounds/arena_background.png" id="7_hurya"]
 
 [node name="Fight Arena" type="Node2D" unique_id=960036179]
 script = ExtResource("1_lf6ao")
@@ -13,8 +14,10 @@ fighter_scene = ExtResource("2_3eqbe")
 enemy_scene = ExtResource("3_xuag8")
 player_animations = ExtResource("3_8ac38")
 enemy_animations = ExtResource("5_kd3y4")
+camera = ExtResource("6_hurya")
 
-[node name="Ground" parent="." unique_id=1949351130 instance=ExtResource("1_hcl3i")]
+[node name="Arena Layer" type="Parallax2D" parent="." unique_id=578932041]
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=460241509]
-zoom = Vector2(0.2, 0.2)
+[node name="Sprite2D" type="Sprite2D" parent="Arena Layer" unique_id=1012009063]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("7_hurya")

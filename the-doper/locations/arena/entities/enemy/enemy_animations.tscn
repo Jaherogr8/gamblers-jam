@@ -127,6 +127,7 @@ animations = [{
 }]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" unique_id=629179376]
+scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_dy8oy")
 animation = &"hurt"
 frame = 4
