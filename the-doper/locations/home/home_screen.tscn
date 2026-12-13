@@ -286,6 +286,7 @@ text = "Exit"
 [connection signal="menu_entered" from="Blackmarket_Button" to="." method="_on_menu_entered"]
 [connection signal="mouse_entered" from="Blackmarket_Button" to="." method="_on_this_mouse_entered"]
 [connection signal="pressed" from="Blackmarket_Button" to="Blackmarket_Button" method="_on_pressed"]
+[connection signal="menu_entered" from="Fight_in_Ring_Button" to="." method="_on_menu_entered"]
 [connection signal="mouse_entered" from="Fight_in_Ring_Button" to="." method="_on_this_mouse_entered"]
 [connection signal="pressed" from="Fight_in_Ring_Button" to="Fight_in_Ring_Button" method="_on_pressed"]
 [connection signal="clicked_on_ingredient" from="doping_inv" to="." method="_on_inventory_ui_clicked_on_ingredient"]

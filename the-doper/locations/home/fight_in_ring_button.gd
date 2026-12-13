@@ -1,3 +1,4 @@
 extends Button
+signal menu_entered(location: String)
 func _on_pressed() -> void:
-	get_tree().current_scene.change_scene("res://locations/arena/fight_arena.tscn")
+	menu_entered.emit("res://locations/arena/fight_arena.tscn")

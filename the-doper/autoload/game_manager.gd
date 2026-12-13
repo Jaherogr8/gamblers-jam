@@ -10,3 +10,10 @@ var current_fight : int = 0
 var max_fights : int = 0
 # enemy_vars
 var enemy_health: int = 100
+
+var speed: int = 0
+var strength: int = 0
+var resistance: int = 0
+var cooldown: int = 0
+var block_percentage: int = 0
+var strong_hit_percentage: int = 0

@@ -14,4 +14,4 @@ func change_scene(path: String) -> void:
 	$Container.add_child(current)
 
 func hover():
-	$global/AudioStreamPlayer.playing = true
+	$global/AudioStreamPlayer.play()
