@@ -37,6 +37,33 @@ bg_color = Color(0.2, 0, 0, 1)
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_le0fb"]
 bg_color = Color(0.4117647, 0, 0, 1)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fcgtg"]
+bg_color = Color(0.80784315, 0.3764706, 0.6156863, 0.49803922)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0jkjw"]
+bg_color = Color(0.85490197, 0.8117647, 0.21176471, 0.49803922)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_r8h2a"]
+bg_color = Color(0.41960785, 0.3019608, 0.5058824, 0.49803922)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bswwn"]
+bg_color = Color(0.612, 0.62560004, 0.68, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u7tgn"]
+bg_color = Color(0.60059994, 0.77, 0.70506334, 0.49803922)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m4mgg"]
+bg_color = Color(0.87, 0.348, 0.348, 0.49803922)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qa8c2"]
+bg_color = Color(0.5196499, 0.18429083, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1do57"]
+bg_color = Color(0.352225, 0.11470804, 4.813075e-08, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hpsyb"]
+bg_color = Color(0.6691209, 0.24555781, 0, 1)
+
 [node name="Home_screen" type="Control" unique_id=1934370782]
 layout_mode = 3
 anchors_preset = 0
@@ -87,7 +114,7 @@ offset_left = 64.0
 offset_right = 64.0
 
 [node name="Money_counter" parent="." unique_id=1518760184 instance=ExtResource("4_boen7")]
-position = Vector2(1920, 0)
+position = Vector2(1920, 120)
 scale = Vector2(2, 2)
 
 [node name="prep" type="Node" parent="." unique_id=2079898197]
@@ -98,6 +125,11 @@ offset_top = 299.0
 offset_right = 150.0
 offset_bottom = 379.0
 scale = Vector2(2, 2)
+theme_override_font_sizes/font_size = 11
+theme_override_styles/normal = SubResource("StyleBoxFlat_fcgtg")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_fcgtg")
+theme_override_styles/hover = SubResource("StyleBoxFlat_fcgtg")
+text = "Speed"
 metadata/_edit_use_anchors_ = true
 
 [node name="TextureRect" type="TextureRect" parent="prep/prep_speed" unique_id=1516905131]
@@ -115,6 +147,11 @@ offset_top = 534.0
 offset_right = 412.0
 offset_bottom = 614.0
 scale = Vector2(2, 2)
+theme_override_font_sizes/font_size = 11
+theme_override_styles/normal = SubResource("StyleBoxFlat_0jkjw")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_0jkjw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_0jkjw")
+text = "Strength"
 metadata/_edit_use_anchors_ = true
 
 [node name="TextureRect" type="TextureRect" parent="prep/prep_strength" unique_id=1887256603]
@@ -132,6 +169,11 @@ offset_top = 639.0
 offset_right = 795.0
 offset_bottom = 719.0
 scale = Vector2(2, 2)
+theme_override_font_sizes/font_size = 11
+theme_override_styles/normal = SubResource("StyleBoxFlat_r8h2a")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_r8h2a")
+theme_override_styles/hover = SubResource("StyleBoxFlat_r8h2a")
+text = "Resistance"
 metadata/_edit_use_anchors_ = true
 
 [node name="TextureRect" type="TextureRect" parent="prep/prep_resistance" unique_id=302804947]
@@ -149,6 +191,11 @@ offset_top = 649.0
 offset_right = 1169.0
 offset_bottom = 729.0
 scale = Vector2(2, 2)
+theme_override_font_sizes/font_size = 11
+theme_override_styles/normal = SubResource("StyleBoxFlat_bswwn")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_bswwn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_bswwn")
+text = "Cooldown"
 metadata/_edit_use_anchors_ = true
 
 [node name="TextureRect" type="TextureRect" parent="prep/prep_cooldown" unique_id=1408321056]
@@ -166,6 +213,12 @@ offset_top = 531.0
 offset_right = 1546.0
 offset_bottom = 611.0
 scale = Vector2(2, 2)
+theme_override_font_sizes/font_size = 11
+theme_override_styles/normal = SubResource("StyleBoxFlat_u7tgn")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_u7tgn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_u7tgn")
+text = "Block
+Percentage"
 metadata/_edit_use_anchors_ = true
 
 [node name="TextureRect" type="TextureRect" parent="prep/prep_block_percentage" unique_id=790739473]
@@ -183,6 +236,12 @@ offset_top = 298.0
 offset_right = 1755.0
 offset_bottom = 378.0
 scale = Vector2(2, 2)
+theme_override_font_sizes/font_size = 11
+theme_override_styles/normal = SubResource("StyleBoxFlat_m4mgg")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_m4mgg")
+theme_override_styles/hover = SubResource("StyleBoxFlat_m4mgg")
+text = "Strong Hit 
+Chance"
 metadata/_edit_use_anchors_ = true
 
 [node name="TextureRect" type="TextureRect" parent="prep/prep_strong_hit_chance" unique_id=1751632590]
@@ -212,10 +271,22 @@ z_index = -10
 texture = ExtResource("9_xib3n")
 centered = false
 
+[node name="exit" type="Button" parent="." unique_id=1978077573]
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_qa8c2")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1do57")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hpsyb")
+text = "Exit"
+
 [connection signal="menu_entered" from="Labarotory_Button" to="." method="_on_menu_entered"]
+[connection signal="mouse_entered" from="Labarotory_Button" to="." method="_on_this_mouse_entered"]
 [connection signal="pressed" from="Labarotory_Button" to="Labarotory_Button" method="_on_pressed"]
 [connection signal="menu_entered" from="Blackmarket_Button" to="." method="_on_menu_entered"]
+[connection signal="mouse_entered" from="Blackmarket_Button" to="." method="_on_this_mouse_entered"]
 [connection signal="pressed" from="Blackmarket_Button" to="Blackmarket_Button" method="_on_pressed"]
+[connection signal="mouse_entered" from="Fight_in_Ring_Button" to="." method="_on_this_mouse_entered"]
 [connection signal="pressed" from="Fight_in_Ring_Button" to="Fight_in_Ring_Button" method="_on_pressed"]
 [connection signal="clicked_on_ingredient" from="doping_inv" to="." method="_on_inventory_ui_clicked_on_ingredient"]
 [connection signal="pressed" from="prep/prep_speed" to="." method="_on_prep_speed_pressed"]
@@ -224,3 +295,5 @@ centered = false
 [connection signal="pressed" from="prep/prep_cooldown" to="." method="_on_prep_cooldown_pressed"]
 [connection signal="pressed" from="prep/prep_block_percentage" to="." method="_on_prep_block_percentage_pressed"]
 [connection signal="pressed" from="prep/prep_strong_hit_chance" to="." method="_on_prep_strong_hit_chance_pressed"]
+[connection signal="mouse_entered" from="exit" to="." method="_on_this_mouse_entered"]
+[connection signal="pressed" from="exit" to="." method="_on_button_pressed"]
