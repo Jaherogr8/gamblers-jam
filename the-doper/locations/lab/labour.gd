@@ -80,8 +80,7 @@ func _on_brew_pressed() -> void:
 		i -= 1
 
 	clear_input()
-	print(result.strength)
-
+	
 func clear_input():
 	ingredient_a = null
 	$brewing_stand/Ingredient_a/TextureRect.texture = null

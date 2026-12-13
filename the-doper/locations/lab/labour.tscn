@@ -42,10 +42,10 @@ script = ExtResource("5_16eib")
 [node name="brewing_stand" type="Node" parent="." unique_id=131121435]
 
 [node name="Ingredient_a" type="Button" parent="brewing_stand" unique_id=2131052121]
-offset_left = 559.0
-offset_top = 381.0
-offset_right = 639.0
-offset_bottom = 461.0
+offset_left = 586.0
+offset_top = 379.0
+offset_right = 666.0
+offset_bottom = 459.0
 scale = Vector2(2, 2)
 theme_override_font_sizes/font_size = 11
 text = "Ingredient A"
@@ -61,10 +61,10 @@ stretch_mode = 5
 metadata/_edit_use_anchors_ = true
 
 [node name="Ingredient_b" type="Button" parent="brewing_stand" unique_id=558653452]
-offset_left = 870.0
-offset_top = 396.0
-offset_right = 950.0
-offset_bottom = 476.0
+offset_left = 955.0
+offset_top = 380.0
+offset_right = 1035.0
+offset_bottom = 460.0
 scale = Vector2(2, 2)
 theme_override_font_sizes/font_size = 11
 text = "Ingredient B"
@@ -80,10 +80,10 @@ stretch_mode = 5
 metadata/_edit_use_anchors_ = true
 
 [node name="Booster" type="Button" parent="brewing_stand" unique_id=1729674027]
-offset_left = 249.0
-offset_top = 263.0
-offset_right = 329.0
-offset_bottom = 343.0
+offset_left = 276.0
+offset_top = 258.0
+offset_right = 356.0
+offset_bottom = 338.0
 scale = Vector2(2, 2)
 theme_override_font_sizes/font_size = 11
 text = "Booster"
@@ -99,10 +99,10 @@ stretch_mode = 5
 metadata/_edit_use_anchors_ = true
 
 [node name="Multiplier" type="Button" parent="brewing_stand" unique_id=244511813]
-offset_left = 1237.0
-offset_top = 291.0
-offset_right = 1317.0
-offset_bottom = 371.0
+offset_left = 1263.0
+offset_top = 256.0
+offset_right = 1343.0
+offset_bottom = 336.0
 scale = Vector2(2, 2)
 theme_override_font_sizes/font_size = 11
 text = "Multiplier"
@@ -118,10 +118,10 @@ stretch_mode = 5
 metadata/_edit_use_anchors_ = true
 
 [node name="Out_a" type="Button" parent="brewing_stand" unique_id=2068014671]
-offset_left = 342.0
-offset_top = 824.0
-offset_right = 422.0
-offset_bottom = 904.0
+offset_left = 375.0
+offset_top = 869.0
+offset_right = 455.0
+offset_bottom = 949.0
 scale = Vector2(2, 2)
 theme_override_font_sizes/font_size = 11
 text = "Out A"
@@ -137,10 +137,10 @@ stretch_mode = 5
 metadata/_edit_use_anchors_ = true
 
 [node name="Out_b" type="Button" parent="brewing_stand" unique_id=2133187600]
-offset_left = 745.0
-offset_top = 815.0
-offset_right = 825.0
-offset_bottom = 895.0
+offset_left = 777.0
+offset_top = 830.0
+offset_right = 857.0
+offset_bottom = 910.0
 scale = Vector2(2, 2)
 theme_override_font_sizes/font_size = 11
 text = "Out B"
@@ -156,10 +156,10 @@ stretch_mode = 5
 metadata/_edit_use_anchors_ = true
 
 [node name="Out_c" type="Button" parent="brewing_stand" unique_id=1714835053]
-offset_left = 1241.0
-offset_top = 817.0
-offset_right = 1321.0
-offset_bottom = 897.0
+offset_left = 1294.0
+offset_top = 850.0
+offset_right = 1374.0
+offset_bottom = 930.0
 scale = Vector2(2, 2)
 theme_override_font_sizes/font_size = 11
 text = "Out C"
