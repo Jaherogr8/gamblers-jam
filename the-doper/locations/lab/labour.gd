@@ -222,14 +222,10 @@ func _on_out_c_pressed() -> void:
 
 
 func _on_back_button_pressed() -> void:
-	if ingredient_a:
-		inventory.insert(ingredient_a)
-	if ingredient_b:
-		inventory.insert(ingredient_b)
-	if booster:
-		inventory.insert(booster)
-	if multiplier:
-		inventory.insert(multiplier)
+	inventory.insert(ingredient_a)
+	inventory.insert(ingredient_b)
+	inventory.insert(booster)
+	inventory.insert(multiplier)
 	if out_a:
 		if out_a.category != 4:
 			inventory.insert(out_a)
