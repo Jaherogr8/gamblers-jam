@@ -14,13 +14,6 @@ var prep_strong_hit_chance: InvItem
 @onready var slots: Array = $prep.get_children()
 
 func _ready() -> void:
-	dopings.insert(preload("res://locations/black_market/inventory/dopings/block_percentage.tres"))
-	dopings.insert(preload("res://locations/black_market/inventory/dopings/cooldown.tres"))
-	dopings.insert(preload("res://locations/black_market/inventory/dopings/resistance.tres"))
-	dopings.insert(preload("res://locations/black_market/inventory/dopings/speed.tres"))
-	dopings.insert(preload("res://locations/black_market/inventory/dopings/strength.tres"))
-	dopings.insert(preload("res://locations/black_market/inventory/dopings/strong_hit_percentage.tres"))
-
 	for slot in slots:
 		slot.mouse_entered.connect(_on_mouse_entered.bind(slot))
 		slot.mouse_exited.connect(_on_mouse_exited)
@@ -135,13 +128,26 @@ func _on_prep_strong_hit_chance_pressed() -> void:
 
 
 func _on_menu_entered(location: String) -> void:
-	dopings.insert(prep_block_percentage)
-	dopings.insert(prep_cooldown)
-	dopings.insert(prep_resistance)
-	dopings.insert(prep_speed)
-	dopings.insert(prep_strength)
-	dopings.insert(prep_strong_hit_chance)
-
+	if location != "res://locations/arena/fight_arena.tscn":
+		dopings.insert(prep_block_percentage)
+		dopings.insert(prep_cooldown)
+		dopings.insert(prep_resistance)
+		dopings.insert(prep_speed)
+		dopings.insert(prep_strength)
+		dopings.insert(prep_strong_hit_chance)
+	else:
+		GameManager.speed = prep_speed.strength if prep_speed else 0
+		GameManager.strength = prep_strength.strength if prep_strength else 0
+		GameManager.resistance = prep_resistance.strength if prep_resistance else 0
+		GameManager.cooldown = prep_cooldown.strength if prep_cooldown else 0
+		GameManager.block_percentage = prep_block_percentage.strength if prep_block_percentage else 0
+		GameManager.strong_hit_percentage = prep_strong_hit_chance.strength if prep_strong_hit_chance else 0
+		print(str(GameManager.speed) + "speed")
+		print(str(GameManager.strength) + "strength")
+		print(str(GameManager.resistance) + "resistance")
+		print(str(GameManager.cooldown) + "cooldown")
+		print(str(GameManager.block_percentage) + "block percentage")
+		print(str(GameManager.strong_hit_percentage) + "strong hit percentage")
 	dopings.insert(item_in_hand)
 	get_tree().current_scene.change_scene(location)
 	

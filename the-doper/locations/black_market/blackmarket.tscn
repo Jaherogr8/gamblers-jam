@@ -186,4 +186,5 @@ texture = ExtResource("18_1wcmb")
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1456818545]
 stream = ExtResource("19_a7avo")
+volume_db = -18.0
 pitch_scale = 0.73
