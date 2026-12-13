@@ -21,7 +21,10 @@ var behaviour_mode: int  # 1 gleich attack; 0 = defense
 var test = 1
 func setup(assigned_fighter: Fighter)-> void:
 	fighter = assigned_fighter
-
+	fighter.set_direction(1)
+	fighter.set_direction(0)
+	fighter.set_block()
+	fighter.release_block()
 func _ready() -> void:
 	player = get_tree().get_first_node_in_group("player")
 
@@ -53,8 +56,9 @@ func _physics_process(delta: float) -> void:
 	if temp_player_state==null:
 		return
 	if temp_player_state.name == "Block":
-		heavy_attack()
-
+		light_attack()
+		
+		
 
 func bait() -> void:
 	get_move_direction()

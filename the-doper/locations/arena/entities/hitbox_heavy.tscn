@@ -1,9 +1,14 @@
 [gd_scene format=3 uid="uid://005vqcu46oad"]
 
+[ext_resource type="Script" uid="uid://bqqtxyx7sloxo" path="res://locations/arena/entities/hitbox_heavy.gd" id="1_ntvqt"]
+
 [node name="Hitbox_heavy" type="Area2D" unique_id=1073092232]
 collision_layer = 6
 collision_mask = 3
+script = ExtResource("1_ntvqt")
 
 [node name="hitbox_shape" type="CollisionPolygon2D" parent="." unique_id=94459393]
+position = Vector2(43, -41)
+scale = Vector2(0.4, 0.4)
 polygon = PackedVector2Array(-42, -102, -11, -265, 226, -329, 516, -359, 497, -144, 94, -41)
 disabled = true

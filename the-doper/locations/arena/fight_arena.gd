@@ -6,7 +6,7 @@ extends Node2D
 @export var enemy_animations: PackedScene
 @export var camera: PackedScene
 @export var hitbox : PackedScene
-
+@export var hitbox_heavy : PackedScene 
 @onready var camera_2d: Camera2D = $Camera2D
 
 var player_spawn: Vector2 =Vector2(100, -64)
@@ -36,14 +36,19 @@ func _ready() -> void:
 	# player hitbox
 	var player_hitbox_light = hitbox.instantiate() as Hitbox_light
 	player_fighter.add_child(player_hitbox_light)
-	player_fighter.setup_hitbox(player_hitbox_light)
-	
+	var player_hitbox_heavy = hitbox_heavy.instantiate() as Hitbox_heavy
+	player_fighter.add_child(player_hitbox_heavy)
+	player_fighter.setup_hitbox(player_hitbox_light, player_hitbox_heavy)
+	player_fighter.setup_hurtbox(player_hurtbox)
 	
 	player_hurtbox.collision_layer = 1
 	player_hurtbox.collision_mask = 8
 
 	player_hitbox_light.collision_layer = 4
 	player_hitbox_light.collision_mask = 2
+	player_hitbox_heavy.collision_layer = 4
+	player_hitbox_heavy.collision_mask = 2
+	
 	#player_animations
 	var animated_sprite = player_animations.instantiate() as AnimatedSprite2D
 	player_fighter.add_child(animated_sprite)
@@ -73,7 +78,9 @@ func _ready() -> void:
 	# enemy hitbox
 	var enemy_hitbox_light = hitbox.instantiate() as Hitbox_light
 	enemy_fighter.add_child(enemy_hitbox_light)
-	enemy_fighter.setup_hitbox(enemy_hitbox_light)
+	var enemy_hitbox_heavy = hitbox_heavy.instantiate() as Hitbox_heavy
+	enemy_fighter.add_child(enemy_hitbox_heavy)
+	enemy_fighter.setup_hitbox(enemy_hitbox_light, enemy_hitbox_heavy)
 	
 	
 	enemy_hurtbox.collision_layer = 2
@@ -81,6 +88,8 @@ func _ready() -> void:
 
 	enemy_hitbox_light.collision_layer = 8
 	enemy_hitbox_light.collision_mask = 1
+	enemy_hitbox_heavy.collision_layer = 8
+	enemy_hitbox_heavy.collision_mask = 1
 	#enemy_animation
 	var animated_sprite_2 = enemy_animations.instantiate() as AnimatedSprite2D
 	enemy_fighter.add_child(animated_sprite_2)
