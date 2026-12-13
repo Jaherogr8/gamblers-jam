@@ -1,8 +1,8 @@
 extends CharacterBody2D
 class_name Fighter
-@onready var hitbox_shape: CollisionPolygon2D = $Hitbox/hitbox_shape
+#@onready var hitbox_shape: CollisionPolygon2D = $Hitbox/hitbox_shape
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
-@onready var hitbox: Area2D = $Hitbox
+var hitbox
 @onready var state_machine: StateMachine = $StateMachine
 @export var speed: float = 1000
 @export var blocking_speed: float = 250
@@ -19,10 +19,13 @@ var sprite_frames
 func setup(sprite: AnimatedSprite2D)-> void:
 	animated_sprite = sprite
 	sprite_frames =  get_child(5)
+	
+func setup_hitbox(new_hitbox ):
+	hitbox=new_hitbox
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	hitbox.monitoring = false
+	pass
 
 
 
@@ -51,13 +54,14 @@ func deactivate_heavy_attack()-> void:
 	
 	heavy_attack = false
 
-
-
-func _on_hurt_box_entered(area: Area2D) -> void:
-	got_hit=true
-	print("du wurdest gefingert")
-	got_hit= false
+func enable_hitbox():
+	hitbox.enable()
+	print("hitbox an")
 	
+func disable_hitbox():
+	hitbox.disable()
+	print("hitbox aus")
+
 	
 func state_changed(state: State) -> void:
 	active_state = state
