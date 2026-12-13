@@ -26,7 +26,7 @@ func physics_update(_delta: float)-> void:
 			
 	if !fighter_animation.size()==0:
 		if fighter.direction== 1:
-			fighter_animation[0].flip_h= false
+			#fighter_animation[0].flip_h= false
 			if !fighter.hitbox_light == null:
 				fighter.hitbox_light.scale.x= 1
 				fighter.hitbox_heavy.scale.x = 1

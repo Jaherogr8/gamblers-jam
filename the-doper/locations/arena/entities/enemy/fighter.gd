@@ -20,6 +20,10 @@ var hurtbox : Area2D
 var damage_light: int = 5
 var hitbox_heavy
 var damage_heavy : int = 10
+
+
+
+
 func setup(sprite: AnimatedSprite2D)-> void:
 	animated_sprite = sprite
 	sprite_frames =  get_child(5)
@@ -98,6 +102,9 @@ func state_changed(state: State) -> void:
 
 func player_got_damage_light():
 	print("player")
+	if active_state == null:
+		return
+
 	if !active_state.name == "Block":
 		GameManager.player_health -= damage_light
 	else:

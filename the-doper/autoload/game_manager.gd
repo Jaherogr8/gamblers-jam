@@ -17,3 +17,8 @@ var resistance: int = 0
 var cooldown: int = 0
 var block_percentage: int = 0
 var strong_hit_percentage: int = 0
+
+
+# general
+var invincible = false
+var stun_time : float = 0.1

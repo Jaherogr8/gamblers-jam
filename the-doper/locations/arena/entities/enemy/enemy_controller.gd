@@ -11,14 +11,16 @@ var fighter : Fighter
 var distance_to_player: float 
 var player: Fighter
 var relative_pos_to_player: float
-var hit_range: int=500
+var hit_range: int=50
 var move_direction: int=0
 var distance_to_nearest_wall: float
 var step :  int
 var pos_wall_left: int =1152
 var pos_wall_right: int = 0
 var behaviour_mode: int  # 1 gleich attack; 0 = defense
-var test = 1
+var test = 0
+var bait_range : int = 250
+var acceptable_distance = 500
 func setup(assigned_fighter: Fighter)-> void:
 	fighter = assigned_fighter
 	fighter.set_direction(1)
@@ -32,34 +34,16 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _physics_process(delta: float) -> void:
-	fighter.set_direction(0)
-	check_distance_to_player()
-	check_distance_to_wall()
 	var player_state = get_player_state()
-	if player_state == light_attack_state or player_state == heavy_attack_state: #  hier wird defensiv geblockt und nach hinter gelaufen um der attack auszuweichen
-		behaviour_mode=-1
-	elif player_state == block_state:  #block vom spieler wird mit heavy_attack bestraft(behavior_mode=ultraaggressiv)
-		behaviour_mode = 2
-	else:
-		behaviour_mode=0 # neutral man läuft in attack range und schaut was man machen kann-> switched mit gewisser wahrscheinlichkait in den aggressiv mode und probiert den spieler mit ner light attack anzugreifen
 	
-	if behaviour_mode==-1:
-		pass
-	if behaviour_mode == 0:
-		var prob: int =randi_range(0, 2)
-		if prob<2:
-			behaviour_mode= 1 # mit 50 % wahrscheinlichkeit wechselt der enemy in aggressive mode und greift mit light attacks an
-		else:
-			behaviour_mode= -1 #sonst wechselt die ai in den abwehr modus und blockt/läuft zurück
-
-	var temp_player_state= get_player_state()
-	if temp_player_state==null:
+	if player_state== null:
 		return
-	if temp_player_state.name == "Block":
-		light_attack()
+	
+	if  is_in_attack_range() and player_state.name == "Block":
+		heavy_attack()
+	else:
+		return
 		
-		
-
 func bait() -> void:
 	get_move_direction()
 	var bait_factor=10
@@ -88,9 +72,22 @@ func check_distance_to_wall() :
 func check_distance_to_player():
 	distance_to_player= fighter.global_position.distance_to(player.position)
 	return distance_to_player
-func move_in_range():
+func move_in_bait_range():
 	get_move_direction()
-	fighter.set_direction(move_direction)
+	if check_distance_to_player()> bait_range:
+		fighter.set_direction(move_direction)
+	else:
+		fighter.set_direction(0)
+
+func move_in_attack_range():
+	get_move_direction()
+	if !is_in_attack_range():
+		fighter.set_direction(move_direction)
+	else:
+		fighter.set_direction(0)
+
+func move_out_of_range():
+	fighter.set_direction(-(get_move_direction()))
 
 func get_move_direction():
 	relative_pos_to_player= 1/(global_position.x-player.global_position.x)
@@ -141,3 +138,21 @@ func hold_distance(distance):
 		
 	if check_distance_to_player()< distance:
 		fighter.set_direction(-(get_move_direction()))
+	
+	if check_distance_to_player()== distance:
+		fighter.set_direction(0)
+
+
+func is_in_attack_range() ->bool:
+	if check_distance_to_player()>hit_range:
+		return false
+	if check_distance_to_player()<=hit_range:
+		return true
+	return false
+
+func is_in_bait_range() :
+	if check_distance_to_player()>bait_range:
+		return false
+	if check_distance_to_player()<bait_range:
+		return true
+	return false
