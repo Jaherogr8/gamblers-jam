@@ -5,8 +5,11 @@ var current: Node
 
 func _ready() -> void:
 	change_scene("res://locations/home/home_screen.tscn")
+	$global/menu_music.play()
 	
 func change_scene(path: String) -> void:
+	if path == "res://locations/arena/fight_arena.tscn":
+		fight_music()
 	if current:
 		$Container.remove_child(current)
 		current.queue_free()
@@ -15,3 +18,11 @@ func change_scene(path: String) -> void:
 
 func hover():
 	$global/AudioStreamPlayer.play()
+
+func fight_music():
+	$global/menu_music.stop()
+	$global/fight_music.play()
+
+func menu_music():
+	$global/fight_music.pause()
+	$global/menu_music.play()

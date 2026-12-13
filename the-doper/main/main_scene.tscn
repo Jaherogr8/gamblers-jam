@@ -4,6 +4,8 @@
 [ext_resource type="Script" uid="uid://gsels61a7d8n" path="res://main/main_scene.gd" id="1_wqact"]
 [ext_resource type="Script" uid="uid://cy4jiqsbhn1el" path="res://shared/objects/info_text.gd" id="3_wqact"]
 [ext_resource type="AudioStream" uid="uid://brrnre5ix5f86" path="res://shared/sfx/hover.wav" id="4_xc8me"]
+[ext_resource type="AudioStream" uid="uid://cbmwd63cy7bg6" path="res://shared/music/backgroundmusicmaster-elevator-jazz-loop-431352.mp3" id="5_m3hh0"]
+[ext_resource type="AudioStream" uid="uid://bpm0d142f7kf6" path="res://shared/music/tatamusic-chiptune-video-game-games-music-552833.mp3" id="6_vtfip"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8mjr4"]
 bg_color = Color(0, 0, 0, 0.6627451)
@@ -39,3 +41,12 @@ script = ExtResource("3_wqact")
 stream = ExtResource("4_xc8me")
 volume_db = -20.0
 pitch_scale = 4.0
+
+[node name="menu_music" type="AudioStreamPlayer" parent="global" unique_id=1673479791]
+stream = ExtResource("5_m3hh0")
+volume_db = -10.0
+parameters/looping = true
+
+[node name="fight_music" type="AudioStreamPlayer" parent="global" unique_id=1986855034]
+stream = ExtResource("6_vtfip")
+volume_db = -10.0
