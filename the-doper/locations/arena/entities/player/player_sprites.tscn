@@ -170,8 +170,6 @@ animations = [{
 sprite_frames = SubResource("SpriteFrames_lasee")
 animation = &"hurt"
 autoplay = "idle"
-
 frame = 4
 frame_progress = 1.0
-
 offset = Vector2(1, 0)
