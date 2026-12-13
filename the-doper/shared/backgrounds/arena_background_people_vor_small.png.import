@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c5mj8pgqp86m8"
-path="res://.godot/imported/arena_background_people_back.png-c295a7086abf5a248e184eeb9539f473.ctex"
+uid="uid://d21mjnilg6wb7"
+path="res://.godot/imported/arena_background_people_vor_small.png-a790eac9300efd00c62872f68e008491.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://shared/backgrounds/arena_background_people_back.png"
-dest_files=["res://.godot/imported/arena_background_people_back.png-c295a7086abf5a248e184eeb9539f473.ctex"]
+source_file="res://shared/backgrounds/arena_background_people_vor_small.png"
+dest_files=["res://.godot/imported/arena_background_people_vor_small.png-a790eac9300efd00c62872f68e008491.ctex"]
 
 [params]
 
