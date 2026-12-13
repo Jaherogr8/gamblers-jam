@@ -15,6 +15,7 @@
 [ext_resource type="Texture2D" uid="uid://cn7tigawiwkx8" path="res://shared/backgrounds/arena_background_people_back_small.png" id="10_cmxwv"]
 [ext_resource type="Texture2D" uid="uid://b5n67vh3r4w3i" path="res://shared/backgrounds/arena_background_small.png" id="11_qxsbf"]
 [ext_resource type="PackedScene" uid="uid://c0dsrejlfekh2" path="res://locations/arena/hp_bar.tscn" id="14_cmxwv"]
+[ext_resource type="PackedScene" uid="uid://jtkk3lhanpvq" path="res://shared/objects/back_button.tscn" id="16_8v8nu"]
 
 [node name="FightArena" type="Node2D" unique_id=960036179]
 script = ExtResource("1_lf6ao")
@@ -71,25 +72,25 @@ texture = ExtResource("11_qxsbf")
 centered = false
 offset = Vector2(-1980, 0)
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1152857521]
-enabled = false
-
 [node name="hp-bar" type="CanvasLayer" parent="." unique_id=1338401133]
 layer = 5
 
 [node name="hp-bar" parent="hp-bar" unique_id=491116513 instance=ExtResource("14_cmxwv")]
-offset_left = 1170.0
-offset_right = 1146.24
-offset_bottom = -102.28
-grow_horizontal = 1
-grow_vertical = 1
-
-[node name="enemy_hp-bar" parent="hp-bar" unique_id=468507671 instance=ExtResource("14_cmxwv")]
-offset_left = 750.0
+offset_left = 1920.0
 offset_top = 50.0
-offset_right = 726.2399
+offset_right = 1896.24
 offset_bottom = -52.28
 grow_horizontal = 1
 grow_vertical = 1
 scale = Vector2(-1, -1)
+
+[node name="enemy_hp-bar" parent="hp-bar" unique_id=468507671 instance=ExtResource("14_cmxwv")]
+offset_right = -23.76007
+offset_bottom = -102.28
+grow_horizontal = 1
+grow_vertical = 1
 enemy = true
+
+[node name="back_button" parent="hp-bar" unique_id=1009288893 instance=ExtResource("16_8v8nu")]
+offset_top = 53.0
+offset_bottom = 84.0

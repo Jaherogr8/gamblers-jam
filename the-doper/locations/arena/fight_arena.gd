@@ -6,8 +6,7 @@ extends Node2D
 @export var enemy_animations: PackedScene
 @export var camera: PackedScene
 @export var hitbox : PackedScene
-@export var hitbox_heavy : PackedScene 
-@onready var camera_2d: Camera2D = $Camera2D
+@export var hitbox_heavy : PackedScene
 
 var player_spawn: Vector2 =Vector2(100, -64)
 var enemy_spawn: Vector2 = Vector2(00,-64)
@@ -102,8 +101,12 @@ func _physics_process(delta: float) -> void:
 	if GameManager.enemy_health<= 0:
 		print("Der enemy ist jetzt tot")
 		remove_child(enemy_fighter)
+		GameManager.player_health = 100
+		GameManager.enemy_health = 100
 		get_tree().current_scene.change_scene("res://locations/home/home_screen.tscn")
 	if GameManager.player_health<= 0:
 		print("Du bist jetzt tot")
 		remove_child(player_fighter)
-		camera_2d.enabled = true
+		GameManager.player_health = 100
+		GameManager.enemy_health = 100
+		get_tree().current_scene.change_scene("res://locations/home/home_screen.tscn")
