@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="InvItem" format=3 uid="uid://ctuo266ple2d0"]
 
 [ext_resource type="Script" uid="uid://ctjqmgl0yaonj" path="res://locations/black_market/inventory/inventory_item.gd" id="1_eldm1"]
-[ext_resource type="Texture2D" uid="uid://dw1vjgjub4kbm" path="res://shared/finished_assets/white_powder.png" id="2_eldm1"]
+[ext_resource type="Texture2D" uid="uid://dw1vjgjub4kbm" path="res://shared/item_assets/white_powder.png" id="2_eldm1"]
 
 [resource]
 script = ExtResource("1_eldm1")
@@ -9,4 +9,11 @@ name = "White Powder"
 texture = ExtResource("2_eldm1")
 price = 11
 category = 1
+info_text = "[font_size=30][b][u]White Powder[/u][/b][/font_size]
+[table=2]
+[cell][b]Price:[/b]   [/cell][cell]$11[/cell]
+[cell][b]Category:[/b]   [/cell][cell]Brewing Ingredient[/cell]
+[cell][u]+ Blue Leaf:[/u]   [/cell] [cell]Speed[/cell]
+[cell][u]+ Weird Chemical:[/u]   [/cell] [cell]Resistance[/cell]
+[cell][u]+ Plutonium:[/u]   [/cell][cell]Strong Hit Chance[/cell]"
 metadata/_custom_type_script = "uid://ctjqmgl0yaonj"

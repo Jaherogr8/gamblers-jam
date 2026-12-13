@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://cycv8xb7afogt"]
 
 [ext_resource type="Script" uid="uid://dv6scu80ca1xs" path="res://locations/lab/doping_inv.gd" id="1_6fgam"]
-[ext_resource type="PackedScene" uid="uid://b5nyrt1ppv7q2" path="res://locations/black_market/inventory/doping_slot.tscn" id="1_iyhl3"]
+[ext_resource type="PackedScene" uid="uid://bygsnifelm4ay" path="res://locations/black_market/inventory/Inv_UI_Slot.tscn" id="2_6fgam"]
+[ext_resource type="Texture2D" uid="uid://cd22f4ulfuuux" path="res://locations/black_market/inventory/art/inventory head.png" id="3_gwm28"]
 
 [node name="doping_inv" type="Control" unique_id=25341911]
 layout_mode = 3
@@ -14,63 +15,76 @@ script = ExtResource("1_6fgam")
 
 [node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=23040239]
 layout_mode = 0
-offset_left = 97.0
-offset_right = 804.0
-offset_bottom = 126.0
+offset_left = 169.0
+offset_top = 8.0
+offset_right = 1640.0
+offset_bottom = 199.0
 
 [node name="HBoxContainer" type="HBoxContainer" parent="ScrollContainer" unique_id=624981218]
 layout_mode = 2
 
-[node name="DopingSlot" parent="ScrollContainer/HBoxContainer" unique_id=1522731279 instance=ExtResource("1_iyhl3")]
+[node name="Slot" parent="ScrollContainer/HBoxContainer" unique_id=7599683 instance=ExtResource("2_6fgam")]
 layout_mode = 2
 
-[node name="DopingSlot2" parent="ScrollContainer/HBoxContainer" unique_id=2142537266 instance=ExtResource("1_iyhl3")]
+[node name="Slot2" parent="ScrollContainer/HBoxContainer" unique_id=1276371518 instance=ExtResource("2_6fgam")]
 layout_mode = 2
 
-[node name="DopingSlot3" parent="ScrollContainer/HBoxContainer" unique_id=1423008180 instance=ExtResource("1_iyhl3")]
+[node name="Slot3" parent="ScrollContainer/HBoxContainer" unique_id=1872861969 instance=ExtResource("2_6fgam")]
 layout_mode = 2
 
-[node name="DopingSlot4" parent="ScrollContainer/HBoxContainer" unique_id=1160344264 instance=ExtResource("1_iyhl3")]
+[node name="Slot4" parent="ScrollContainer/HBoxContainer" unique_id=1202112855 instance=ExtResource("2_6fgam")]
 layout_mode = 2
 
-[node name="DopingSlot5" parent="ScrollContainer/HBoxContainer" unique_id=862242178 instance=ExtResource("1_iyhl3")]
+[node name="Slot5" parent="ScrollContainer/HBoxContainer" unique_id=80393877 instance=ExtResource("2_6fgam")]
 layout_mode = 2
 
-[node name="DopingSlot6" parent="ScrollContainer/HBoxContainer" unique_id=1524930059 instance=ExtResource("1_iyhl3")]
+[node name="Slot6" parent="ScrollContainer/HBoxContainer" unique_id=865960738 instance=ExtResource("2_6fgam")]
 layout_mode = 2
 
-[node name="DopingSlot7" parent="ScrollContainer/HBoxContainer" unique_id=847659116 instance=ExtResource("1_iyhl3")]
+[node name="Slot7" parent="ScrollContainer/HBoxContainer" unique_id=842182835 instance=ExtResource("2_6fgam")]
 layout_mode = 2
 
-[node name="DopingSlot8" parent="ScrollContainer/HBoxContainer" unique_id=465902717 instance=ExtResource("1_iyhl3")]
+[node name="Slot8" parent="ScrollContainer/HBoxContainer" unique_id=478570051 instance=ExtResource("2_6fgam")]
 layout_mode = 2
 
-[node name="DopingSlot9" parent="ScrollContainer/HBoxContainer" unique_id=371913851 instance=ExtResource("1_iyhl3")]
+[node name="Slot9" parent="ScrollContainer/HBoxContainer" unique_id=1297579117 instance=ExtResource("2_6fgam")]
 layout_mode = 2
 
-[node name="DopingSlot10" parent="ScrollContainer/HBoxContainer" unique_id=848435936 instance=ExtResource("1_iyhl3")]
+[node name="Slot10" parent="ScrollContainer/HBoxContainer" unique_id=1334227736 instance=ExtResource("2_6fgam")]
 layout_mode = 2
 
-[node name="DopingSlot11" parent="ScrollContainer/HBoxContainer" unique_id=424154145 instance=ExtResource("1_iyhl3")]
+[node name="Slot11" parent="ScrollContainer/HBoxContainer" unique_id=1268174936 instance=ExtResource("2_6fgam")]
 layout_mode = 2
 
-[node name="DopingSlot12" parent="ScrollContainer/HBoxContainer" unique_id=459685463 instance=ExtResource("1_iyhl3")]
+[node name="Slot12" parent="ScrollContainer/HBoxContainer" unique_id=1823136285 instance=ExtResource("2_6fgam")]
 layout_mode = 2
 
-[node name="DopingSlot13" parent="ScrollContainer/HBoxContainer" unique_id=986127589 instance=ExtResource("1_iyhl3")]
+[node name="Slot13" parent="ScrollContainer/HBoxContainer" unique_id=469609926 instance=ExtResource("2_6fgam")]
 layout_mode = 2
 
-[node name="DopingSlot14" parent="ScrollContainer/HBoxContainer" unique_id=837110773 instance=ExtResource("1_iyhl3")]
+[node name="Slot14" parent="ScrollContainer/HBoxContainer" unique_id=283599007 instance=ExtResource("2_6fgam")]
 layout_mode = 2
 
-[node name="DopingSlot15" parent="ScrollContainer/HBoxContainer" unique_id=1899772203 instance=ExtResource("1_iyhl3")]
+[node name="Slot15" parent="ScrollContainer/HBoxContainer" unique_id=1661393435 instance=ExtResource("2_6fgam")]
 layout_mode = 2
 
-[node name="DopingSlot16" parent="ScrollContainer/HBoxContainer" unique_id=1445937522 instance=ExtResource("1_iyhl3")]
+[node name="Slot16" parent="ScrollContainer/HBoxContainer" unique_id=2107176677 instance=ExtResource("2_6fgam")]
 layout_mode = 2
 
-[node name="DopingSlot17" parent="ScrollContainer/HBoxContainer" unique_id=1623142571 instance=ExtResource("1_iyhl3")]
+[node name="Slot17" parent="ScrollContainer/HBoxContainer" unique_id=515614481 instance=ExtResource("2_6fgam")]
 layout_mode = 2
 
-[node name="DopingSlot18" parent="ScrollContainer/HBoxContainer" unique_id=805602725 instance=ExtResource("1_iyhl3")]
+[node name="Slot18" parent="ScrollContainer/HBoxContainer" unique_id=1228311549 instance=ExtResource("2_6fgam")]
 layout_mode = 2
+
+[node name="Sprite2D" type="TextureRect" parent="." unique_id=893774339]
+layout_mode = 0
+offset_left = 139.0
+offset_top = 189.00002
+offset_right = 419.0
+offset_bottom = 233.30768
+rotation = -1.5707964
+scale = Vector2(0.65, 0.65)
+texture = ExtResource("3_gwm28")
+expand_mode = 1
+stretch_mode = 4

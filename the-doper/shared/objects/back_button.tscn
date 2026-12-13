@@ -5,6 +5,7 @@
 [node name="back_button" type="Button" unique_id=1009288893]
 offset_right = 45.0
 offset_bottom = 31.0
+scale = Vector2(2, 2)
 text = "Back
 "
 script = ExtResource("1_24737")

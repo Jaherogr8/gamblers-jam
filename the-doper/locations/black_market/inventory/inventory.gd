@@ -8,7 +8,9 @@ signal update
 # inventory resource
 
 func insert(item: InvItem):
-
+	if !item:
+		return
+	
 	var itemslots: Array = slots.filter(func(slot): return slot.item == item)
 	
 	if !itemslots.is_empty():

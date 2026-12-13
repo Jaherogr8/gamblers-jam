@@ -9,4 +9,9 @@ script = ExtResource("1_mitrc")
 name = "Flask"
 texture = ExtResource("2_mitrc")
 price = 5
+info_text = "[font_size=30][b][u]Flask[/u][/b][/font_size]
+[table=2]
+[cell][b]Price:[/b]   [/cell][cell]$5[/cell]
+[cell][b]Category:[/b]   [/cell][cell]Container[/cell]
+[cell][b]Use:[/b]   [/cell][cell]Fill with brew[/cell]"
 metadata/_custom_type_script = "uid://ctjqmgl0yaonj"

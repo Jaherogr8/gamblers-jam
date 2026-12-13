@@ -1,20 +1,65 @@
 [gd_scene format=3 uid="uid://ceqay3udsskah"]
 
-[ext_resource type="PackedScene" uid="uid://c08e6ftq8b8c8" path="res://locations/arena/ground.tscn" id="1_hcl3i"]
 [ext_resource type="Script" uid="uid://cad0t8ewephwm" path="res://locations/arena/fight_arena.gd" id="1_lf6ao"]
 [ext_resource type="PackedScene" uid="uid://dpjcxrtdcmiga" path="res://locations/arena/entities/enemy/fighter.tscn" id="2_3eqbe"]
 [ext_resource type="PackedScene" uid="uid://2o6h0t5ca2j5" path="res://locations/arena/entities/player/player_sprites.tscn" id="3_8ac38"]
 [ext_resource type="PackedScene" uid="uid://dm5leoe0gkkbv" path="res://locations/arena/entities/enemy/enemy.tscn" id="3_xuag8"]
 [ext_resource type="PackedScene" uid="uid://d0spjtaok8h82" path="res://locations/arena/entities/enemy/enemy_animations.tscn" id="5_kd3y4"]
+[ext_resource type="PackedScene" uid="uid://b7ygf5fckqaym" path="res://game/gameplay/camera/camera_2d.tscn" id="6_hurya"]
+[ext_resource type="Texture2D" uid="uid://cofusc01hgk1r" path="res://shared/backgrounds/arena_small.png" id="7_di4j2"]
+[ext_resource type="Texture2D" uid="uid://d21mjnilg6wb7" path="res://shared/backgrounds/arena_background_people_vor_small.png" id="8_iil0q"]
+[ext_resource type="Texture2D" uid="uid://bgojm28wl7fp1" path="res://shared/backgrounds/arena_background_people_middle_small.png" id="9_qvuce"]
+[ext_resource type="Texture2D" uid="uid://cn7tigawiwkx8" path="res://shared/backgrounds/arena_background_people_back_small.png" id="10_cmxwv"]
+[ext_resource type="Texture2D" uid="uid://b5n67vh3r4w3i" path="res://shared/backgrounds/arena_background_small.png" id="11_qxsbf"]
 
-[node name="Fight Arena" type="Node2D" unique_id=960036179]
+[node name="FightArena" type="Node2D" unique_id=960036179]
 script = ExtResource("1_lf6ao")
 fighter_scene = ExtResource("2_3eqbe")
 enemy_scene = ExtResource("3_xuag8")
 player_animations = ExtResource("3_8ac38")
 enemy_animations = ExtResource("5_kd3y4")
+camera = ExtResource("6_hurya")
 
-[node name="Ground" parent="." unique_id=1949351130 instance=ExtResource("1_hcl3i")]
+[node name="ArenaLayer" type="Parallax2D" parent="." unique_id=578932041]
+scroll_scale = Vector2(1, 0)
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=460241509]
-zoom = Vector2(0.2, 0.2)
+[node name="Sprite2D" type="Sprite2D" parent="ArenaLayer" unique_id=1012009063]
+texture = ExtResource("7_di4j2")
+centered = false
+offset = Vector2(-1980, 0)
+
+[node name="PeopleVorLayer" type="Parallax2D" parent="." unique_id=557952934]
+scroll_scale = Vector2(0.8, 0)
+
+[node name="Sprite2D2" type="Sprite2D" parent="PeopleVorLayer" unique_id=1302696872]
+z_index = -1
+texture = ExtResource("8_iil0q")
+centered = false
+offset = Vector2(-1980, 0)
+
+[node name="PeopleMiddleLayer" type="Parallax2D" parent="." unique_id=2031012107]
+scroll_scale = Vector2(0.7, 0)
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=218667210]
+z_index = -2
+texture = ExtResource("9_qvuce")
+centered = false
+offset = Vector2(-1980, 0)
+
+[node name="PeopleBackLayer" type="Parallax2D" parent="." unique_id=2077390662]
+scroll_scale = Vector2(0.6, 0)
+
+[node name="Sprite2D4" type="Sprite2D" parent="PeopleBackLayer" unique_id=1041216502]
+z_index = -3
+texture = ExtResource("10_cmxwv")
+centered = false
+offset = Vector2(-1980, 0)
+
+[node name="BackgroundLayer" type="Parallax2D" parent="." unique_id=506534334]
+scroll_scale = Vector2(0.2, 0)
+
+[node name="Sprite2D5" type="Sprite2D" parent="BackgroundLayer" unique_id=1178873559]
+z_index = -4
+texture = ExtResource("11_qxsbf")
+centered = false
+offset = Vector2(-1980, 0)

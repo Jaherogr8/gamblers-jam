@@ -10,4 +10,10 @@ texture = ExtResource("2_3gdq2")
 price = -1
 category = 4
 strength = 1
+info_text = "[font_size=30][b][u]Cooldown[/u][/b][/font_size]
+[table=2]
+[cell][b]Category:[/b]   [/cell][cell]Doping[/cell]
+[cell][b]Use:[/b]   [/cell][cell]Makes you hit faster.[/cell]
+[cell][b]Crafted from:[/b]   [/cell][cell]Blue Leaf + Plutonium[/cell]
+[cell][b]Strength:[/b]   [/cell][cell]"
 metadata/_custom_type_script = "uid://ctjqmgl0yaonj"

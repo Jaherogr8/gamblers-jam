@@ -1,13 +1,18 @@
 [gd_resource type="Resource" script_class="InvItem" format=3 uid="uid://m5vg1hr5m81r"]
 
 [ext_resource type="Script" uid="uid://ctjqmgl0yaonj" path="res://locations/black_market/inventory/inventory_item.gd" id="1_kgyms"]
-[ext_resource type="Texture2D" uid="uid://4kjc8q2vpq6d" path="res://shared/finished_assets/2x_booster.png" id="2_kgyms"]
+[ext_resource type="Texture2D" uid="uid://4kjc8q2vpq6d" path="res://shared/item_assets/2x_booster.png" id="2_kgyms"]
 
 [resource]
 script = ExtResource("1_kgyms")
-name = "V2  Booster"
+name = "V2 Booster"
 texture = ExtResource("2_kgyms")
 price = 8
 category = 3
 strength = 2
+info_text = "[font_size=30][b][u]V2 Booster[/u][/b][/font_size]
+[table=2]
+[cell][b]Price:[/b]   [/cell][cell]$8[/cell]
+[cell][b]Category:[/b]   [/cell][cell]Booster[/cell]
+[cell][b]Use:[/b]   [/cell][cell]Makes doping more effective.[/cell]"
 metadata/_custom_type_script = "uid://ctjqmgl0yaonj"
