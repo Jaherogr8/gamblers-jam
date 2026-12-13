@@ -21,7 +21,8 @@ script = null
 
 [node name="Inventory_UI" parent="." unique_id=1684626147 instance=ExtResource("3_bwdhg")]
 layout_mode = 1
-offset_right = 1704.0
+offset_left = 1664.0
+offset_right = 1664.0
 offset_bottom = 8.0
 
 [node name="item_hand" type="TextureRect" parent="." unique_id=1718695853]
@@ -175,6 +176,7 @@ offset_right = -21.0
 offset_bottom = -5.0
 
 [node name="Label" type="Label" parent="." unique_id=1005821695]
+visible = false
 layout_mode = 0
 offset_left = 715.0
 offset_top = 748.0

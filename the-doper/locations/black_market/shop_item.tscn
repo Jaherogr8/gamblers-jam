@@ -9,14 +9,23 @@ script/source = "extends Control
 @onready var sprite_2d: TextureRect = $Sprite2D
 
 @export var item: InvItem
+@onready var info_text: RichTextLabel = get_tree().current_scene.get_node(\"global/info_text\")
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	sprite_2d.texture=item.texture
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
+
+
+
+func _on_sprite_2d_mouse_entered() -> void:
+	if item:
+		info_text.text = item.info_text
+		info_text.reset_size()
+		info_text.visible = true
+
+func _on_sprite_2d_mouse_exited() -> void:
+	info_text.visible = false
 "
 
 [sub_resource type="Resource" id="Resource_bg2db"]
@@ -46,18 +55,5 @@ texture = ExtResource("1_wbymh")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="price" type="Label" parent="." unique_id=511537436]
-layout_mode = 0
-offset_left = 136.0
-offset_top = 128.0
-offset_right = 176.0
-offset_bottom = 151.0
-text = "$$"
-
-[node name="name" type="Label" parent="." unique_id=1635287512]
-layout_mode = 0
-offset_left = 136.0
-offset_top = 10.0
-offset_right = 180.0
-offset_bottom = 33.0
-text = "name"
+[connection signal="mouse_entered" from="Sprite2D" to="." method="_on_sprite_2d_mouse_entered"]
+[connection signal="mouse_exited" from="Sprite2D" to="." method="_on_sprite_2d_mouse_exited"]

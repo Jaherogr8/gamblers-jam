@@ -11,6 +11,9 @@ var out_c: InvItem
 @export var inventory: Inv
 @export var dopings: Inv
 
+@onready var info_text: RichTextLabel = get_tree().current_scene.get_node("global/info_text")
+@onready var slots: Array = $brewing_stand.get_children()
+
 var white_powder: InvItem = preload("res://locations/black_market/inventory/items/White Powder.tres")
 var leaf: InvItem = preload("res://locations/black_market/inventory/items/Blue Leaf.tres")
 var chem: InvItem = preload("res://locations/black_market/inventory/items/Di-Hydrogen-2,2,3-carbonoxide.tres")
@@ -22,6 +25,11 @@ var resistance: InvItem = preload("res://locations/black_market/inventory/doping
 var cooldown: InvItem = preload("res://locations/black_market/inventory/dopings/cooldown.tres")
 var block_percentage: InvItem = preload("res://locations/black_market/inventory/dopings/block_percentage.tres")
 var strong_hit_chance: InvItem = preload("res://locations/black_market/inventory/dopings/strong_hit_percentage.tres")
+
+func _ready() -> void:
+	for slot in slots:
+		slot.mouse_entered.connect(_on_mouse_entered.bind(slot))
+		slot.mouse_exited.connect(_on_mouse_exited)
 
 func _on_brew_pressed() -> void:
 	var outputs: Array = [out_a, out_b, out_c].filter(func(res): return res != null)
@@ -243,3 +251,31 @@ func _on_back_button_pressed() -> void:
 		else:
 			dopings.insert(item_in_hand)
 	get_tree().current_scene.change_scene("res://locations/home/home_screen.tscn")
+	
+func _on_mouse_entered(node: Node):
+	var current: InvItem
+	
+	if node == $brewing_stand/Ingredient_a:
+		current = ingredient_a
+	elif node == $brewing_stand/Ingredient_b:
+		current = ingredient_b
+	elif node == $brewing_stand/Booster:
+		current = booster
+	elif node == $brewing_stand/Multiplier:
+		current = multiplier
+	elif node == $brewing_stand/Out_a:
+		current = out_a
+	elif node == $brewing_stand/Out_b:
+		current = out_b
+	elif node == $brewing_stand/Out_c:
+		current = out_c
+	
+	if current:
+		info_text.text = current.info_text
+		if current.category == 4:
+			info_text.text += str(current.strength)
+		info_text.reset_size()
+		info_text.visible = true
+
+func _on_mouse_exited():
+		info_text.visible = false

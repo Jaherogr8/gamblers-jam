@@ -5,11 +5,11 @@
 [ext_resource type="Script" uid="uid://cy4jiqsbhn1el" path="res://shared/objects/info_text.gd" id="3_wqact"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8mjr4"]
-bg_color = Color(0, 0, 0, 0.28235295)
-border_width_left = 1
-border_width_top = 1
-border_width_right = 1
-border_width_bottom = 1
+bg_color = Color(0, 0, 0, 0.6627451)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
 border_color = Color(0, 0, 0, 1)
 
 [node name="MainScene" type="Node" unique_id=762124681]
@@ -20,10 +20,15 @@ home = ExtResource("1_8p0yu")
 process_mode = 1
 
 [node name="global" type="CanvasLayer" parent="." unique_id=948123650]
+layer = 255
 
-[node name="info_text" type="Label" parent="global" unique_id=1140657828]
-offset_right = 40.0
-offset_bottom = 23.0
+[node name="info_text" type="RichTextLabel" parent="global" unique_id=131217249]
+visible = false
+offset_right = 4.0
+offset_bottom = 4.0
+mouse_filter = 2
 theme_override_styles/normal = SubResource("StyleBoxFlat_8mjr4")
-text = "TextTextText"
+bbcode_enabled = true
+fit_content = true
+autowrap_mode = 0
 script = ExtResource("3_wqact")

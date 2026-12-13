@@ -29,6 +29,10 @@ window/stretch/aspect="expand"
 mouse_cursor/custom_image="uid://f505mxxny7xl"
 mouse_cursor/custom_image_hotspot=Vector2(9, 5)
 
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/bbcode_editor/plugin.cfg")
+
 [input]
 
 inventory={

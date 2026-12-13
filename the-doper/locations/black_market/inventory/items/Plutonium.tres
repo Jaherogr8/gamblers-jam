@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="InvItem" format=3 uid="uid://udn227f2iab"]
 
 [ext_resource type="Script" uid="uid://ctjqmgl0yaonj" path="res://locations/black_market/inventory/inventory_item.gd" id="1_8md53"]
-[ext_resource type="Texture2D" uid="uid://bm2etme7l36td" path="res://shared/finished_assets/plutonium.png" id="2_8md53"]
+[ext_resource type="Texture2D" uid="uid://bm2etme7l36td" path="res://shared/item_assets/plutonium.png" id="2_8md53"]
 
 [resource]
 script = ExtResource("1_8md53")
@@ -9,4 +9,11 @@ name = "Plutonium"
 texture = ExtResource("2_8md53")
 price = 14
 category = 1
+info_text = "[font_size=30][b][u]Plutonium[/u][/b][/font_size]
+[table=2]
+[cell][b]Price:[/b]   [/cell][cell]$14[/cell]
+[cell][b]Category:[/b]   [/cell][cell]Brewing Ingredient[/cell]
+[cell][u]+ White Powder:[/u]   [/cell] [cell]Strong Hit Chance[/cell]
+[cell][u]+ Blue Leaf:[/u]   [/cell][cell]Cooldown[/cell]
+[cell][u]+ Weird Chemical:[/u]   [/cell] [cell]Strength[/cell]"
 metadata/_custom_type_script = "uid://ctjqmgl0yaonj"

@@ -6,6 +6,7 @@ class_name InvItem
 @export var price: int = 1
 @export var category: Enums.ItemType
 @export var strength: int
+@export_multiline var info_text: String
 #item resource
 
 

@@ -10,4 +10,9 @@ texture = ExtResource("2_p5fpf")
 price = 7
 category = 2
 strength = 3
+info_text = "[font_size=30][b][u]X3 Multiplier[/u][/b][/font_size]
+[table=2]
+[cell][b]Price:[/b]   [/cell][cell]$7[/cell]
+[cell][b]Category:[/b]   [/cell][cell]Multiplier[/cell]
+[cell][b]Use:[/b]   [/cell][cell]Brews more dopes.[/cell]"
 metadata/_custom_type_script = "uid://ctjqmgl0yaonj"

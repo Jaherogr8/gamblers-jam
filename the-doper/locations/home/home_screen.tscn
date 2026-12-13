@@ -3,7 +3,35 @@
 [ext_resource type="Script" uid="uid://bpsf4y54gf6ev" path="res://locations/home/labour_button.gd" id="1_aoycn"]
 [ext_resource type="Script" uid="uid://digbdsdi3ud44" path="res://locations/home/blackmarket_button.gd" id="2_l7uhf"]
 [ext_resource type="Script" uid="uid://dd0qvks41fjod" path="res://locations/home/fight_in_ring_button.gd" id="3_l7uhf"]
+[ext_resource type="PackedScene" uid="uid://cycv8xb7afogt" path="res://locations/black_market/inventory/doping_inv.tscn" id="4_7v8ie"]
 [ext_resource type="PackedScene" uid="uid://dxt5lgrefn2l" path="res://ui/money/money_counter.tscn" id="4_boen7"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7v8ie"]
+bg_color = Color(0, 0.2784314, 0.2784314, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xib3n"]
+bg_color = Color(0, 0.14901961, 0.14901961, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jj13n"]
+bg_color = Color(0, 0.41568628, 0.41568628, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w35b0"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b6iwr"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_004tk"]
+bg_color = Color(0.08855995, 0.0885599, 0.08855987, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_akgyx"]
+bg_color = Color(0.3204496, 3.0683353e-07, 1.2032687e-07, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_712i0"]
+bg_color = Color(0.2, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_le0fb"]
+bg_color = Color(0.4117647, 0, 0, 1)
 
 [node name="Home_screen" type="Control" unique_id=1934370782]
 layout_mode = 3
@@ -16,6 +44,9 @@ offset_top = 930.0
 offset_right = 1920.0
 offset_bottom = 1080.0
 theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_7v8ie")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xib3n")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jj13n")
 text = "Labarotoy"
 script = ExtResource("1_aoycn")
 
@@ -25,7 +56,10 @@ offset_top = 930.0
 offset_right = 640.0
 offset_bottom = 1080.0
 theme_override_font_sizes/font_size = 32
-text = "Blackmarket"
+theme_override_styles/normal = SubResource("StyleBoxFlat_w35b0")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_b6iwr")
+theme_override_styles/hover = SubResource("StyleBoxFlat_004tk")
+text = "Black Market"
 script = ExtResource("2_l7uhf")
 
 [node name="Fight_in_Ring_Button" type="Button" parent="." unique_id=1186195315]
@@ -35,12 +69,39 @@ offset_top = 930.0
 offset_right = 1280.0
 offset_bottom = 1080.0
 theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_akgyx")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_712i0")
+theme_override_styles/hover = SubResource("StyleBoxFlat_le0fb")
 text = "Fight in Ring"
 script = ExtResource("3_l7uhf")
+
+[node name="doping_inv" parent="." unique_id=25341911 instance=ExtResource("4_7v8ie")]
+layout_mode = 1
+offset_left = 64.0
+offset_right = 64.0
 
 [node name="Money_counter" parent="." unique_id=1518760184 instance=ExtResource("4_boen7")]
 position = Vector2(1920, 0)
 scale = Vector2(2, 2)
+
+[node name="brewing_stand" type="Node" parent="." unique_id=2079898197]
+
+[node name="Ingredient_a" type="Button" parent="brewing_stand" unique_id=673954505]
+offset_left = 559.0
+offset_top = 381.0
+offset_right = 639.0
+offset_bottom = 461.0
+scale = Vector2(2, 2)
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect" type="TextureRect" parent="brewing_stand/Ingredient_a" unique_id=1516905131]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 0
+offset_right = 80.0
+offset_bottom = 80.0
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
 
 [connection signal="pressed" from="Labarotory_Button" to="Labarotory_Button" method="_on_pressed"]
 [connection signal="pressed" from="Blackmarket_Button" to="Blackmarket_Button" method="_on_pressed"]

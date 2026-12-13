@@ -12,6 +12,7 @@ custom_minimum_size = Vector2(180, 180)
 offset_right = 180.0
 offset_bottom = 180.0
 scale = Vector2(0.5, 0.5)
+mouse_filter = 1
 script = ExtResource("1_3nkh6")
 
 [node name="ItemDisplay" type="TextureRect" parent="." unique_id=208295161]
@@ -46,6 +47,6 @@ offset_bottom = 179.0
 label_settings = SubResource("LabelSettings_dy8oy")
 horizontal_alignment = 2
 
-[connection signal="mouse_entered" from="TextureRect" to="." method="_on_texture_rect_mouse_entered"]
-[connection signal="mouse_exited" from="TextureRect" to="." method="_on_texture_rect_mouse_exited"]
+[connection signal="mouse_entered" from="Button" to="." method="_on_button_mouse_entered"]
+[connection signal="mouse_exited" from="Button" to="." method="_on_button_mouse_exited"]
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
