@@ -15,6 +15,7 @@ var heavy_attack : bool = false
 var is_blocking : bool = false
 var animated_sprite: AnimatedSprite2D
 var sprite_frames
+
 func setup(sprite: AnimatedSprite2D)-> void:
 	animated_sprite = sprite
 	sprite_frames =  get_child(5)
@@ -24,8 +25,10 @@ func _ready() -> void:
 	hitbox.monitoring = false
 
 
+
 func _physics_process(_delta: float) -> void:
 	move_and_slide()
+
 func set_direction(move_direction: float)-> void:
 	direction = move_direction
 
@@ -49,15 +52,7 @@ func deactivate_heavy_attack()-> void:
 	heavy_attack = false
 
 
-func get_type() -> String:
-	children = get_children()
-	for element in children:
-		if element.name == "EnemyFighter":
-			return "enemy"
-		if element.name == "PlayerFighter":
-			return "player"
-		
-	return "none"
+
 func _on_hurt_box_entered(area: Area2D) -> void:
 	got_hit=true
 	print("du wurdest gefingert")
