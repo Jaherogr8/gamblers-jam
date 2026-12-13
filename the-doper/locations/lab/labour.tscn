@@ -7,6 +7,7 @@
 [ext_resource type="Resource" uid="uid://b6fyrygh8jfqm" path="res://locations/black_market/inventory/dopings.tres" id="3_jxcp3"]
 [ext_resource type="Script" uid="uid://c2yxl1wj70lc7" path="res://locations/lab/item_hand.gd" id="5_16eib"]
 [ext_resource type="PackedScene" uid="uid://cycv8xb7afogt" path="res://locations/black_market/inventory/doping_inv.tscn" id="7_7ebxr"]
+[ext_resource type="Texture2D" uid="uid://b02jkae0pqy8n" path="res://shared/backgrounds/LAB.png" id="8_4bi10"]
 
 [node name="laboratory" type="Control" unique_id=145478198]
 layout_mode = 3
@@ -199,6 +200,11 @@ offset_bottom = 790.0
 theme_override_colors/font_color = Color(1, 0, 0, 1)
 theme_override_font_sizes/font_size = 30
 text = "missing parts!"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1203730390]
+z_index = -8
+texture = ExtResource("8_4bi10")
+centered = false
 
 [connection signal="mouse_entered" from="back_button" to="." method="_on_back_button_mouse_entered"]
 [connection signal="pressed" from="back_button" to="." method="_on_back_button_pressed"]
