@@ -49,7 +49,12 @@ func _physics_process(delta: float) -> void:
 		else:
 			behaviour_mode= -1 #sonst wechselt die ai in den abwehr modus und blockt/läuft zurück
 
-	
+	var temp_player_state= get_player_state()
+	if temp_player_state==null:
+		return
+	if temp_player_state.name == "Block":
+		heavy_attack()
+
 
 func bait() -> void:
 	get_move_direction()
@@ -66,7 +71,7 @@ func heavy_attack()->void:
 func light_attack() -> void:
 	fighter.set_light_attack()
 	await get_tree().create_timer(0.3333).timeout
-	fighter.deactivate_light_attack()
+	fighter.deactivat_light_attack()
 	
 func block() ->void:
 	fighter.set_block()
@@ -78,7 +83,7 @@ func check_distance_to_wall() :
 
 func check_distance_to_player():
 	distance_to_player= fighter.global_position.distance_to(player.position)
-	
+	return distance_to_player
 func move_in_range():
 	get_move_direction()
 	fighter.set_direction(move_direction)
@@ -88,10 +93,13 @@ func get_move_direction():
 	move_direction = 0
 	if relative_pos_to_player>0:
 		move_direction=-1
+		return move_direction
 	if relative_pos_to_player<0:
 		move_direction=1
+		return move_direction
 	else:
 		move_direction=0
+		return move_direction
 
 
 func dodge() -> void:
@@ -120,3 +128,12 @@ func get_knockback(time) ->  void:
 		fighter.set_direction(-(move_direction))
 		await get_tree().create_timer(1/60).timeout
 		fighter.set_direction(0)
+
+
+func hold_distance(distance):
+
+	if check_distance_to_player()>distance:
+		fighter.set_direction(get_move_direction())
+		
+	if check_distance_to_player()< distance:
+		fighter.set_direction(-(get_move_direction()))

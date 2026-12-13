@@ -11,8 +11,8 @@ func _on_animation_player_animation_finished(anim_name: StringName) -> void:
 		return
 
 	if fighter.direction != 0:
-		#print("1")
+
 		switch_state.emit(move_state)
 	else:
-		#print("2")
+
 		switch_state.emit(idle_state)

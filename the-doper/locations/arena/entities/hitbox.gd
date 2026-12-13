@@ -1,5 +1,6 @@
 extends Area2D
-class_name Hitbox
+class_name Hitbox_light
+@onready var hitbox_shape: CollisionPolygon2D = $hitbox_shape
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -13,7 +14,8 @@ func _process(delta: float) -> void:
 
 func enable() -> void:
 	monitoring = true
-
+	hitbox_shape.disabled= false
 	
 func disable()-> void:
 	monitoring = false
+	hitbox_shape.disabled= true
