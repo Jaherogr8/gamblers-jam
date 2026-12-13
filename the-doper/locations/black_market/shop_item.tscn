@@ -1,8 +1,6 @@
 [gd_scene format=3 uid="uid://27qkr0efyv32"]
 
 [ext_resource type="Script" uid="uid://ctjqmgl0yaonj" path="res://locations/black_market/inventory/inventory_item.gd" id="1_m374t"]
-[ext_resource type="Texture2D" uid="uid://crd1d7oo5mo13" path="res://ui/Nur placeholer keine sorge/Transperent/Icon27.png" id="1_wbymh"]
-[ext_resource type="Texture2D" uid="uid://dlc15087s0ruk" path="res://ui/Nur placeholer keine sorge/Transperent/Icon22.png" id="2_4wwlq"]
 
 [sub_resource type="GDScript" id="GDScript_n0m3x"]
 script/source = "extends Control
@@ -23,15 +21,19 @@ func _on_sprite_2d_mouse_entered() -> void:
 		info_text.text = item.info_text
 		info_text.reset_size()
 		info_text.visible = true
+	get_tree().current_scene.get_node(\"global/AudioStreamPlayer\").play()
 
 func _on_sprite_2d_mouse_exited() -> void:
 	info_text.visible = false
 "
 
+[sub_resource type="Resource" id="Resource_wlo53"]
+metadata/__load_path__ = "res://ui/Nur placeholer keine sorge/Transperent/Icon22.png"
+
 [sub_resource type="Resource" id="Resource_bg2db"]
 script = ExtResource("1_m374t")
 name = "X2 Multiplier"
-texture = ExtResource("2_4wwlq")
+texture = SubResource("Resource_wlo53")
 price = 5
 category = 2
 metadata/_custom_type_script = "uid://ctjqmgl0yaonj"
@@ -51,7 +53,6 @@ custom_minimum_size = Vector2(160, 160)
 layout_mode = 0
 offset_right = 80.0
 offset_bottom = 80.0
-texture = ExtResource("1_wbymh")
 expand_mode = 1
 stretch_mode = 5
 

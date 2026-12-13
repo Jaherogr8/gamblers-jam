@@ -12,3 +12,6 @@ func change_scene(path: String) -> void:
 		current.queue_free()
 	current = load(path).instantiate()
 	$Container.add_child(current)
+
+func hover():
+	$global/AudioStreamPlayer.play()

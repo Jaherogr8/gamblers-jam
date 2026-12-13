@@ -1,7 +1,11 @@
-extends Node2D
+extends Area2D
 
 class_name Hurtbox
-# Called when the node enters the scene tree for the first time.
+var damage: float = 20
+signal enemy_got_hit_light
+signal player_got_hit_light
+ 
+
 func _ready() -> void:
 	pass # Replace with function body.
 
@@ -11,10 +15,20 @@ func _process(delta: float) -> void:
 	pass
 
 
-func _on_hurt_box_area_entered(area: Area2D) -> void:
-	var  type =  get_parent()
-	print(type.name)
-	if type.name == "Enemy":
-		print("der enemy wurde gehittet")
-	if type.name == "Player":
-		print("der player wurde geschlagen")
+
+
+func _on_hurtbox_entered(area: Area2D) -> void:
+	print("hallo")
+	if area.name == "hitbox":
+		print("hi")
+		var  type =  get_parent()
+		print(type.name)
+		if type.name == "Enemy":
+			enemy_got_hit_light.emit()
+			print("supa")
+		if type.name == "Player":
+			player_got_hit_light.emit()
+			print("supa")
+		print("es ist iwas rein gegangen")
+	if area.name == "hitbox_heavy":
+		pass

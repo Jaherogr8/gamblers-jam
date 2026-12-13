@@ -18,6 +18,7 @@
 [ext_resource type="Resource" uid="uid://d0revw76517ws" path="res://locations/black_market/inventory/items/Di-Hydrogen-2,2,3-carbonoxide.tres" id="12_ue7vn"]
 [ext_resource type="Resource" uid="uid://udn227f2iab" path="res://locations/black_market/inventory/items/Plutonium.tres" id="13_bicvr"]
 [ext_resource type="Texture2D" uid="uid://dy1t4niufmyy3" path="res://shared/backgrounds/blackmarktet_background.png" id="18_1wcmb"]
+[ext_resource type="AudioStream" uid="uid://duwwh1hsrl70y" path="res://shared/sfx/buy.wav" id="19_a7avo"]
 
 [node name="Blackmarket" type="Control" unique_id=2010360582]
 layout_mode = 3
@@ -182,3 +183,7 @@ z_index = -1
 position = Vector2(958, 540)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("18_1wcmb")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1456818545]
+stream = ExtResource("19_a7avo")
+pitch_scale = 0.73
