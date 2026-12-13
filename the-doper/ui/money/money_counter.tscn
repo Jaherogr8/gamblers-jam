@@ -1,12 +1,19 @@
 [gd_scene format=3 uid="uid://dxt5lgrefn2l"]
 
 [ext_resource type="Script" uid="uid://drxim6661ojif" path="res://ui/money/money_counter.gd" id="1_dfqk4"]
+[ext_resource type="Texture2D" uid="uid://dfc36fv5gis2b" path="res://ui/money/coin.png" id="2_icad1"]
 
 [node name="Money_counter" type="Node2D" unique_id=1518760184]
 script = ExtResource("1_dfqk4")
 
 [node name="Money_counter" type="Label" parent="." unique_id=1422242703]
-offset_left = -100.0
+offset_left = -119.0
+offset_right = -19.0
 offset_bottom = 23.0
 text = "$$$"
 horizontal_alignment = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=54973388]
+position = Vector2(-11, 11)
+scale = Vector2(0.041015625, 0.041015625)
+texture = ExtResource("2_icad1")
