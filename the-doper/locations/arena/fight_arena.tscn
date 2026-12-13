@@ -67,3 +67,6 @@ z_index = -4
 texture = ExtResource("11_qxsbf")
 centered = false
 offset = Vector2(-1980, 0)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1152857521]
+enabled = false

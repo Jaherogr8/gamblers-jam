@@ -2,8 +2,9 @@
 
 [ext_resource type="Script" uid="uid://0ei2j4vixh06" path="res://locations/arena/entities/hitbox.gd" id="1_fddbw"]
 
-[node name="Hitbox" type="Area2D" unique_id=1073092232]
-collision_layer = 2
+[node name="Hitbox_light" type="Area2D" unique_id=1073092232]
+collision_layer = 6
+collision_mask = 3
 script = ExtResource("1_fddbw")
 
 [node name="hitbox_shape" type="CollisionPolygon2D" parent="." unique_id=94459393]

@@ -6,14 +6,18 @@ extends Node2D
 @export var enemy_animations: PackedScene
 @export var camera: PackedScene
 @export var hitbox : PackedScene
+
+@onready var camera_2d: Camera2D = $Camera2D
+
 var player_spawn: Vector2 =Vector2(100, -64)
 var enemy_spawn: Vector2 = Vector2(00,-64)
-
+var player_fighter
+var enemy_fighter
 func _ready() -> void:
 	#player wird instantiert
 	
 	#player_fighter
-	var player_fighter = fighter_scene.instantiate() as Fighter
+	player_fighter = fighter_scene.instantiate() as Fighter
 	player_fighter.name = "Player"
 	player_fighter.global_position= player_spawn
 	print(player_fighter)
@@ -30,10 +34,16 @@ func _ready() -> void:
 	player_fighter.add_child(player_hurtbox)
 	
 	# player hitbox
-	var player_hitbox = hitbox.instantiate() as Hitbox
-	player_fighter.add_child(player_hitbox)
-	player_fighter.setup_hitbox(player_hitbox)
+	var player_hitbox_light = hitbox.instantiate() as Hitbox_light
+	player_fighter.add_child(player_hitbox_light)
+	player_fighter.setup_hitbox(player_hitbox_light)
 	
+	
+	player_hurtbox.collision_layer = 1
+	player_hurtbox.collision_mask = 8
+
+	player_hitbox_light.collision_layer = 4
+	player_hitbox_light.collision_mask = 2
 	#player_animations
 	var animated_sprite = player_animations.instantiate() as AnimatedSprite2D
 	player_fighter.add_child(animated_sprite)
@@ -44,7 +54,7 @@ func _ready() -> void:
 	#enemy wird instantiert
 	
 	#enemy_fighter
-	var enemy_fighter = fighter_scene.instantiate() as Fighter
+	enemy_fighter = fighter_scene.instantiate() as Fighter
 	enemy_fighter.global_position= enemy_spawn
 	print(enemy_fighter)
 	add_child(enemy_fighter)	
@@ -58,13 +68,30 @@ func _ready() -> void:
 	#enemy hurtbox
 	var enemy_hurtbox = hurtbox.instantiate() as Hurtbox
 	enemy_fighter.add_child(enemy_hurtbox)
-	
+	enemy_hurtbox.collision_layer = 1
+	enemy_fighter.setup_hurtbox(enemy_hurtbox)
 	# enemy hitbox
-	var enemy_hitbox = hitbox.instantiate() as Hitbox
-	enemy_fighter.add_child(enemy_hitbox)
-	enemy_fighter.setup_hitbox(enemy_hitbox)
+	var enemy_hitbox_light = hitbox.instantiate() as Hitbox_light
+	enemy_fighter.add_child(enemy_hitbox_light)
+	enemy_fighter.setup_hitbox(enemy_hitbox_light)
 	
+	
+	enemy_hurtbox.collision_layer = 2
+	enemy_hurtbox.collision_mask = 4
+
+	enemy_hitbox_light.collision_layer = 8
+	enemy_hitbox_light.collision_mask = 1
 	#enemy_animation
 	var animated_sprite_2 = enemy_animations.instantiate() as AnimatedSprite2D
 	enemy_fighter.add_child(animated_sprite_2)
 	enemy_fighter.setup(animated_sprite_2)
+
+
+func _physics_process(delta: float) -> void:
+	if GameManager.enemy_health<= 0:
+		print("Der enemy ist jetzt tot")
+		remove_child(enemy_fighter)
+	if GameManager.player_health<= 0:
+		print("Du bist jetzt tot")
+		remove_child(player_fighter)
+		camera_2d.enabled = true
