@@ -122,6 +122,8 @@ offset_top = 824.0
 offset_right = 422.0
 offset_bottom = 904.0
 scale = Vector2(2, 2)
+theme_override_font_sizes/font_size = 11
+text = "Out A"
 metadata/_edit_use_anchors_ = true
 
 [node name="TextureRect" type="TextureRect" parent="brewing_stand/Out_a" unique_id=796826361]
@@ -139,6 +141,8 @@ offset_top = 815.0
 offset_right = 825.0
 offset_bottom = 895.0
 scale = Vector2(2, 2)
+theme_override_font_sizes/font_size = 11
+text = "Out B"
 metadata/_edit_use_anchors_ = true
 
 [node name="TextureRect" type="TextureRect" parent="brewing_stand/Out_b" unique_id=303335625]
@@ -156,6 +160,8 @@ offset_top = 817.0
 offset_right = 1321.0
 offset_bottom = 897.0
 scale = Vector2(2, 2)
+theme_override_font_sizes/font_size = 11
+text = "Out C"
 metadata/_edit_use_anchors_ = true
 
 [node name="TextureRect" type="TextureRect" parent="brewing_stand/Out_c" unique_id=2035773071]
@@ -194,6 +200,7 @@ theme_override_colors/font_color = Color(1, 0, 0, 1)
 theme_override_font_sizes/font_size = 30
 text = "missing parts!"
 
+[connection signal="mouse_entered" from="back_button" to="." method="_on_back_button_mouse_entered"]
 [connection signal="pressed" from="back_button" to="." method="_on_back_button_pressed"]
 [connection signal="clicked_on_ingredient" from="Inventory_UI" to="." method="_on_inventory_ui_clicked_on_ingredient"]
 [connection signal="pressed" from="brewing_stand/Ingredient_a" to="." method="_on_ingredient_a_pressed"]

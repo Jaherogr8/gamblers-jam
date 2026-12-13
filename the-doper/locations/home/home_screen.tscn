@@ -271,7 +271,7 @@ z_index = -10
 texture = ExtResource("9_xib3n")
 centered = false
 
-[node name="Button" type="Button" parent="." unique_id=1978077573]
+[node name="exit" type="Button" parent="." unique_id=1978077573]
 layout_mode = 0
 offset_right = 100.0
 offset_bottom = 100.0
@@ -281,9 +281,12 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_hpsyb")
 text = "Exit"
 
 [connection signal="menu_entered" from="Labarotory_Button" to="." method="_on_menu_entered"]
+[connection signal="mouse_entered" from="Labarotory_Button" to="." method="_on_this_mouse_entered"]
 [connection signal="pressed" from="Labarotory_Button" to="Labarotory_Button" method="_on_pressed"]
 [connection signal="menu_entered" from="Blackmarket_Button" to="." method="_on_menu_entered"]
+[connection signal="mouse_entered" from="Blackmarket_Button" to="." method="_on_this_mouse_entered"]
 [connection signal="pressed" from="Blackmarket_Button" to="Blackmarket_Button" method="_on_pressed"]
+[connection signal="mouse_entered" from="Fight_in_Ring_Button" to="." method="_on_this_mouse_entered"]
 [connection signal="pressed" from="Fight_in_Ring_Button" to="Fight_in_Ring_Button" method="_on_pressed"]
 [connection signal="clicked_on_ingredient" from="doping_inv" to="." method="_on_inventory_ui_clicked_on_ingredient"]
 [connection signal="pressed" from="prep/prep_speed" to="." method="_on_prep_speed_pressed"]
@@ -292,4 +295,5 @@ text = "Exit"
 [connection signal="pressed" from="prep/prep_cooldown" to="." method="_on_prep_cooldown_pressed"]
 [connection signal="pressed" from="prep/prep_block_percentage" to="." method="_on_prep_block_percentage_pressed"]
 [connection signal="pressed" from="prep/prep_strong_hit_chance" to="." method="_on_prep_strong_hit_chance_pressed"]
-[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="mouse_entered" from="exit" to="." method="_on_this_mouse_entered"]
+[connection signal="pressed" from="exit" to="." method="_on_button_pressed"]

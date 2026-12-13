@@ -31,6 +31,7 @@ func _on_button_mouse_entered() -> void:
 			info_text.text += str(current.item.strength)
 		info_text.reset_size()
 		info_text.visible = true
+	get_tree().current_scene.get_node("global/AudioStreamPlayer").playing = true
 
 func _on_button_mouse_exited() -> void:
 	info_text.visible = false

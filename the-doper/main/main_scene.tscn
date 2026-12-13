@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://d2b2kqi35elss" path="res://locations/home/home_screen.tscn" id="1_8p0yu"]
 [ext_resource type="Script" uid="uid://gsels61a7d8n" path="res://main/main_scene.gd" id="1_wqact"]
 [ext_resource type="Script" uid="uid://cy4jiqsbhn1el" path="res://shared/objects/info_text.gd" id="3_wqact"]
+[ext_resource type="AudioStream" uid="uid://brrnre5ix5f86" path="res://shared/sfx/hover.wav" id="4_xc8me"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8mjr4"]
 bg_color = Color(0, 0, 0, 0.6627451)
@@ -29,6 +30,12 @@ offset_bottom = 4.0
 mouse_filter = 2
 theme_override_styles/normal = SubResource("StyleBoxFlat_8mjr4")
 bbcode_enabled = true
+text = "Info Text"
 fit_content = true
 autowrap_mode = 0
 script = ExtResource("3_wqact")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="global" unique_id=116594240]
+stream = ExtResource("4_xc8me")
+volume_db = -20.0
+pitch_scale = 4.0

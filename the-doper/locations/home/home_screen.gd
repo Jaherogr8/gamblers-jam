@@ -166,6 +166,8 @@ func _on_mouse_entered(node: Node):
 			info_text.text += str(current.strength)
 		info_text.reset_size()
 		info_text.visible = true
+	
+	get_tree().current_scene.get_node("global/AudioStreamPlayer").playing = true
 
 func _on_mouse_exited():
 	info_text.visible = false
@@ -173,3 +175,7 @@ func _on_mouse_exited():
 
 func _on_button_pressed() -> void:
 	get_tree().quit()
+
+
+func _on_this_mouse_entered() -> void:
+	get_tree().current_scene.get_node("global/AudioStreamPlayer").playing = true
