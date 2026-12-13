@@ -83,7 +83,6 @@ offset_right = 1146.24
 offset_bottom = -102.28
 grow_horizontal = 1
 grow_vertical = 1
-enemy = true
 
 [node name="enemy_hp-bar" parent="hp-bar" unique_id=468507671 instance=ExtResource("14_cmxwv")]
 offset_left = 750.0
@@ -93,3 +92,4 @@ offset_bottom = -52.28
 grow_horizontal = 1
 grow_vertical = 1
 scale = Vector2(-1, -1)
+enemy = true

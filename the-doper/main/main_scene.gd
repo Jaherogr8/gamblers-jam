@@ -10,6 +10,8 @@ func _ready() -> void:
 func change_scene(path: String) -> void:
 	if path == "res://locations/arena/fight_arena.tscn":
 		fight_music()
+	else:
+		menu_music()
 	if current:
 		$Container.remove_child(current)
 		current.queue_free()
@@ -24,5 +26,5 @@ func fight_music():
 	$global/fight_music.play()
 
 func menu_music():
-	$global/fight_music.pause()
+	$global/fight_music.stop()
 	$global/menu_music.play()

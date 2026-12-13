@@ -12,9 +12,7 @@ func _ready() -> void:
 		child_state.fighter = fighter
 		child_state.switch_state.connect(change_state)
 	
-	if initial_state:
-		active_state = initial_state
-	change_state(active_state)
+	change_state.call_deferred(initial_state)
 func _process(delta: float) -> void:
 	if active_state:
 		active_state.update(delta)

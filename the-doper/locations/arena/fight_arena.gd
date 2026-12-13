@@ -102,6 +102,7 @@ func _physics_process(delta: float) -> void:
 	if GameManager.enemy_health<= 0:
 		print("Der enemy ist jetzt tot")
 		remove_child(enemy_fighter)
+		get_tree().current_scene.change_scene("res://locations/home/home_screen.tscn")
 	if GameManager.player_health<= 0:
 		print("Du bist jetzt tot")
 		remove_child(player_fighter)
