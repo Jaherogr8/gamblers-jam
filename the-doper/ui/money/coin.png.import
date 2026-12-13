@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://2p7r6hd347j7"
-path="res://.godot/imported/Icon40.png-ea3ab47c0152cebfc3b696cbb696c2c5.ctex"
+uid="uid://dfc36fv5gis2b"
+path="res://.godot/imported/coin.png-a45dba1972ace44b28e0e80d32ae1e24.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ui/Nur placeholer keine sorge/Transperent/Icon40.png"
-dest_files=["res://.godot/imported/Icon40.png-ea3ab47c0152cebfc3b696cbb696c2c5.ctex"]
+source_file="res://ui/money/coin.png"
+dest_files=["res://.godot/imported/coin.png-a45dba1972ace44b28e0e80d32ae1e24.ctex"]
 
 [params]
 

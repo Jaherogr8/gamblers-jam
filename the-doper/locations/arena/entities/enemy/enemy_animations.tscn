@@ -170,4 +170,4 @@ animations = [{
 scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_dy8oy")
 animation = &"walk"
-frame_progress = 0.3833318
+frame_progress = 0.44943628
