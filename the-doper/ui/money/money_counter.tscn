@@ -8,5 +8,8 @@ script = ExtResource("1_dfqk4")
 [node name="Money_counter" type="Label" parent="." unique_id=1422242703]
 offset_left = -100.0
 offset_bottom = 23.0
+theme_override_colors/font_color = Color(0, 0.2901961, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 3
 text = "$$$"
 horizontal_alignment = 2

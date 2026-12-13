@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bygsnifelm4ay"]
 
 [ext_resource type="Script" uid="uid://d218xjv0bd2qe" path="res://locations/black_market/inventory/inv_ui_slot.gd" id="1_3nkh6"]
-[ext_resource type="Texture2D" uid="uid://bfe7c5esbejq0" path="res://ui/Nur placeholer keine sorge/Transperent/Icon21.png" id="2_2efro"]
+[ext_resource type="Texture2D" uid="uid://ckpv04m3qukn5" path="res://shared/finished_assets/potion_5.png" id="2_2efro"]
 [ext_resource type="Texture2D" uid="uid://bi5wjs07sbb2b" path="res://locations/black_market/inventory/art/Inventory.HUD(1).png" id="2_g7qrt"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_dy8oy"]

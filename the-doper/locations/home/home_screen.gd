@@ -14,6 +14,13 @@ var prep_strong_hit_chance: InvItem
 @onready var slots: Array = $prep.get_children()
 
 func _ready() -> void:
+	dopings.insert(preload("res://locations/black_market/inventory/dopings/block_percentage.tres"))
+	dopings.insert(preload("res://locations/black_market/inventory/dopings/cooldown.tres"))
+	dopings.insert(preload("res://locations/black_market/inventory/dopings/resistance.tres"))
+	dopings.insert(preload("res://locations/black_market/inventory/dopings/speed.tres"))
+	dopings.insert(preload("res://locations/black_market/inventory/dopings/strength.tres"))
+	dopings.insert(preload("res://locations/black_market/inventory/dopings/strong_hit_percentage.tres"))
+
 	for slot in slots:
 		slot.mouse_entered.connect(_on_mouse_entered.bind(slot))
 		slot.mouse_exited.connect(_on_mouse_exited)
@@ -162,3 +169,7 @@ func _on_mouse_entered(node: Node):
 
 func _on_mouse_exited():
 	info_text.visible = false
+
+
+func _on_button_pressed() -> void:
+	get_tree().quit()

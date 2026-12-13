@@ -46,6 +46,8 @@ offset_top = 381.0
 offset_right = 639.0
 offset_bottom = 461.0
 scale = Vector2(2, 2)
+theme_override_font_sizes/font_size = 11
+text = "Ingredient A"
 metadata/_edit_use_anchors_ = true
 
 [node name="TextureRect" type="TextureRect" parent="brewing_stand/Ingredient_a" unique_id=1616335036]
@@ -63,6 +65,8 @@ offset_top = 396.0
 offset_right = 950.0
 offset_bottom = 476.0
 scale = Vector2(2, 2)
+theme_override_font_sizes/font_size = 11
+text = "Ingredient B"
 metadata/_edit_use_anchors_ = true
 
 [node name="TextureRect" type="TextureRect" parent="brewing_stand/Ingredient_b" unique_id=682152793]
@@ -80,6 +84,8 @@ offset_top = 263.0
 offset_right = 329.0
 offset_bottom = 343.0
 scale = Vector2(2, 2)
+theme_override_font_sizes/font_size = 11
+text = "Booster"
 metadata/_edit_use_anchors_ = true
 
 [node name="TextureRect" type="TextureRect" parent="brewing_stand/Booster" unique_id=1896616545]
@@ -97,6 +103,8 @@ offset_top = 291.0
 offset_right = 1317.0
 offset_bottom = 371.0
 scale = Vector2(2, 2)
+theme_override_font_sizes/font_size = 11
+text = "Multiplier"
 metadata/_edit_use_anchors_ = true
 
 [node name="TextureRect" type="TextureRect" parent="brewing_stand/Multiplier" unique_id=51719567]
