@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://5xvn634fjdnx" path="res://locations/arena/entities/hurtbox.gd" id="1_scyal"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2auuw"]
-size = Vector2(364, 874)
+size = Vector2(176, 520)
 
 [node name="Hurtbox" type="Area2D" unique_id=390030726]
 script = ExtResource("1_scyal")

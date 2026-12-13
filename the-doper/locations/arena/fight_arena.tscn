@@ -9,7 +9,8 @@
 [ext_resource type="PackedScene" uid="uid://b7ygf5fckqaym" path="res://game/gameplay/camera/camera_2d.tscn" id="6_hurya"]
 [ext_resource type="Texture2D" uid="uid://cofusc01hgk1r" path="res://shared/backgrounds/arena_small.png" id="7_di4j2"]
 [ext_resource type="Texture2D" uid="uid://d21mjnilg6wb7" path="res://shared/backgrounds/arena_background_people_vor_small.png" id="8_iil0q"]
-[ext_resource type="PackedScene" uid="uid://bpxs18m056y64" path="res://locations/arena/entities/hitbox.tscn" id="8_qvuce"]
+[ext_resource type="PackedScene" uid="uid://bpxs18m056y64" path="res://locations/arena/entities/hitbox_light.tscn" id="8_qvuce"]
+[ext_resource type="PackedScene" uid="uid://005vqcu46oad" path="res://locations/arena/entities/hitbox_heavy.tscn" id="9_cmxwv"]
 [ext_resource type="Texture2D" uid="uid://bgojm28wl7fp1" path="res://shared/backgrounds/arena_background_people_middle_small.png" id="9_qvuce"]
 [ext_resource type="Texture2D" uid="uid://cn7tigawiwkx8" path="res://shared/backgrounds/arena_background_people_back_small.png" id="10_cmxwv"]
 [ext_resource type="Texture2D" uid="uid://b5n67vh3r4w3i" path="res://shared/backgrounds/arena_background_small.png" id="11_qxsbf"]
@@ -24,6 +25,7 @@ player_animations = ExtResource("3_8ac38")
 enemy_animations = ExtResource("5_kd3y4")
 camera = ExtResource("6_hurya")
 hitbox = ExtResource("8_qvuce")
+hitbox_heavy = ExtResource("9_cmxwv")
 
 [node name="ArenaLayer" type="Parallax2D" parent="." unique_id=578932041]
 scroll_scale = Vector2(1, 0)

@@ -1,7 +1,7 @@
 extends State
+@export var move_state: State
+@export var idle_state: State
 
-
-# Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass # Replace with function body.
 
@@ -12,3 +12,15 @@ func _process(delta: float) -> void:
 
 func enter_state()-> void:
 	fighter.animated_sprite.play("hurt")
+	fighter.animation_player.play("Hurt")
+	
+
+
+func _on_animation_player_animation_finished(anim_name: StringName) -> void:
+	if anim_name != "Hurt":
+		return
+
+	if fighter.direction != 0:
+		switch_state.emit(move_state)
+	else:
+		switch_state.emit(idle_state)

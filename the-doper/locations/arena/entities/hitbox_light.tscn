@@ -8,5 +8,7 @@ collision_mask = 3
 script = ExtResource("1_fddbw")
 
 [node name="hitbox_shape" type="CollisionPolygon2D" parent="." unique_id=94459393]
+position = Vector2(43, -41)
+scale = Vector2(0.45474908, 0.43238994)
 polygon = PackedVector2Array(-42, -102, -11, -265, 226, -329, 516, -359, 497, -144, 94, -41)
 disabled = true

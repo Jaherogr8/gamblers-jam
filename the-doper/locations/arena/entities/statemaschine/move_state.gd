@@ -29,12 +29,15 @@ func physics_update(_delta: float)-> void:
 			fighter_animation[0].flip_h= false
 			if !fighter.hitbox_light == null:
 				fighter.hitbox_light.scale.x= 1
+				fighter.hitbox_heavy.scale.x = 1
 			else:
 				print("mannn was denn jetzt los")
 		if fighter.direction == -1:
 			fighter_animation[0].flip_h =true
 			if !fighter.hitbox_light == null:
 				fighter.hitbox_light.scale.x = -1
+				fighter.hitbox_heavy.scale.x = -1
+
 			else:
 				print("mannn was denn jetzt los")
 
