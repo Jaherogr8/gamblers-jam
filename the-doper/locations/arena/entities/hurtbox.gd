@@ -31,7 +31,7 @@ func _on_hurtbox_entered(area: Area2D) -> void:
 
 	if area.name == "Hitbox_heavy":
 		var  type =  get_parent()
-		
+		print("was los")
 		if type.name == "Enemy":
 			print("hier")
 			enemy_got_hit_heavy.emit()

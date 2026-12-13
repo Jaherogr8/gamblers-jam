@@ -97,6 +97,8 @@ func _ready() -> void:
 
 
 func _physics_process(delta: float) -> void:
+	#print(GameManager.player_health, " player health")
+	#print(GameManager.enemy_health, " enemy health")
 	if GameManager.enemy_health<= 0:
 		print("Der enemy ist jetzt tot")
 		remove_child(enemy_fighter)

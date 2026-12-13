@@ -11,7 +11,7 @@ var fighter : Fighter
 var distance_to_player: float 
 var player: Fighter
 var relative_pos_to_player: float
-var hit_range: int=50
+var hit_range: int=5000
 var move_direction: int=0
 var distance_to_nearest_wall: float
 var step :  int
@@ -39,10 +39,14 @@ func _physics_process(delta: float) -> void:
 	if player_state== null:
 		return
 	
-	if  is_in_attack_range() and player_state.name == "Block":
+	if  player_state.name == "Block" and test == 0:
 		heavy_attack()
-	else:
-		return
+		test=1
+	
+	if is_in_attack_range() and player_state.name == "Block":
+		heavy_attack()
+	
+
 		
 func bait() -> void:
 	get_move_direction()
