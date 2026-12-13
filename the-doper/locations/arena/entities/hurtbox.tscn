@@ -9,6 +9,7 @@ size = Vector2(364, 874)
 script = ExtResource("1_scyal")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1048164989]
+position = Vector2(335, -1061)
 shape = SubResource("RectangleShape2D_2auuw")
 
 [connection signal="area_entered" from="." to="." method="_on_hurtbox_entered"]
