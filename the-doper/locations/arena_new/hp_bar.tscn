@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c0dsrejlfekh2"]
 
-[ext_resource type="Script" uid="uid://b3bdmemrf4gmo" path="res://locations/arena/hp_bar.gd" id="1_241jr"]
+[ext_resource type="Script" uid="uid://b3bdmemrf4gmo" path="res://locations/arena_new/hp_bar.gd" id="1_241jr"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jtxvm"]
 bg_color = Color(0.21, 0, 0, 1)
@@ -26,13 +26,14 @@ corner_radius_bottom_left = 5
 anchors_preset = -1
 anchor_right = 0.40300003
 anchor_bottom = 0.141
-offset_right = 0.2399292
-offset_bottom = -0.27999878
+offset_right = -23.76007
+offset_bottom = -102.28
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 4
 theme_override_styles/background = SubResource("StyleBoxFlat_jtxvm")
 theme_override_styles/fill = SubResource("StyleBoxFlat_tpcf2")
-value = 63.0
+max_value = 100.74
+value = 100.0
 show_percentage = false
 script = ExtResource("1_241jr")

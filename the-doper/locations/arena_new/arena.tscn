@@ -1,0 +1,111 @@
+[gd_scene format=3 uid="uid://citahoaxan5yo"]
+
+[ext_resource type="Texture2D" uid="uid://cofusc01hgk1r" path="res://shared/backgrounds/arena_small.png" id="1_w7li8"]
+[ext_resource type="Texture2D" uid="uid://d21mjnilg6wb7" path="res://shared/backgrounds/arena_background_people_vor_small.png" id="2_dc7nq"]
+[ext_resource type="Texture2D" uid="uid://bgojm28wl7fp1" path="res://shared/backgrounds/arena_background_people_middle_small.png" id="3_vixxm"]
+[ext_resource type="Texture2D" uid="uid://cn7tigawiwkx8" path="res://shared/backgrounds/arena_background_people_back_small.png" id="4_v18it"]
+[ext_resource type="Texture2D" uid="uid://b5n67vh3r4w3i" path="res://shared/backgrounds/arena_background_small.png" id="5_r8446"]
+[ext_resource type="PackedScene" uid="uid://c53y1s5b1jqtq" path="res://locations/arena_new/boxer/boxer.tscn" id="6_dc7nq"]
+[ext_resource type="PackedScene" uid="uid://c0dsrejlfekh2" path="res://locations/arena_new/hp_bar.tscn" id="7_vixxm"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_tpcf2"]
+normal = Vector2(1, 0)
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_gr8yb"]
+normal = Vector2(-1, 0)
+
+[node name="Arena" type="Node2D" unique_id=237736703]
+position = Vector2(990, 0)
+
+[node name="background" type="Node" parent="." unique_id=510431309]
+
+[node name="arena" type="Parallax2D" parent="background" unique_id=899554300]
+scroll_offset = Vector2(-930, -541)
+
+[node name="Arena" type="Sprite2D" parent="background/arena" unique_id=722545634]
+texture = ExtResource("1_w7li8")
+centered = false
+
+[node name="crowd_front" type="Parallax2D" parent="background" unique_id=663938522]
+scroll_scale = Vector2(0.8, 1)
+scroll_offset = Vector2(-930, -541)
+
+[node name="Sprite" type="Sprite2D" parent="background/crowd_front" unique_id=1735920863]
+z_index = -1
+texture = ExtResource("2_dc7nq")
+centered = false
+
+[node name="crowd_middle" type="Parallax2D" parent="background" unique_id=371553511]
+scroll_scale = Vector2(0.7, 1)
+scroll_offset = Vector2(-930, -541)
+
+[node name="Sprite" type="Sprite2D" parent="background/crowd_middle" unique_id=1103707588]
+z_index = -2
+texture = ExtResource("3_vixxm")
+centered = false
+
+[node name="crowd_back" type="Parallax2D" parent="background" unique_id=597298817]
+scroll_scale = Vector2(0.6, 1)
+scroll_offset = Vector2(-930, -541)
+
+[node name="Sprite" type="Sprite2D" parent="background/crowd_back" unique_id=1278061436]
+z_index = -3
+texture = ExtResource("4_v18it")
+centered = false
+
+[node name="arena_back" type="Parallax2D" parent="background" unique_id=132968745]
+scroll_scale = Vector2(0.4, 1)
+scroll_offset = Vector2(-930, -541)
+
+[node name="Sprite" type="Sprite2D" parent="background/arena_back" unique_id=807920368]
+z_index = -4
+texture = ExtResource("5_r8446")
+centered = false
+
+[node name="player" parent="." unique_id=1745785120 node_paths=PackedStringArray("opponent") instance=ExtResource("6_dc7nq")]
+z_index = 1
+position = Vector2(-392, 0)
+scale = Vector2(0.5, 0.5)
+player = true
+opponent = NodePath("../enemy")
+
+[node name="Camera2D" type="Camera2D" parent="player" unique_id=1261265521]
+scale = Vector2(2, 2)
+offset = Vector2(300, 0)
+process_callback = 0
+position_smoothing_enabled = true
+drag_horizontal_enabled = true
+drag_left_margin = 0.05
+drag_top_margin = 0.05
+drag_right_margin = 0.1
+
+[node name="enemy" parent="." unique_id=1725774064 node_paths=PackedStringArray("opponent") instance=ExtResource("6_dc7nq")]
+z_index = 1
+position = Vector2(492, 0)
+scale = Vector2(-0.5, 0.5)
+opponent = NodePath("../player")
+
+[node name="boundaries" type="StaticBody2D" parent="." unique_id=788945199]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="boundaries" unique_id=1745380888]
+position = Vector2(-1134, 0)
+shape = SubResource("WorldBoundaryShape2D_tpcf2")
+debug_color = Color(0.9019608, 0, 0.75686276, 0.47058824)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="boundaries" unique_id=1643160292]
+position = Vector2(1249, 33)
+shape = SubResource("WorldBoundaryShape2D_gr8yb")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1001372166]
+
+[node name="player_hp-bar" parent="CanvasLayer" unique_id=491116513 instance=ExtResource("7_vixxm")]
+value = 50.0
+metadata/_edit_use_anchors_ = true
+
+[node name="enemy_hp-bar" parent="CanvasLayer" unique_id=861033694 instance=ExtResource("7_vixxm")]
+offset_left = 1920.0
+offset_right = 1896.24
+scale = Vector2(-1, 1)
+value = 60.0
+enemy = true
+metadata/_edit_use_anchors_ = true

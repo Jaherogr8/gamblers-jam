@@ -128,7 +128,7 @@ func _on_prep_strong_hit_chance_pressed() -> void:
 
 
 func _on_menu_entered(location: String) -> void:
-	if location != "res://locations/arena/fight_arena.tscn":
+	if location != "res://locations/arena_new/arena.tscn":
 		dopings.insert(prep_block_percentage)
 		dopings.insert(prep_cooldown)
 		dopings.insert(prep_resistance)
@@ -142,12 +142,6 @@ func _on_menu_entered(location: String) -> void:
 		GameManager.cooldown = prep_cooldown.strength if prep_cooldown else 0
 		GameManager.block_percentage = prep_block_percentage.strength if prep_block_percentage else 0
 		GameManager.strong_hit_percentage = prep_strong_hit_chance.strength if prep_strong_hit_chance else 0
-		print(str(GameManager.speed) + "speed")
-		print(str(GameManager.strength) + "strength")
-		print(str(GameManager.resistance) + "resistance")
-		print(str(GameManager.cooldown) + "cooldown")
-		print(str(GameManager.block_percentage) + "block percentage")
-		print(str(GameManager.strong_hit_percentage) + "strong hit percentage")
 	dopings.insert(item_in_hand)
 	get_tree().current_scene.change_scene(location)
 	

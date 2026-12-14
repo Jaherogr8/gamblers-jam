@@ -1,0 +1,309 @@
+[gd_scene format=3 uid="uid://c53y1s5b1jqtq"]
+
+[ext_resource type="Texture2D" uid="uid://i40nm2lkampy" path="res://shared/enemy/enemy_finished_heavy_attack_frame0000.png" id="1_kkco3"]
+[ext_resource type="Script" uid="uid://djeaqfafkupbd" path="res://locations/arena_new/boxer/boxer.gd" id="1_nfe6d"]
+[ext_resource type="Texture2D" uid="uid://ca3hen6ax5xbd" path="res://shared/enemy/enemy_finished_heavy_attack_frame0001.png" id="2_nfe6d"]
+[ext_resource type="Texture2D" uid="uid://cyiyoniyt1542" path="res://shared/enemy/enemy_finished_block_frame0001.png" id="2_wnqcb"]
+[ext_resource type="Texture2D" uid="uid://dpk677k37m75b" path="res://shared/enemy/enemy_finished_heavy_attack_frame0002.png" id="3_f16w6"]
+[ext_resource type="Texture2D" uid="uid://du6oa34ftjj5m" path="res://shared/enemy/enemy_finished_heavy_attack_frame0003.png" id="4_wi83j"]
+[ext_resource type="Texture2D" uid="uid://cxvlwt7u3rjta" path="res://shared/enemy/enemy_finished_heavy_attack_frame0004.png" id="5_m2n3u"]
+[ext_resource type="Texture2D" uid="uid://dkokwf3o8307v" path="res://shared/enemy/enemy_finished_heavy_attack_frame0005.png" id="6_ikkwx"]
+[ext_resource type="Texture2D" uid="uid://d2fhd08arhh8a" path="res://shared/enemy/enemy_finished_heavy_attack_frame0006.png" id="7_thacq"]
+[ext_resource type="Texture2D" uid="uid://dt0nlgoh2k35i" path="res://shared/enemy/enemy_finished_heavy_attack_frame0007.png" id="8_ykk2m"]
+[ext_resource type="Texture2D" uid="uid://bqc4rufg2l4pw" path="res://shared/enemy/enemy_finished_heavy_attack_frame0008.png" id="9_d0jaq"]
+[ext_resource type="Texture2D" uid="uid://clh0vu27c0njr" path="res://shared/enemy/enemy_finished_heavy_attack_frame0009.png" id="10_ayap1"]
+[ext_resource type="Texture2D" uid="uid://bkya6nklad433" path="res://shared/enemy/enemy_finished_idle_frame0000.png" id="11_uwlla"]
+[ext_resource type="Texture2D" uid="uid://jlb1pykbayoa" path="res://shared/enemy/enemy_finished_idle_frame0001.png" id="12_132up"]
+[ext_resource type="Texture2D" uid="uid://dc71cevbfgq7j" path="res://shared/enemy/enemy_finished_idle_frame0002.png" id="13_oocrj"]
+[ext_resource type="Texture2D" uid="uid://dmikgvtppimxp" path="res://shared/enemy/enemy_finished_idle_frame0003.png" id="14_hibq6"]
+[ext_resource type="Texture2D" uid="uid://bn3an6bs3vjhn" path="res://shared/enemy/enemy_finished_light_attack_frame0002.png" id="15_52sfh"]
+[ext_resource type="Texture2D" uid="uid://b3q0uow7v6l7h" path="res://shared/enemy/enemy_finished_light_attack_frame0001.png" id="16_qjnk2"]
+[ext_resource type="Texture2D" uid="uid://q6lr34kvcjrg" path="res://shared/enemy/enemy_finished_light_attack_frame0003.png" id="17_3fw16"]
+[ext_resource type="Texture2D" uid="uid://c0qn12omn5ljr" path="res://shared/player/finished_heavy_attack_frame0000.png" id="18_gr8yb"]
+[ext_resource type="Texture2D" uid="uid://c7efog2fw538x" path="res://shared/player/finished_heavy_attack_frame0001.png" id="19_sbqyk"]
+[ext_resource type="Texture2D" uid="uid://c6jkbr8vf765b" path="res://shared/player/finished_heavy_attack_frame0002.png" id="20_wnqcb"]
+[ext_resource type="Texture2D" uid="uid://bts1goqw6rt3s" path="res://shared/player/finished_heavy_attack_frame0003.png" id="21_r1kcf"]
+[ext_resource type="Texture2D" uid="uid://c623mrfw8t4bk" path="res://shared/player/finished_heavy_attack_frame0004.png" id="22_5h8as"]
+[ext_resource type="Texture2D" uid="uid://cf3ifuwlvevy0" path="res://shared/player/finished_heavy_attack_frame0005.png" id="23_oqq7n"]
+[ext_resource type="Texture2D" uid="uid://h1ww88frwboc" path="res://shared/player/finished_heavy_attack_frame0006.png" id="24_ukkx0"]
+[ext_resource type="Texture2D" uid="uid://0n5boqyhii2p" path="res://shared/player/finished_heavy_attack_frame0007.png" id="25_v88i8"]
+[ext_resource type="Texture2D" uid="uid://c680mhoqnklfx" path="res://shared/player/finished_heavy_attack_frame0008.png" id="26_m5h8i"]
+[ext_resource type="Texture2D" uid="uid://ciqoeau8k6n8f" path="res://shared/player/finished_heavy_attack_frame0009.png" id="27_bx8ta"]
+[ext_resource type="Texture2D" uid="uid://bdjfmywfxq2hf" path="res://shared/player/finished_block_frame0001.png" id="27_sbqyk"]
+[ext_resource type="Texture2D" uid="uid://u47oudv24355" path="res://shared/player/finished_idle_frame0000.png" id="28_7e33g"]
+[ext_resource type="Texture2D" uid="uid://wtplt8imtydj" path="res://shared/player/finished_idle_frame0001.png" id="29_omffp"]
+[ext_resource type="Texture2D" uid="uid://c74yr0lhngi15" path="res://shared/player/finished_idle_frame0002.png" id="30_nc2sa"]
+[ext_resource type="Texture2D" uid="uid://d3urigaoiu6ci" path="res://shared/player/finished_idle_frame0003.png" id="31_r56y1"]
+[ext_resource type="Texture2D" uid="uid://cw8vcag34t0li" path="res://shared/player/finished_light_attack_frame0002.png" id="32_le2r8"]
+[ext_resource type="Texture2D" uid="uid://dmufkjk20h54e" path="res://shared/player/finished_light_attack_frame0001.png" id="33_8qdgl"]
+[ext_resource type="Texture2D" uid="uid://bkye3axoskpdf" path="res://shared/player/finished_light_attack_frame0003.png" id="34_b85vv"]
+[ext_resource type="Texture2D" uid="uid://coxbo5loxcwkr" path="res://shared/enemy/enemy_finished_walk_frame0000.png" id="36_ayap1"]
+[ext_resource type="Texture2D" uid="uid://igmm2rinii33" path="res://shared/enemy/enemy_finished_walk_frame0001.png" id="37_uwlla"]
+[ext_resource type="Texture2D" uid="uid://cyi3643bhye8t" path="res://shared/enemy/enemy_finished_walk_frame0002.png" id="38_132up"]
+[ext_resource type="Texture2D" uid="uid://cnqmugawp1w0k" path="res://shared/enemy/enemy_finished_walk_frame0003.png" id="39_oocrj"]
+[ext_resource type="Texture2D" uid="uid://d0xv74yogsmxy" path="res://shared/enemy/enemy_finished_walk_frame0004.png" id="40_hibq6"]
+[ext_resource type="Texture2D" uid="uid://7wmjfbi33lq0" path="res://shared/enemy/enemy_finished_walk_frame0005.png" id="41_52sfh"]
+[ext_resource type="Texture2D" uid="uid://cm31m4k8lywjh" path="res://shared/enemy/enemy_finished_walk_frame0006.png" id="42_qjnk2"]
+[ext_resource type="Texture2D" uid="uid://dvwyqdq40iel" path="res://shared/enemy/enemy_finished_walk_frame0007.png" id="43_3fw16"]
+[ext_resource type="Texture2D" uid="uid://dtw54vst437hj" path="res://shared/player/finished_walk_frame0000.png" id="44_gr8yb"]
+[ext_resource type="Texture2D" uid="uid://de4b1yta3h16p" path="res://shared/player/finished_walk_frame0001.png" id="45_sbqyk"]
+[ext_resource type="Texture2D" uid="uid://dogfjuogcmare" path="res://shared/player/finished_walk_frame0002.png" id="46_wnqcb"]
+[ext_resource type="Texture2D" uid="uid://dw48fijqr76vu" path="res://shared/player/finished_walk_frame0003.png" id="47_r1kcf"]
+[ext_resource type="Texture2D" uid="uid://de15cm1j8fyaw" path="res://shared/player/finished_walk_frame0004.png" id="48_5h8as"]
+[ext_resource type="Texture2D" uid="uid://dhbhfxdunfdug" path="res://shared/player/finished_walk_frame0005.png" id="49_oqq7n"]
+[ext_resource type="Texture2D" uid="uid://bek4hwvcxo8bk" path="res://shared/player/finished_walk_frame0006.png" id="50_ukkx0"]
+[ext_resource type="Texture2D" uid="uid://doycuh5u4x5uu" path="res://shared/player/finished_walk_frame0007.png" id="51_v88i8"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_jtxvm"]
+radius = 181.00002
+height = 1034.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jtxvm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_wnqcb")
+}],
+"loop": 0,
+"name": &"enemy_block",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_kkco3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_nfe6d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_f16w6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_wi83j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_m2n3u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_ikkwx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_thacq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_ykk2m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_d0jaq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_ayap1")
+}],
+"loop": 0,
+"name": &"enemy_heavy_attack",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_uwlla")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_132up")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_oocrj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_hibq6")
+}],
+"loop": 1,
+"name": &"enemy_idle",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_52sfh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_qjnk2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_52sfh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_3fw16")
+}],
+"loop": 0,
+"name": &"enemy_light_attack",
+"speed": 24.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("36_ayap1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_uwlla")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_132up")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_oocrj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_hibq6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_52sfh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_qjnk2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_3fw16")
+}],
+"loop": 1,
+"name": &"enemy_walk",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("27_sbqyk")
+}],
+"loop": 0,
+"name": &"player_block",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_gr8yb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_sbqyk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_wnqcb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_r1kcf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_5h8as")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_oqq7n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_ukkx0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_v88i8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_m5h8i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_bx8ta")
+}],
+"loop": 0,
+"name": &"player_heavy_attack",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("28_7e33g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_omffp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_nc2sa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_r56y1")
+}],
+"loop": 1,
+"name": &"player_idle",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("32_le2r8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_8qdgl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_le2r8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_b85vv")
+}],
+"loop": 0,
+"name": &"player_light_attack",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("44_gr8yb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_sbqyk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_wnqcb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_r1kcf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_5h8as")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_oqq7n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_ukkx0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_v88i8")
+}],
+"loop": 1,
+"name": &"player_walk",
+"speed": 12.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jtxvm"]
+size = Vector2(387.50012, 197.5)
+
+[node name="Boxer" type="CharacterBody2D" unique_id=1745785120]
+scale = Vector2(0.2, 0.2)
+script = ExtResource("1_nfe6d")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1728262729]
+position = Vector2(-1, 0)
+scale = Vector2(0.99999994, 0.99999994)
+shape = SubResource("CapsuleShape2D_jtxvm")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1831160171]
+position = Vector2(-3510, -1011)
+sprite_frames = SubResource("SpriteFrames_jtxvm")
+animation = &"enemy_block"
+offset = Vector2(3510, 1011)
+
+[node name="light_attack_area" type="Area2D" parent="." unique_id=1415080000]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="light_attack_area" unique_id=793664870]
+position = Vector2(376.24994, -252.49992)
+scale = Vector2(0.9999997, 0.9999997)
+shape = SubResource("RectangleShape2D_jtxvm")
+
+[node name="heavy_attack_area" type="Area2D" parent="." unique_id=873483563]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="heavy_attack_area" unique_id=1826321244]
+position = Vector2(454.9999, -253.74994)
+scale = Vector2(1.4000057, 0.9999995)
+shape = SubResource("RectangleShape2D_jtxvm")
+
+[connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animation_finished"]
+[connection signal="frame_changed" from="AnimatedSprite2D" to="." method="_on_frame_changed"]

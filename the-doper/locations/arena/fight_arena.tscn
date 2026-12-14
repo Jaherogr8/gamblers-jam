@@ -14,7 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://bgojm28wl7fp1" path="res://shared/backgrounds/arena_background_people_middle_small.png" id="9_qvuce"]
 [ext_resource type="Texture2D" uid="uid://cn7tigawiwkx8" path="res://shared/backgrounds/arena_background_people_back_small.png" id="10_cmxwv"]
 [ext_resource type="Texture2D" uid="uid://b5n67vh3r4w3i" path="res://shared/backgrounds/arena_background_small.png" id="11_qxsbf"]
-[ext_resource type="PackedScene" uid="uid://c0dsrejlfekh2" path="res://locations/arena/hp_bar.tscn" id="14_cmxwv"]
+[ext_resource type="PackedScene" uid="uid://c0dsrejlfekh2" path="res://locations/arena_new/hp_bar.tscn" id="14_cmxwv"]
 [ext_resource type="PackedScene" uid="uid://jtkk3lhanpvq" path="res://shared/objects/back_button.tscn" id="16_8v8nu"]
 
 [node name="FightArena" type="Node2D" unique_id=960036179]

@@ -2,13 +2,14 @@ extends Node
 @onready var container: Node = $Container
 @export var home: PackedScene
 var current: Node
+var arena: String = "res://locations/arena_new/arena.tscn"
 
 func _ready() -> void:
 	change_scene("res://locations/home/home_screen.tscn")
 	$global/menu_music.play()
 	
 func change_scene(path: String) -> void:
-	if path == "res://locations/arena/fight_arena.tscn":
+	if path == arena:
 		fight_music()
 	else:
 		menu_music()
@@ -26,5 +27,6 @@ func fight_music():
 	$global/fight_music.play()
 
 func menu_music():
-	$global/fight_music.stop()
-	$global/menu_music.play()
+	if $global/menu_music.playing == false:
+		$global/fight_music.stop()
+		$global/menu_music.play()
