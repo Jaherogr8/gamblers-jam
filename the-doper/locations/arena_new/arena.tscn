@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://citahoaxan5yo"]
 
+[ext_resource type="Script" uid="uid://dhi2ltnngnp24" path="res://locations/arena_new/arena.gd" id="1_v18it"]
 [ext_resource type="Texture2D" uid="uid://cofusc01hgk1r" path="res://shared/backgrounds/arena_small.png" id="1_w7li8"]
 [ext_resource type="Texture2D" uid="uid://d21mjnilg6wb7" path="res://shared/backgrounds/arena_background_people_vor_small.png" id="2_dc7nq"]
 [ext_resource type="Texture2D" uid="uid://bgojm28wl7fp1" path="res://shared/backgrounds/arena_background_people_middle_small.png" id="3_vixxm"]
@@ -16,6 +17,7 @@ normal = Vector2(-1, 0)
 
 [node name="Arena" type="Node2D" unique_id=237736703]
 position = Vector2(990, 0)
+script = ExtResource("1_v18it")
 
 [node name="background" type="Node" parent="." unique_id=510431309]
 
@@ -100,6 +102,7 @@ shape = SubResource("WorldBoundaryShape2D_gr8yb")
 
 [node name="player_hp-bar" parent="CanvasLayer" unique_id=491116513 instance=ExtResource("7_vixxm")]
 value = 50.0
+script = null
 metadata/_edit_use_anchors_ = true
 
 [node name="enemy_hp-bar" parent="CanvasLayer" unique_id=861033694 instance=ExtResource("7_vixxm")]
@@ -107,5 +110,5 @@ offset_left = 1920.0
 offset_right = 1896.24
 scale = Vector2(-1, 1)
 value = 60.0
-enemy = true
+script = null
 metadata/_edit_use_anchors_ = true
