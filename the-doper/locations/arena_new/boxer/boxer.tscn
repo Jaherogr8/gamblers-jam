@@ -64,7 +64,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("2_wnqcb")
 }],
-"loop": 0,
+"loop": 1,
 "name": &"enemy_block",
 "speed": 12.0
 }, {
@@ -279,7 +279,6 @@ size = Vector2(387.50012, 197.5)
 [node name="Boxer" type="CharacterBody2D" unique_id=1745785120]
 scale = Vector2(0.2, 0.2)
 script = ExtResource("1_nfe6d")
-player = null
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1728262729]
 position = Vector2(-1, 0)
@@ -289,7 +288,7 @@ shape = SubResource("CapsuleShape2D_jtxvm")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1831160171]
 position = Vector2(-3510, -1011)
 sprite_frames = SubResource("SpriteFrames_jtxvm")
-animation = &"enemy_idle"
+animation = &"enemy_block"
 offset = Vector2(3510, 1011)
 
 [node name="light_attack_area" type="Area2D" parent="." unique_id=1415080000]

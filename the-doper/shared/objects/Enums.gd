@@ -11,6 +11,7 @@ enum ItemType{
 enum Attacks{
 	run_forward,
 	run_back,
+	idle,
 	light_attack,
 	heavy_attack,
 	block
