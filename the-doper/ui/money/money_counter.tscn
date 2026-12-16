@@ -17,6 +17,7 @@ text = "$$$"
 horizontal_alignment = 2
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=54973388]
-position = Vector2(-11, 11)
+visible = false
+position = Vector2(-8, 12)
 scale = Vector2(0.041015625, 0.041015625)
 texture = ExtResource("2_icad1")

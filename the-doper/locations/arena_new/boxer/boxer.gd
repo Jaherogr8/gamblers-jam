@@ -34,6 +34,7 @@ var responses := {
 
 func _ready() -> void:
 	if player:
+		$AnimatedSprite2D.animation = "player_idle"
 		boxer = "player"
 		#use dopes
 		health = 100 + 25 * GameManager.resistance

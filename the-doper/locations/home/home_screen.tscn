@@ -9,7 +9,6 @@
 [ext_resource type="PackedScene" uid="uid://dxt5lgrefn2l" path="res://ui/money/money_counter.tscn" id="4_boen7"]
 [ext_resource type="Script" uid="uid://c2yxl1wj70lc7" path="res://locations/lab/item_hand.gd" id="7_le0fb"]
 [ext_resource type="Texture2D" uid="uid://c0e3ugvibnhkq" path="res://shared/backgrounds/arena_background_cropped.png" id="9_xib3n"]
-[ext_resource type="Script" uid="uid://c1pno7qpcgcny" path="res://locations/home/new_arena_button.gd" id="10_jj13n"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7v8ie"]
 bg_color = Color(0, 0.2784314, 0.2784314, 1)
@@ -281,16 +280,6 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_1do57")
 theme_override_styles/hover = SubResource("StyleBoxFlat_hpsyb")
 text = "Exit"
 
-[node name="new arena" type="Button" parent="." unique_id=2002535144]
-layout_mode = 0
-offset_left = 735.0
-offset_top = 277.0
-offset_right = 1139.0
-offset_bottom = 497.0
-theme_override_font_sizes/font_size = 64
-text = "NEW ARENA"
-script = ExtResource("10_jj13n")
-
 [connection signal="menu_entered" from="Labarotory_Button" to="." method="_on_menu_entered"]
 [connection signal="mouse_entered" from="Labarotory_Button" to="." method="_on_this_mouse_entered"]
 [connection signal="pressed" from="Labarotory_Button" to="Labarotory_Button" method="_on_pressed"]
@@ -309,5 +298,3 @@ script = ExtResource("10_jj13n")
 [connection signal="pressed" from="prep/prep_strong_hit_chance" to="." method="_on_prep_strong_hit_chance_pressed"]
 [connection signal="mouse_entered" from="exit" to="." method="_on_this_mouse_entered"]
 [connection signal="pressed" from="exit" to="." method="_on_button_pressed"]
-[connection signal="menu_entered" from="new arena" to="." method="_on_menu_entered"]
-[connection signal="pressed" from="new arena" to="new arena" method="_on_pressed"]

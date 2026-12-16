@@ -10,7 +10,7 @@ func _ready() -> void:
 	
 func change_scene(path: String) -> void:
 	if path == arena:
-		fight_music()
+		stop_music()
 	else:
 		menu_music()
 	if current:
@@ -22,8 +22,11 @@ func change_scene(path: String) -> void:
 func hover():
 	$global/AudioStreamPlayer.play()
 
-func fight_music():
+func stop_music():
 	$global/menu_music.stop()
+	$global/fight_music.stop()
+
+func fight_music():
 	$global/fight_music.play()
 
 func menu_music():
