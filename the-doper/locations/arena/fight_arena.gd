@@ -94,7 +94,6 @@ func _ready() -> void:
 	enemy_fighter.add_child(animated_sprite_2)
 	enemy_fighter.setup(animated_sprite_2)
 
-
 func _physics_process(delta: float) -> void:
 	#print(GameManager.player_health, " player health")
 	#print(GameManager.enemy_health, " enemy health")

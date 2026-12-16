@@ -135,7 +135,7 @@ animations = [{
 }],
 "loop": 0,
 "name": &"enemy_light_attack",
-"speed": 24.0
+"speed": 12.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -305,5 +305,8 @@ position = Vector2(454.9999, -253.74994)
 scale = Vector2(1.4000057, 0.9999995)
 shape = SubResource("RectangleShape2D_jtxvm")
 
+[node name="Timer" type="Timer" parent="." unique_id=1211036321]
+
 [connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animation_finished"]
 [connection signal="frame_changed" from="AnimatedSprite2D" to="." method="_on_frame_changed"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

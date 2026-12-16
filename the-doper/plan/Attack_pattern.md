@@ -40,8 +40,9 @@ Auslöser:
 
 | Auslöser            | forward | back | idle | light_attack | heavy_attack | block |
 | ------------------- | ------- | ---- | ---- | ------------ | ------------ | ----- |
-| Gegner light attack | 0       | 30   | 0    | 20           | 10           | 40    |
-| Gegner heavy attack | 0       | 40   | 0    | 30           | 20           | 10    |
-| Gegner block        | 20      | 0    | 0    | 20           | 40           | 20    |
-| große distanz:      | 60      | 0    | 40   | 0            | 0            | 20    |
+| Weak enemy          | 10      | 10   | 20   | 20           | 20           | 20    |
+| Gegner light attack | 0       | 30   | 0    | 15           | 5            | 50    |
+| Gegner heavy attack | 0       | 40   | 0    | 40           | 15           | 5     |
+| Gegner block        | 10      | 0    | 0    | 10           | 45           | 25    |
+| große distanz:      | 60      | 0    | 35   | 0            | 0            | 5     |
 | kleine distanz      | 0       | 20   | 0    | 30           | 30           | 20    |
