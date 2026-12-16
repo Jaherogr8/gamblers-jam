@@ -277,6 +277,7 @@ animations = [{
 size = Vector2(387.50012, 197.5)
 
 [node name="Boxer" type="CharacterBody2D" unique_id=1745785120]
+process_mode = 4
 scale = Vector2(0.2, 0.2)
 script = ExtResource("1_nfe6d")
 
@@ -286,7 +287,7 @@ scale = Vector2(0.99999994, 0.99999994)
 shape = SubResource("CapsuleShape2D_jtxvm")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1831160171]
-position = Vector2(-3510, -1011)
+position = Vector2(-3510, -1015)
 sprite_frames = SubResource("SpriteFrames_jtxvm")
 animation = &"enemy_block"
 offset = Vector2(3510, 1011)

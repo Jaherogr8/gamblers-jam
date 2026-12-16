@@ -8,6 +8,8 @@
 [ext_resource type="Texture2D" uid="uid://b5n67vh3r4w3i" path="res://shared/backgrounds/arena_background_small.png" id="5_r8446"]
 [ext_resource type="PackedScene" uid="uid://c53y1s5b1jqtq" path="res://locations/arena_new/boxer/boxer.tscn" id="6_dc7nq"]
 [ext_resource type="PackedScene" uid="uid://c0dsrejlfekh2" path="res://locations/arena_new/hp_bar.tscn" id="7_vixxm"]
+[ext_resource type="Script" uid="uid://blsta3pwf336l" path="res://locations/arena_new/timer.gd" id="9_r8446"]
+[ext_resource type="AudioStream" uid="uid://cripydv1f2mrf" path="res://shared/sfx/434795__aditwayer__race-countdown.wav" id="10_lw75e"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_tpcf2"]
 normal = Vector2(1, 0)
@@ -112,3 +114,30 @@ scale = Vector2(-1, 1)
 value = 60.0
 script = null
 metadata/_edit_use_anchors_ = true
+
+[node name="countdown" type="Node" parent="CanvasLayer" unique_id=490925151]
+
+[node name="Timer" type="Timer" parent="CanvasLayer/countdown" unique_id=1559565649]
+wait_time = 3.1999999999999997
+one_shot = true
+autostart = true
+script = ExtResource("9_r8446")
+
+[node name="Label" type="Label" parent="CanvasLayer/countdown/Timer" unique_id=1715367338]
+offset_left = 710.0
+offset_top = 490.0
+offset_right = 1210.0
+offset_bottom = 690.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 128
+text = "T"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="CanvasLayer/countdown/Timer" unique_id=770542746]
+stream = ExtResource("10_lw75e")
+volume_db = -10.0
+autoplay = true
+mix_target = 2
+
+[connection signal="timeout" from="CanvasLayer/countdown/Timer" to="." method="_on_timer_timeout"]
