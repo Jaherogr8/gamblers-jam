@@ -1,4 +1,5 @@
-extends Timer
+extends Label
+@onready var timer := $Timer
 
-func _process(delta: float) -> void:
-	$Label.text = str(int(time_left) + 1)
+func _process(_delta: float) -> void:
+	text = str(int(timer.time_left) + 1)

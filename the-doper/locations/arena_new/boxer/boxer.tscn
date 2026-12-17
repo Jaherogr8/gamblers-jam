@@ -14,11 +14,16 @@
 [ext_resource type="Texture2D" uid="uid://clh0vu27c0njr" path="res://shared/enemy/enemy_finished_heavy_attack_frame0009.png" id="10_ayap1"]
 [ext_resource type="Texture2D" uid="uid://bkya6nklad433" path="res://shared/enemy/enemy_finished_idle_frame0000.png" id="11_uwlla"]
 [ext_resource type="Texture2D" uid="uid://jlb1pykbayoa" path="res://shared/enemy/enemy_finished_idle_frame0001.png" id="12_132up"]
+[ext_resource type="Texture2D" uid="uid://cbyqcv1ovsuwt" path="res://shared/enemy/enemy_finished_hurt_frame0000.png" id="13_nc2sa"]
 [ext_resource type="Texture2D" uid="uid://dc71cevbfgq7j" path="res://shared/enemy/enemy_finished_idle_frame0002.png" id="13_oocrj"]
 [ext_resource type="Texture2D" uid="uid://dmikgvtppimxp" path="res://shared/enemy/enemy_finished_idle_frame0003.png" id="14_hibq6"]
+[ext_resource type="Texture2D" uid="uid://dsmh7skqdm35l" path="res://shared/enemy/enemy_finished_hurt_frame0001.png" id="14_r56y1"]
 [ext_resource type="Texture2D" uid="uid://bn3an6bs3vjhn" path="res://shared/enemy/enemy_finished_light_attack_frame0002.png" id="15_52sfh"]
+[ext_resource type="Texture2D" uid="uid://sj0f70w324v1" path="res://shared/enemy/enemy_finished_hurt_frame0002.png" id="15_le2r8"]
+[ext_resource type="Texture2D" uid="uid://dwq8fdiie5gf4" path="res://shared/enemy/enemy_finished_hurt_frame0003.png" id="16_8qdgl"]
 [ext_resource type="Texture2D" uid="uid://b3q0uow7v6l7h" path="res://shared/enemy/enemy_finished_light_attack_frame0001.png" id="16_qjnk2"]
 [ext_resource type="Texture2D" uid="uid://q6lr34kvcjrg" path="res://shared/enemy/enemy_finished_light_attack_frame0003.png" id="17_3fw16"]
+[ext_resource type="Texture2D" uid="uid://cqg50i38l8yap" path="res://shared/enemy/enemy_finished_hurt_frame0004.png" id="17_b85vv"]
 [ext_resource type="Texture2D" uid="uid://c0qn12omn5ljr" path="res://shared/player/finished_heavy_attack_frame0000.png" id="18_gr8yb"]
 [ext_resource type="Texture2D" uid="uid://c7efog2fw538x" path="res://shared/player/finished_heavy_attack_frame0001.png" id="19_sbqyk"]
 [ext_resource type="Texture2D" uid="uid://c6jkbr8vf765b" path="res://shared/player/finished_heavy_attack_frame0002.png" id="20_wnqcb"]
@@ -45,11 +50,16 @@
 [ext_resource type="Texture2D" uid="uid://7wmjfbi33lq0" path="res://shared/enemy/enemy_finished_walk_frame0005.png" id="41_52sfh"]
 [ext_resource type="Texture2D" uid="uid://cm31m4k8lywjh" path="res://shared/enemy/enemy_finished_walk_frame0006.png" id="42_qjnk2"]
 [ext_resource type="Texture2D" uid="uid://dvwyqdq40iel" path="res://shared/enemy/enemy_finished_walk_frame0007.png" id="43_3fw16"]
+[ext_resource type="Texture2D" uid="uid://humwxe2vc6c2" path="res://shared/player/finished_hurt_frame0000.png" id="44_3qgbw"]
 [ext_resource type="Texture2D" uid="uid://dtw54vst437hj" path="res://shared/player/finished_walk_frame0000.png" id="44_gr8yb"]
 [ext_resource type="Texture2D" uid="uid://de4b1yta3h16p" path="res://shared/player/finished_walk_frame0001.png" id="45_sbqyk"]
+[ext_resource type="Texture2D" uid="uid://bevagwscp1kx7" path="res://shared/player/finished_hurt_frame0001.png" id="45_y1ia0"]
+[ext_resource type="Texture2D" uid="uid://cjfpcg6kqkq3c" path="res://shared/player/finished_hurt_frame0002.png" id="46_gneqs"]
 [ext_resource type="Texture2D" uid="uid://dogfjuogcmare" path="res://shared/player/finished_walk_frame0002.png" id="46_wnqcb"]
+[ext_resource type="Texture2D" uid="uid://bqyn0ykpqycja" path="res://shared/player/finished_hurt_frame0003.png" id="47_cpcgn"]
 [ext_resource type="Texture2D" uid="uid://dw48fijqr76vu" path="res://shared/player/finished_walk_frame0003.png" id="47_r1kcf"]
 [ext_resource type="Texture2D" uid="uid://de15cm1j8fyaw" path="res://shared/player/finished_walk_frame0004.png" id="48_5h8as"]
+[ext_resource type="Texture2D" uid="uid://l6rjotavvlcu" path="res://shared/player/finished_hurt_frame0004.png" id="48_vnp71"]
 [ext_resource type="Texture2D" uid="uid://dhbhfxdunfdug" path="res://shared/player/finished_walk_frame0005.png" id="49_oqq7n"]
 [ext_resource type="Texture2D" uid="uid://bek4hwvcxo8bk" path="res://shared/player/finished_walk_frame0006.png" id="50_ukkx0"]
 [ext_resource type="Texture2D" uid="uid://doycuh5u4x5uu" path="res://shared/player/finished_walk_frame0007.png" id="51_v88i8"]
@@ -105,6 +115,26 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("13_nc2sa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_r56y1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_le2r8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_8qdgl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_b85vv")
+}],
+"loop": 0,
+"name": &"enemy_hurt",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": ExtResource("11_uwlla")
 }, {
 "duration": 1.0,
@@ -135,6 +165,35 @@ animations = [{
 }],
 "loop": 0,
 "name": &"enemy_light_attack",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13_nc2sa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_r56y1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_le2r8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_le2r8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_le2r8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_le2r8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_8qdgl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_b85vv")
+}],
+"loop": 0,
+"name": &"enemy_stun",
 "speed": 12.0
 }, {
 "frames": [{
@@ -211,6 +270,26 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("44_3qgbw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_y1ia0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_gneqs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_cpcgn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_vnp71")
+}],
+"loop": 0,
+"name": &"player_hurt",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": ExtResource("28_7e33g")
 }, {
 "duration": 1.0,
@@ -241,6 +320,35 @@ animations = [{
 }],
 "loop": 0,
 "name": &"player_light_attack",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("44_3qgbw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_y1ia0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_gneqs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_cpcgn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_cpcgn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_cpcgn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_cpcgn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_vnp71")
+}],
+"loop": 0,
+"name": &"player_stun",
 "speed": 12.0
 }, {
 "frames": [{
@@ -289,7 +397,7 @@ shape = SubResource("CapsuleShape2D_jtxvm")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1831160171]
 position = Vector2(-3510, -1015)
 sprite_frames = SubResource("SpriteFrames_jtxvm")
-animation = &"enemy_block"
+animation = &"player_stun"
 offset = Vector2(3510, 1011)
 
 [node name="light_attack_area" type="Area2D" parent="." unique_id=1415080000]

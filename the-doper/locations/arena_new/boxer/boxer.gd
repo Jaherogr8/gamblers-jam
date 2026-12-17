@@ -1,13 +1,12 @@
-extends CharacterBody2D
-
-class_name Boxer
+class_name Boxer extends CharacterBody2D
 
 const HEAVY_RANGE: int = 360
 const LIGHT_RANGE: int = 285
 var SPEED: int = 800
 var rng = RandomNumberGenerator.new()
-var timer_length: int = 1
+var timer_length: float = 1
 var in_range: bool = false
+var reaction_time: float = 0.6
 
 @export var player: bool
 @export var opponent: Boxer
@@ -16,7 +15,7 @@ var health: float = 100
 
 var boxer: String
 var speed: float = SPEED
-var strength: float = 5
+var strength: float = 2
 var direction: float
 var animation: String
 var animation_override: bool
@@ -38,12 +37,15 @@ func _ready() -> void:
 		boxer = "player"
 		#use dopes
 		health = 100 + 25 * GameManager.resistance
+		strength += GameManager.strength
 		block_strength = 0.4 - 0.1 * GameManager.block_percentage
+		SPEED += 200 * GameManager.speed
 	else:
+		$AnimatedSprite2D.animation = "enemy_idle"
 		boxer = "enemy"
 		#set difficulty
 		block_strength = 0.5 - 0.4 * difficulty
-		health = 200 + 50 * GameManager.current_fight
+		health = 100 + 20 * GameManager.current_fight
 		timer_length = 1.1 - difficulty
 		$Timer.start(timer_length)
 		for response in responses.values():
@@ -66,8 +68,6 @@ func _physics_process(_delta: float) -> void:
 		
 		direction = Input.get_axis("laufe_links", "laufe_rechts")
 		
-		light_attack()
-		heavy_attack()
 		move()
 	else:
 		if $heavy_attack_area.overlaps_body(opponent):
@@ -76,9 +76,13 @@ func _physics_process(_delta: float) -> void:
 			in_range = true
 		else:
 			in_range = false
+	light_attack()
+	heavy_attack()
 	move_and_slide()
 
 func block():
+	if $AnimatedSprite2D.animation == boxer + "_hurt":
+		return
 	speed = SPEED * 0.3
 	$AnimatedSprite2D.play(boxer + "_block")
 	animation_override = true
@@ -103,9 +107,11 @@ func heavy_attack():
 		planned_hit = ""
 
 func _on_animation_finished() -> void:
-	animation_override = false
 	speed = SPEED
 	blocking = 1
+	animation_override = false
+	if !player:
+		response()
 
 func move():
 	if direction:
@@ -121,10 +127,27 @@ func move():
 		velocity.x = 0
 
 func _on_frame_changed() -> void:
+	#heavy_attack
 	if $AnimatedSprite2D.animation == boxer + "_heavy_attack" and $AnimatedSprite2D.frame == 5 and $heavy_attack_area.overlaps_body(opponent):
-		opponent.health -= strength * (1 + opponent.blocking)
+		opponent.health -= strength * (1 + opponent.blocking) * 1.5
+		if opponent.get_node("AnimatedSprite2D").animation == opponent.boxer + "_block":
+			opponent.get_node("AnimatedSprite2D").play(opponent.boxer + "_stun")
+			opponent.planned_hit = ""
+		else:
+			opponent.get_node("AnimatedSprite2D").play(opponent.boxer + "_hurt")
+		opponent.animation_override = true
+	#light_attack
 	elif $AnimatedSprite2D.animation == boxer + "_light_attack" and $AnimatedSprite2D.frame == 1 and $light_attack_area.overlaps_body(opponent):
 		opponent.health -= strength * opponent.blocking
+		if opponent.get_node("AnimatedSprite2D").animation == opponent.boxer + "_heavy_attack":
+			opponent.get_node("AnimatedSprite2D").play(opponent.boxer + "_stun")
+			opponent.planned_hit = ""
+		else:
+			if opponent.get_node("AnimatedSprite2D").animation == opponent.boxer + "_block":
+				$AnimatedSprite2D.play(boxer + "_stun")
+			else:
+				opponent.get_node("AnimatedSprite2D").play(opponent.boxer + "_hurt")
+		opponent.animation_override = true
 
 func player_light_attack():
 	if opponent.get_node("light_attack_area").overlaps_body(self):
@@ -132,17 +155,17 @@ func player_light_attack():
 
 func player_heavy_attack():
 	if opponent.get_node("heavy_attack_area").overlaps_body(self):
-		act(rng.rand_weighted(responses["block_response"]))
+		act(rng.rand_weighted(responses["heavy_attack_response"]))
 
 func player_block():
 	if !animation_override:
 		if $heavy_attack_area.overlaps_body(opponent):
 			act(rng.rand_weighted(responses["block_response"]))
-		else:
-			block()
 
 func act(action: Enums.Attacks):
-	_on_animation_finished()
+	await get_tree().create_timer((reaction_time - difficulty/2) * randf_range(0.5, 1.5)).timeout
+	if !animation_override or $AnimatedSprite2D.animation == "enemy_block":
+		_on_animation_finished()
 	if action == Enums.Attacks.run_forward:
 		direction = -1
 		move()
@@ -154,10 +177,8 @@ func act(action: Enums.Attacks):
 		move()
 	if action == Enums.Attacks.light_attack:
 		planned_hit = "light_attack"
-		light_attack()
 	elif action == Enums.Attacks.heavy_attack:
 		planned_hit = "heavy_attack"
-		heavy_attack()
 	elif action == Enums.Attacks.block:
 		block()
 	elif action == Enums.Attacks.idle:
@@ -165,6 +186,9 @@ func act(action: Enums.Attacks):
 
 func _on_timer_timeout() -> void:
 	$Timer.start(timer_length + randf_range(-timer_length, timer_length))
+	response()
+
+func response() -> void:
 	if !animation_override or $AnimatedSprite2D.animation == "enemy_block":
 		if $heavy_attack_area.overlaps_body(opponent):
 			act(rng.rand_weighted(responses["close_response"]))
