@@ -22,6 +22,7 @@ var animation_override: bool
 var planned_hit: String = ""
 var blocking: float = 1
 var block_strength: float = 0.8
+var cooldown_speed_up: int = GameManager.cooldown
 var difficulty = GameManager.current_fight/ GameManager.max_fights
 var easy_response := [10, 10, 20, 20, 20, 20]
 var responses := {
@@ -131,22 +132,22 @@ func _on_frame_changed() -> void:
 	if $AnimatedSprite2D.animation == boxer + "_heavy_attack" and $AnimatedSprite2D.frame == 5 and $heavy_attack_area.overlaps_body(opponent):
 		opponent.health -= strength * (1 + opponent.blocking) * 1.5
 		if opponent.get_node("AnimatedSprite2D").animation == opponent.boxer + "_block":
-			opponent.get_node("AnimatedSprite2D").play(opponent.boxer + "_stun")
+			opponent.get_node("AnimatedSprite2D").play(opponent.boxer + "_stun", 1 + int(opponent.player) * cooldown_speed_up)
 			opponent.planned_hit = ""
 		else:
-			opponent.get_node("AnimatedSprite2D").play(opponent.boxer + "_hurt")
+			opponent.get_node("AnimatedSprite2D").play(opponent.boxer + "_hurt", 1 + int(opponent.player) * cooldown_speed_up)
 		opponent.animation_override = true
 	#light_attack
 	elif $AnimatedSprite2D.animation == boxer + "_light_attack" and $AnimatedSprite2D.frame == 1 and $light_attack_area.overlaps_body(opponent):
 		opponent.health -= strength * opponent.blocking
 		if opponent.get_node("AnimatedSprite2D").animation == opponent.boxer + "_heavy_attack":
-			opponent.get_node("AnimatedSprite2D").play(opponent.boxer + "_stun")
+			opponent.get_node("AnimatedSprite2D").play(opponent.boxer + "_stun", 1 + int(opponent.player) * cooldown_speed_up)
 			opponent.planned_hit = ""
 		else:
 			if opponent.get_node("AnimatedSprite2D").animation == opponent.boxer + "_block":
-				$AnimatedSprite2D.play(boxer + "_stun")
+				$AnimatedSprite2D.play(boxer + "_stun", 1 + int(player) * cooldown_speed_up)
 			else:
-				opponent.get_node("AnimatedSprite2D").play(opponent.boxer + "_hurt")
+				opponent.get_node("AnimatedSprite2D").play(opponent.boxer + "_hurt", 1 + int(opponent.player) * cooldown_speed_up)
 		opponent.animation_override = true
 
 func player_light_attack():

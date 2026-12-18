@@ -9,11 +9,10 @@ var money_gain = 0
 func _ready() -> void:
 	pass # Replace with function body.
 
-
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	if count_up:
-		money_gain += 50 * delta
+		money_gain += money / 2 * delta
 		money_gain_label.text = "+$" + str(int(money_gain))
 		if money_gain >= money:
 			count_up = false
@@ -30,12 +29,11 @@ func end(enemy_max_hp: float, enemy_hp: float, win: bool):
 	else: 
 		$Headder.text = "YOU LOOSE!"
 		$"Sub Text".text = "You're just too bad for this game.\nYou'll have to  \"train\" a bit more for next time."
-	var win_money := 1 if win else 0
-	money = int(enemy_hp / enemy_max_hp * GameManager.current_fight * money_mult + win_money * GameManager.current_fight * money_mult)
+	money = int((1 - enemy_hp / enemy_max_hp) * GameManager.current_fight * money_mult + int(win) * GameManager.current_fight * money_mult)
 	print(money)
 	count_up = true
 	GameManager.player_money += money
-	if GameManager.current_fight < GameManager.max_fights:
+	if win and GameManager.current_fight < GameManager.max_fights:
 		GameManager.current_fight += 1
 
 
