@@ -15,7 +15,7 @@ var health: float = 100
 
 var boxer: String
 var speed: float = SPEED
-var strength: float = 200
+var strength: float = 2
 var direction: float
 var animation: String
 var animation_override: bool
@@ -48,9 +48,9 @@ func _ready() -> void:
 		health = 100 + 20 * GameManager.current_fight
 		strength += difficulty * 3
 		$Timer.start(timer_length)
-		for response in responses.values():
-			for i in response.size():
-				response[i] = lerpf(easy_response[i], response[i], difficulty)	
+		for respons in responses.values():
+			for i in respons.size():
+				respons[i] = lerpf(easy_response[i], respons[i], difficulty)	
 
 func _physics_process(_delta: float) -> void:
 	if player:

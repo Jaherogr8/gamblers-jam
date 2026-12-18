@@ -2,20 +2,14 @@
 
 ## Tasks:
 
-- enemy AI
-  - make it progressively get harder (execute after attack finished, timing delay)
-
-- reward system
-
-- balance game (money)
-
-- implement effects (learn shaders, kb animation, freeze frames, sfx)
-
-- tutorial (new art, ckick through)
-
-- win?
-
-- mobile support (fight buttons)
+-[x] enemy AI
+-[x] make it progressively get harder (execute after attack finished, timing delay)
+-[x] reward system
+-[ ] balance game (money)
+-[ ] ?implement effects (learn shaders, kb animation, freeze frames, sfx)
+-[ ] tutorial (new art, ckick through)
+-[ ] win?
+-[ ] mobile support (fight buttons)
 
 ## Enemy Ai:
 
@@ -25,17 +19,15 @@ Auslöser:
 
   -[x] lerp reaktionshäufigkeit
 
--[ ] Attacke fertig
+-[x] Attacke fertig
 
-  -[ ] lerp nächste attacke
+  -[x] lerp nächste attacke
 
 -[x] Spieler macht etwas
 
   -[x] lerp antwort
 
 -[x] besser -> schneller?
-
-  -[ ] lerp reaktionsgeschwindigkeit
 
 | Auslöser            | forward | back | idle | light_attack | heavy_attack | block |
 | ------------------- | ------- | ---- | ---- | ------------ | ------------ | ----- |
