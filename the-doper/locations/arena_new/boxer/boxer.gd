@@ -15,7 +15,7 @@ var health: float = 100
 
 var boxer: String
 var speed: float = SPEED
-var strength: float = 2
+var strength: float = 200
 var direction: float
 var animation: String
 var animation_override: bool
@@ -46,7 +46,7 @@ func _ready() -> void:
 		#set difficulty
 		block_strength = 0.5 - 0.4 * difficulty
 		health = 100 + 20 * GameManager.current_fight
-		timer_length = 1.1 - difficulty
+		strength += difficulty * 3
 		$Timer.start(timer_length)
 		for response in responses.values():
 			for i in response.size():

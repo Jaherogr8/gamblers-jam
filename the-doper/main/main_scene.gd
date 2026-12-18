@@ -24,12 +24,7 @@ func hover():
 
 func stop_music():
 	$global/menu_music.stop()
-	$global/fight_music.stop()
-
-func fight_music():
-	$global/fight_music.play()
 
 func menu_music():
 	if $global/menu_music.playing == false:
-		$global/fight_music.stop()
 		$global/menu_music.play()

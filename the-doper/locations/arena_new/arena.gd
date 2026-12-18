@@ -23,15 +23,28 @@ func _process(_delta: float) -> void:
 		label.add_theme_color_override("font_color", Color.DARK_GREEN)
 		label.text = "YOU WIN!!!"
 		label.visible = true
+		$CanvasLayer/countdown/Button.visible = true
+		$CanvasLayer/fight_music_main.stop()
+		$CanvasLayer/fight_music_end_cheering.play()
+		$player.process_mode = Node.PROCESS_MODE_DISABLED
+		$enemy.process_mode = Node.PROCESS_MODE_DISABLED
 	if player.health <= 0 and !game_over:
 		game_over = true
 		label.add_theme_color_override("font_color", Color.DARK_RED)
 		label.text = "YOU LOOSE!!!"
 		label.visible = true
+		$CanvasLayer/countdown/Button.visible = true
+		$CanvasLayer/fight_music_main.stop()
+		$CanvasLayer/fight_music_end_booing.play()
+		$player.process_mode = Node.PROCESS_MODE_DISABLED
+		$enemy.process_mode = Node.PROCESS_MODE_DISABLED
 
 func _on_timer_timeout() -> void:
 	$player.process_mode = Node.PROCESS_MODE_INHERIT
 	$enemy.process_mode = Node.PROCESS_MODE_INHERIT
 	$CanvasLayer/countdown/Label.hide()
-	get_tree().current_scene.fight_music()
 	game_running = true
+
+
+func _on_countdown_finished() -> void:
+	$CanvasLayer/fight_music_main.play()
