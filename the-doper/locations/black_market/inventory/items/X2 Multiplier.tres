@@ -7,12 +7,12 @@
 script = ExtResource("1_uctsw")
 name = "X2 Multiplier"
 texture = ExtResource("2_uctsw")
-price = 6
+price = 72
 category = 2
 strength = 2
 info_text = "[font_size=30][b][u]X2 Multiplier[/u][/b][/font_size]
 [table=2]
-[cell][b]Price:[/b]   [/cell][cell]$6[/cell]
+[cell][b]Price:[/b]   [/cell][cell]$72[/cell]
 [cell][b]Category:[/b]   [/cell][cell]Multiplier[/cell]
 [cell][b]Use:[/b]   [/cell][cell]Brews more dopes.[/cell]"
 metadata/_custom_type_script = "uid://ctjqmgl0yaonj"

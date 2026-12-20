@@ -13,8 +13,8 @@ func _on_buttton_pressed(index: int):
 	if GameManager.player_money >= item.price:
 		inv.insert(item)
 		GameManager.player_money -= item.price
+		$AudioStreamPlayer.play()
 	else:
 		$Label.visible = true
 		await get_tree().create_timer(1).timeout
 		$Label.visible = false
-	$AudioStreamPlayer.play()

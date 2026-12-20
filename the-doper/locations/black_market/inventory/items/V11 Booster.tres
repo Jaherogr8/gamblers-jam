@@ -7,12 +7,12 @@
 script = ExtResource("1_lo6qy")
 name = "V11 Booster"
 texture = ExtResource("2_lo6qy")
-price = 10
+price = 999
 category = 3
 strength = 11
 info_text = "[font_size=30][b][u]V11 Booster[/u][/b][/font_size]
 [table=2]
-[cell][b]Price:[/b]   [/cell][cell]$10[/cell]
+[cell][b]Price:[/b]   [/cell][cell]$999[/cell]
 [cell][b]Category:[/b]   [/cell][cell]Booster[/cell]
 [cell][b]Use:[/b]   [/cell][cell]Makes doping more effective.[/cell]"
 metadata/_custom_type_script = "uid://ctjqmgl0yaonj"

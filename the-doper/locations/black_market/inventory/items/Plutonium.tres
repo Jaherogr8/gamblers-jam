@@ -7,11 +7,11 @@
 script = ExtResource("1_8md53")
 name = "Plutonium"
 texture = ExtResource("2_8md53")
-price = 14
+price = 28
 category = 1
 info_text = "[font_size=30][b][u]Plutonium[/u][/b][/font_size]
 [table=2]
-[cell][b]Price:[/b]   [/cell][cell]$14[/cell]
+[cell][b]Price:[/b]   [/cell][cell]$28[/cell]
 [cell][b]Category:[/b]   [/cell][cell]Brewing Ingredient[/cell]
 [cell][u]+ White Powder:[/u]   [/cell] [cell]Strong Hit Chance[/cell]
 [cell][u]+ Blue Leaf:[/u]   [/cell][cell]Cooldown[/cell]

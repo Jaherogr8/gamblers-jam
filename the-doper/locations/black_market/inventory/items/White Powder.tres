@@ -7,11 +7,11 @@
 script = ExtResource("1_eldm1")
 name = "White Powder"
 texture = ExtResource("2_eldm1")
-price = 11
+price = 21
 category = 1
 info_text = "[font_size=30][b][u]White Powder[/u][/b][/font_size]
 [table=2]
-[cell][b]Price:[/b]   [/cell][cell]$11[/cell]
+[cell][b]Price:[/b]   [/cell][cell]$21[/cell]
 [cell][b]Category:[/b]   [/cell][cell]Brewing Ingredient[/cell]
 [cell][u]+ Blue Leaf:[/u]   [/cell] [cell]Speed[/cell]
 [cell][u]+ Weird Chemical:[/u]   [/cell] [cell]Resistance[/cell]

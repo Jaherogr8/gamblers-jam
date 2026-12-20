@@ -7,11 +7,11 @@
 script = ExtResource("1_pjn5o")
 name = "Weird Chemical"
 texture = ExtResource("2_pjn5o")
-price = 13
+price = 31
 category = 1
 info_text = "[font_size=30][b][u]Weird Chemical[/u][/b][/font_size]
 [table=2]
-[cell][b]Price:[/b]   [/cell][cell]$13[/cell]
+[cell][b]Price:[/b]   [/cell][cell]$31[/cell]
 [cell][b]Category:[/b]   [/cell][cell]Brewing Ingredient[/cell]
 [cell][u]+ White Powder:[/u]   [/cell] [cell]Resistance[/cell]
 [cell][u]+ Blue Leaf:[/u]   [/cell] [cell]Block Percentage[/cell]

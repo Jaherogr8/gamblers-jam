@@ -7,11 +7,11 @@
 script = ExtResource("1_xd5xb")
 name = "Blue Leaf"
 texture = ExtResource("2_xd5xb")
-price = 12
+price = 24
 category = 1
 info_text = "[font_size=30][b][u]Blue Leaf[/u][/b][/font_size]
 [table=2]
-[cell][b]Price:[/b]   [/cell][cell]$12[/cell]
+[cell][b]Price:[/b]   [/cell][cell]$24[/cell]
 [cell][b]Category:[/b]   [/cell][cell]Brewing Ingredient[/cell]
 [cell][u]+ White Powder:[/u]   [/cell] [cell]Speed[/cell]
 [cell][u]+ Weird Chemical:[/u]   [/cell] [cell]Block Percentage[/cell]
