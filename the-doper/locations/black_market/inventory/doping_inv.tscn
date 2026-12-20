@@ -4,6 +4,9 @@
 [ext_resource type="PackedScene" uid="uid://bygsnifelm4ay" path="res://locations/black_market/inventory/Inv_UI_Slot.tscn" id="2_6fgam"]
 [ext_resource type="Texture2D" uid="uid://cd22f4ulfuuux" path="res://locations/black_market/inventory/art/inventory head.png" id="3_gwm28"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jtxvm"]
+bg_color = Color(0, 0, 0, 1)
+
 [node name="doping_inv" type="Control" unique_id=25341911]
 layout_mode = 3
 anchors_preset = 15
@@ -23,7 +26,7 @@ offset_bottom = 199.0
 [node name="HBoxContainer" type="HBoxContainer" parent="ScrollContainer" unique_id=624981218]
 layout_mode = 2
 
-[node name="Slot" parent="ScrollContainer/HBoxContainer" unique_id=7599683 instance=ExtResource("2_6fgam")]
+[node name="Slot" parent="ScrollContainer/HBoxContainer" unique_id=7599683 groups=["tutorial"] instance=ExtResource("2_6fgam")]
 layout_mode = 2
 
 [node name="Slot2" parent="ScrollContainer/HBoxContainer" unique_id=1276371518 instance=ExtResource("2_6fgam")]
@@ -88,3 +91,14 @@ scale = Vector2(0.65, 0.65)
 texture = ExtResource("3_gwm28")
 expand_mode = 1
 stretch_mode = 4
+
+[node name="Label" type="Label" parent="Sprite2D" unique_id=1143149483]
+layout_mode = 0
+offset_left = 140.00005
+offset_top = 3.0769339
+offset_right = 221.15685
+offset_bottom = 26.076935
+scale = Vector2(1.6086758, 1.6347448)
+theme_override_styles/normal = SubResource("StyleBoxFlat_jtxvm")
+text = "Dopes"
+horizontal_alignment = 2

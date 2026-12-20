@@ -47,4 +47,28 @@ Auslöser:
 
 ## Tutorial:
 
-1.:
+1:
+
+Welcome to the Doper.
+
+Your Goal is to get good at boxing except after 7 years you still suck.
+
+Open the Blackmarket to continue...
+
+2:
+
+This is why you buy Items from this handsome totally not shady man.
+
+Verry legal btw. 
+
+Scroll through the menu and buy yourself a Flask, Weird Chemical and Plutonium and then come to the Lab!
+
+3:
+
+Here you can use the good stuff you just bought and make your own shurely not banned DOPES with various Amount (Multiplier), Strength (Booster) and Effects (Ingredients) 
+
+Test it out, put the result into the top inventory and return to Home.
+
+4:
+
+Here you then drag it intot your selection to use it in the next round, and click fight to start the fair battle. In the arena, you use A and D to navigatte left and right, J to block, K for a light attack and L for a heavy attack (Or activate mobile support in the top right). Always remember: block against light, light against heavy and heavy against block. Now GOOD LUCK.
