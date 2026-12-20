@@ -2,9 +2,13 @@
 
 [ext_resource type="PackedScene" uid="uid://d2b2kqi35elss" path="res://locations/home/home_screen.tscn" id="1_8p0yu"]
 [ext_resource type="Script" uid="uid://gsels61a7d8n" path="res://main/main_scene.gd" id="1_wqact"]
+[ext_resource type="Script" uid="uid://b38i8vwfefogx" path="res://main/tutorial_dialogue.gd" id="3_m3hh0"]
 [ext_resource type="Script" uid="uid://cy4jiqsbhn1el" path="res://shared/objects/info_text.gd" id="3_wqact"]
 [ext_resource type="AudioStream" uid="uid://brrnre5ix5f86" path="res://shared/sfx/hover.wav" id="4_xc8me"]
 [ext_resource type="AudioStream" uid="uid://cbmwd63cy7bg6" path="res://shared/music/backgroundmusicmaster-elevator-jazz-loop-431352.mp3" id="5_m3hh0"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jtxvm"]
+bg_color = Color(0.1882353, 0.1882353, 0.1882353, 0.80784315)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8mjr4"]
 bg_color = Color(0, 0, 0, 0.6627451)
@@ -21,8 +25,23 @@ home = ExtResource("1_8p0yu")
 [node name="Container" type="Node" parent="." unique_id=750802507]
 process_mode = 1
 
+[node name="tutorial_dialogue" type="Control" parent="." unique_id=1200937412]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+script = ExtResource("3_m3hh0")
+
+[node name="Label" type="RichTextLabel" parent="tutorial_dialogue" unique_id=872371162]
+layout_mode = 0
+offset_top = 608.0
+offset_right = 1920.0
+offset_bottom = 1080.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_jtxvm")
+
 [node name="global" type="CanvasLayer" parent="." unique_id=948123650]
-layer = 255
+layer = 127
 
 [node name="info_text" type="RichTextLabel" parent="global" unique_id=131217249]
 visible = false

@@ -17,6 +17,7 @@ func _ready() -> void:
 	for slot in slots:
 		slot.mouse_entered.connect(_on_mouse_entered.bind(slot))
 		slot.mouse_exited.connect(_on_mouse_exited)
+	$CheckButton.button_pressed = GameManager.mobile_support
 
 func _on_inventory_ui_clicked_on_ingredient(inv_slot: InvSlot, inv: Inv) -> void:
 	var temp = item_in_hand
@@ -61,6 +62,7 @@ func _on_prep_strength_pressed() -> void:
 			$item_hand.texture = item_in_hand.texture
 		else:
 			$item_hand.texture = null
+		GameManager.tutorial_ready = prep_strength != null
 
 func _on_prep_resistance_pressed() -> void:
 	if !item_in_hand or item_in_hand and item_in_hand.name == "resistance":
@@ -129,6 +131,7 @@ func _on_prep_strong_hit_chance_pressed() -> void:
 
 func _on_menu_entered(location: String) -> void:
 	if location != "res://locations/arena_new/arena.tscn":
+		GameManager.tutorial_ready = false
 		dopings.insert(prep_block_percentage)
 		dopings.insert(prep_cooldown)
 		dopings.insert(prep_resistance)
@@ -179,3 +182,7 @@ func _on_button_pressed() -> void:
 
 func _on_this_mouse_entered() -> void:
 	get_tree().current_scene.get_node("global/AudioStreamPlayer").play()
+
+
+func _on_check_button_toggled(toggled_on: bool) -> void:
+	GameManager.mobile_support = toggled_on

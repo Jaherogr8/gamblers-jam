@@ -3,16 +3,20 @@ extends Node
 @export var home: PackedScene
 var current: Node
 var arena: String = "res://locations/arena_new/arena.tscn"
+@onready var menu_music: AudioStreamPlayer = $global/menu_music
+@onready var tutorial_dialogue: Control = $tutorial_dialogue
 
 func _ready() -> void:
 	change_scene("res://locations/home/home_screen.tscn")
 	$global/menu_music.play()
 	
 func change_scene(path: String) -> void:
+	tutorial_dialogue.next(path)
 	if path == arena:
-		stop_music()
+		$global/menu_music.stop()
 	else:
-		menu_music()
+		if !menu_music.playing:
+			$global/menu_music.play()
 	if current:
 		$Container.remove_child(current)
 		current.queue_free()
@@ -21,10 +25,3 @@ func change_scene(path: String) -> void:
 
 func hover():
 	$global/AudioStreamPlayer.play()
-
-func stop_music():
-	$global/menu_music.stop()
-
-func menu_music():
-	if $global/menu_music.playing == false:
-		$global/menu_music.play()

@@ -20,16 +20,8 @@ func _process(_delta: float) -> void:
 	
 	if enemy.health <= 0 and !game_over:
 		gameover(true)
-		#label.add_theme_color_override("font_color", Color.DARK_GREEN)
-		#label.text = "YOU WIN!!!"
-		#label.visible = true
-		#$CanvasLayer/countdown/Button.visible = true
 	if player.health <= 0 and !game_over:
 		gameover(false)
-		#label.add_theme_color_override("font_color", Color.DARK_RED)
-		#label.text = "YOU LOOSE!!!"
-		#label.visible = true
-		#$CanvasLayer/countdown/Button.visible = true
 
 
 func _physics_process(delta: float) -> void:

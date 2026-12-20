@@ -280,6 +280,15 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_1do57")
 theme_override_styles/hover = SubResource("StyleBoxFlat_hpsyb")
 text = "Exit"
 
+[node name="CheckButton" type="CheckButton" parent="." unique_id=189486191]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 112.0
+offset_right = 102.0
+offset_bottom = 143.0
+scale = Vector2(2, 2)
+text = "Mobile"
+
 [connection signal="menu_entered" from="Labarotory_Button" to="." method="_on_menu_entered"]
 [connection signal="mouse_entered" from="Labarotory_Button" to="." method="_on_this_mouse_entered"]
 [connection signal="pressed" from="Labarotory_Button" to="Labarotory_Button" method="_on_pressed"]
@@ -298,3 +307,4 @@ text = "Exit"
 [connection signal="pressed" from="prep/prep_strong_hit_chance" to="." method="_on_prep_strong_hit_chance_pressed"]
 [connection signal="mouse_entered" from="exit" to="." method="_on_this_mouse_entered"]
 [connection signal="pressed" from="exit" to="." method="_on_button_pressed"]
+[connection signal="toggled" from="CheckButton" to="." method="_on_check_button_toggled"]

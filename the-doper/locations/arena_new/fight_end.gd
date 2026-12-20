@@ -12,7 +12,7 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	if count_up:
-		money_gain += money / 2 * delta
+		money_gain += float(money) / 2 * delta
 		money_gain_label.text = "+$" + str(int(money_gain))
 		if money_gain >= money:
 			count_up = false

@@ -102,7 +102,7 @@ func heavy_attack():
 	if !animation_override and planned_hit == "heavy_attack":
 		if player:
 			opponent.player_heavy_attack()
-		speed = 0
+		speed = 0.1
 		$AnimatedSprite2D.play(boxer + "_heavy_attack")
 		animation_override = true
 		planned_hit = ""

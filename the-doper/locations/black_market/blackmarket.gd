@@ -9,6 +9,10 @@ func _ready() -> void:
 		buttons[i].pressed.connect(_on_buttton_pressed.bind(i))
 
 func _on_buttton_pressed(index: int):
+	if GameManager.tutorial_bought[index] and GameManager.tutorial:
+		return
+	else:
+		GameManager.tutorial_bought[index] = true
 	var item = items.get(index)
 	if GameManager.player_money >= item.price:
 		inv.insert(item)
