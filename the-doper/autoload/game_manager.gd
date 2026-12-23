@@ -21,7 +21,7 @@ var strong_hit_percentage: int = 0
 var invincible = false
 var stun_time : float = 0.1
 
-var tutorial: bool = true
+var tutorial: bool = false
 var tutorial_ready: bool = false
 var tutorial_bought: Array[bool] = [false, true, true, true, true, true, true, true, false, false]
 var tutorial_brewed: bool = false

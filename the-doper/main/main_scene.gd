@@ -5,6 +5,8 @@ var current: Node
 var arena: String = "res://locations/arena_new/arena.tscn"
 @onready var menu_music: AudioStreamPlayer = $global/menu_music
 @onready var tutorial_dialogue: Control = $tutorial_dialogue
+@onready var click_sound: AudioStreamPlayer = $global/click
+@onready var hover_sound: AudioStreamPlayer = $global/hover
 
 func _ready() -> void:
 	change_scene("res://locations/home/home_screen.tscn")
@@ -44,4 +46,7 @@ func change_scene(path: String) -> void:
 	$Container.add_child(current)
 
 func hover():
-	$global/AudioStreamPlayer.play()
+	hover_sound.play()
+
+func click():
+	click_sound.play()

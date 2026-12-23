@@ -63,6 +63,8 @@
 [ext_resource type="Texture2D" uid="uid://dhbhfxdunfdug" path="res://shared/player/finished_walk_frame0005.png" id="49_oqq7n"]
 [ext_resource type="Texture2D" uid="uid://bek4hwvcxo8bk" path="res://shared/player/finished_walk_frame0006.png" id="50_ukkx0"]
 [ext_resource type="Texture2D" uid="uid://doycuh5u4x5uu" path="res://shared/player/finished_walk_frame0007.png" id="51_v88i8"]
+[ext_resource type="AudioStream" uid="uid://buta5fe5xex78" path="res://shared/sfx/punch.mp3" id="64_r56y1"]
+[ext_resource type="AudioStream" uid="uid://b8pnwxs0ulcga" path="res://shared/sfx/heavy_attack.mp3" id="65_le2r8"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_jtxvm"]
 radius = 181.00002
@@ -415,6 +417,12 @@ scale = Vector2(1.4000057, 0.9999995)
 shape = SubResource("RectangleShape2D_jtxvm")
 
 [node name="Timer" type="Timer" parent="." unique_id=1211036321]
+
+[node name="light_attack" type="AudioStreamPlayer" parent="." unique_id=1302979411]
+stream = ExtResource("64_r56y1")
+
+[node name="heavy_attack" type="AudioStreamPlayer" parent="." unique_id=1277490697]
+stream = ExtResource("65_le2r8")
 
 [connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animation_finished"]
 [connection signal="frame_changed" from="AnimatedSprite2D" to="." method="_on_frame_changed"]

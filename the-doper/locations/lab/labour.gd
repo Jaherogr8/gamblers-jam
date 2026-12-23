@@ -13,6 +13,7 @@ var out_c: InvItem
 
 @onready var info_text: RichTextLabel = get_tree().current_scene.get_node("global/info_text")
 @onready var slots: Array = $brewing_stand.get_children()
+@onready var brew_sound: AudioStreamPlayer = $brew_sound
 
 var white_powder: InvItem = preload("res://locations/black_market/inventory/items/White Powder.tres")
 var leaf: InvItem = preload("res://locations/black_market/inventory/items/Blue Leaf.tres")
@@ -80,7 +81,7 @@ func _on_brew_pressed() -> void:
 		out_c = result
 		$brewing_stand/Out_c/TextureRect.texture = output.texture
 		i -= 1
-
+	brew_sound.play()
 	clear_input()
 	
 func clear_input():
@@ -246,6 +247,7 @@ func _on_back_button_pressed() -> void:
 			inventory.insert(item_in_hand)
 		else:
 			dopings.insert(item_in_hand)
+	get_tree().current_scene.click()
 	get_tree().current_scene.change_scene("res://locations/home/home_screen.tscn")
 	
 func _on_mouse_entered(node: Node):
@@ -274,7 +276,7 @@ func _on_mouse_entered(node: Node):
 		info_text.reset_size()
 		info_text.visible = true
 	
-	get_tree().current_scene.get_node("global/AudioStreamPlayer").play()
+	get_tree().current_scene.hover()
 
 func _on_mouse_exited():
 		info_text.visible = false

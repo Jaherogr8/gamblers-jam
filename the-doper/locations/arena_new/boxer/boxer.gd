@@ -8,6 +8,9 @@ var timer_length: float = 1
 var in_range: bool = false
 var reaction_time: float = 0.6
 
+@onready var light_attack_sound: AudioStreamPlayer = $light_attack
+@onready var heavy_attack_sound: AudioStreamPlayer = $heavy_attack
+
 @export var player: bool
 @export var opponent: Boxer
 
@@ -132,6 +135,7 @@ func _on_frame_changed() -> void:
 	#heavy_attack
 	if $AnimatedSprite2D.animation == boxer + "_heavy_attack" and $AnimatedSprite2D.frame == 5 and $heavy_attack_area.overlaps_body(opponent):
 		opponent.health -= strength * (1 + opponent.blocking) * 1.5
+		heavy_attack_sound.play()
 		if opponent.get_node("AnimatedSprite2D").animation == opponent.boxer + "_block":
 			opponent.get_node("AnimatedSprite2D").play(opponent.boxer + "_stun", 1 + int(opponent.player) * cooldown_speed_up)
 			opponent.planned_hit = ""
@@ -141,6 +145,7 @@ func _on_frame_changed() -> void:
 	#light_attack
 	elif $AnimatedSprite2D.animation == boxer + "_light_attack" and $AnimatedSprite2D.frame == 1 and $light_attack_area.overlaps_body(opponent):
 		opponent.health -= strength * opponent.blocking
+		light_attack_sound.play()
 		if opponent.get_node("AnimatedSprite2D").animation == opponent.boxer + "_heavy_attack":
 			opponent.get_node("AnimatedSprite2D").play(opponent.boxer + "_stun", 1 + int(opponent.player) * cooldown_speed_up)
 			opponent.planned_hit = ""
