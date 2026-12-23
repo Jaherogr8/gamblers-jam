@@ -41,6 +41,7 @@ func _ready() -> void:
 		strength += GameManager.strength
 		block_strength = 0.4 - 0.1 * GameManager.block_percentage
 		SPEED += 200 * GameManager.speed
+		speed = SPEED
 	else:
 		$AnimatedSprite2D.animation = "enemy_idle"
 		boxer = "enemy"
@@ -102,7 +103,7 @@ func heavy_attack():
 	if !animation_override and planned_hit == "heavy_attack":
 		if player:
 			opponent.player_heavy_attack()
-		speed = 0.1
+		speed *= 0.2
 		$AnimatedSprite2D.play(boxer + "_heavy_attack")
 		animation_override = true
 		planned_hit = ""

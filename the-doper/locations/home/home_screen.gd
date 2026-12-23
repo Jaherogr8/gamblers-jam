@@ -128,8 +128,10 @@ func _on_prep_strong_hit_chance_pressed() -> void:
 		else:
 			$item_hand.texture = null
 
-
 func _on_menu_entered(location: String) -> void:
+	if GameManager.tutorial:
+		get_tree().current_scene.change_scene(location)
+		return
 	if location != "res://locations/arena_new/arena.tscn":
 		GameManager.tutorial_ready = false
 		dopings.insert(prep_block_percentage)
@@ -175,14 +177,11 @@ func _on_mouse_entered(node: Node):
 func _on_mouse_exited():
 	info_text.visible = false
 
-
 func _on_button_pressed() -> void:
 	get_tree().quit()
 
-
 func _on_this_mouse_entered() -> void:
 	get_tree().current_scene.get_node("global/AudioStreamPlayer").play()
-
 
 func _on_check_button_toggled(toggled_on: bool) -> void:
 	GameManager.mobile_support = toggled_on

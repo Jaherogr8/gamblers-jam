@@ -42,7 +42,9 @@ func _on_brew_pressed() -> void:
 		await get_tree().create_timer(1).timeout
 		$Label.visible = false
 		return
-		
+	elif GameManager.tutorial:
+		GameManager.tutorial_brewed = true
+	
 	if inputs.has(white_powder) and inputs.has(leaf):
 		output = speed
 	elif inputs.has(plutonium) and inputs.has(chem):
@@ -104,8 +106,6 @@ func _on_inventory_ui_clicked_on_ingredient(inv_slot: InvSlot, inv: Inv) -> void
 		$item_hand.texture = null
 	if temp:
 		inv.insert(temp)
-
-
 
 func _on_ingredient_a_pressed() -> void:
 	if item_in_hand == null or item_in_hand.category == 1:
@@ -219,8 +219,9 @@ func _on_out_c_pressed() -> void:
 		else:
 			$item_hand.texture = null
 
-
 func _on_back_button_pressed() -> void:
+	if GameManager.tutorial and !GameManager.tutorial_brewed:
+		return
 	inventory.insert(ingredient_a)
 	inventory.insert(ingredient_b)
 	inventory.insert(booster)
@@ -248,6 +249,7 @@ func _on_back_button_pressed() -> void:
 	get_tree().current_scene.change_scene("res://locations/home/home_screen.tscn")
 	
 func _on_mouse_entered(node: Node):
+	
 	var current: InvItem
 	
 	if node == $brewing_stand/Ingredient_a:
@@ -273,5 +275,6 @@ func _on_mouse_entered(node: Node):
 		info_text.visible = true
 	
 	get_tree().current_scene.get_node("global/AudioStreamPlayer").play()
+
 func _on_mouse_exited():
 		info_text.visible = false

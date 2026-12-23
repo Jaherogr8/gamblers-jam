@@ -1,8 +1,0 @@
-[gd_scene format=3 uid="uid://b7ygf5fckqaym"]
-
-[node name="Camera2D" type="Camera2D" unique_id=506963823]
-z_index = 5
-process_callback = 0
-position_smoothing_enabled = true
-drag_vertical_enabled = true
-drag_horizontal_offset = -0.11

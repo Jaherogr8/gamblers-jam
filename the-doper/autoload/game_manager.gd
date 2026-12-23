@@ -24,5 +24,7 @@ var stun_time : float = 0.1
 var tutorial: bool = true
 var tutorial_ready: bool = false
 var tutorial_bought: Array[bool] = [false, true, true, true, true, true, true, true, false, false]
+var tutorial_brewed: bool = false
+var tutorial_step: int = 0
 
 var mobile_support: bool = false

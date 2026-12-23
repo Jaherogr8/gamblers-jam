@@ -26,7 +26,6 @@ home = ExtResource("1_8p0yu")
 process_mode = 1
 
 [node name="tutorial_dialogue" type="Control" parent="." unique_id=1200937412]
-visible = false
 layout_mode = 3
 anchors_preset = 0
 offset_right = 1920.0
@@ -35,10 +34,23 @@ script = ExtResource("3_m3hh0")
 
 [node name="Label" type="RichTextLabel" parent="tutorial_dialogue" unique_id=872371162]
 layout_mode = 0
-offset_top = 608.0
+offset_top = 802.0
 offset_right = 1920.0
 offset_bottom = 1080.0
+theme_override_font_sizes/normal_font_size = 32
 theme_override_styles/normal = SubResource("StyleBoxFlat_jtxvm")
+bbcode_enabled = true
+
+[node name="Label2" type="Label" parent="tutorial_dialogue" unique_id=745021983]
+layout_mode = 0
+offset_left = 1828.0
+offset_top = 1012.0
+offset_right = 1921.0
+offset_bottom = 1100.0
+theme_override_font_sizes/font_size = 64
+text = "→"
+horizontal_alignment = 2
+vertical_alignment = 2
 
 [node name="global" type="CanvasLayer" parent="." unique_id=948123650]
 layer = 127
@@ -64,3 +76,5 @@ pitch_scale = 4.0
 stream = ExtResource("5_m3hh0")
 volume_db = -10.0
 parameters/looping = true
+
+[connection signal="gui_input" from="tutorial_dialogue" to="tutorial_dialogue" method="_on_gui_input"]
