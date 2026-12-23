@@ -148,6 +148,7 @@ func _on_menu_entered(location: String) -> void:
 		GameManager.block_percentage = prep_block_percentage.strength if prep_block_percentage else 0
 		GameManager.strong_hit_percentage = prep_strong_hit_chance.strength if prep_strong_hit_chance else 0
 	dopings.insert(item_in_hand)
+	get_tree().current_scene.click()
 	get_tree().current_scene.change_scene(location)
 	
 func _on_mouse_entered(node: Node):
@@ -172,16 +173,19 @@ func _on_mouse_entered(node: Node):
 		info_text.reset_size()
 		info_text.visible = true
 	
-	get_tree().current_scene.get_node("global/AudioStreamPlayer").play()
+	get_tree().current_scene.hover()
 
 func _on_mouse_exited():
 	info_text.visible = false
 
 func _on_button_pressed() -> void:
+	get_tree().current_scene.click()
+	await get_tree().create_timer(0.1).timeout
 	get_tree().quit()
 
 func _on_this_mouse_entered() -> void:
-	get_tree().current_scene.get_node("global/AudioStreamPlayer").play()
+	get_tree().current_scene.hover()
 
 func _on_check_button_toggled(toggled_on: bool) -> void:
 	GameManager.mobile_support = toggled_on
+	get_tree().current_scene.click()

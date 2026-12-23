@@ -39,3 +39,7 @@ func end(enemy_max_hp: float, enemy_hp: float, win: bool):
 
 func _on_button_pressed() -> void:
 	get_tree().current_scene.change_scene("res://locations/home/home_screen.tscn")
+
+
+func _on_button_mouse_entered() -> void:
+	get_tree().current_scene.hover()

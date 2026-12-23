@@ -307,4 +307,5 @@ text = "Mobile"
 [connection signal="pressed" from="prep/prep_strong_hit_chance" to="." method="_on_prep_strong_hit_chance_pressed"]
 [connection signal="mouse_entered" from="exit" to="." method="_on_this_mouse_entered"]
 [connection signal="pressed" from="exit" to="." method="_on_button_pressed"]
+[connection signal="mouse_entered" from="CheckButton" to="." method="_on_this_mouse_entered"]
 [connection signal="toggled" from="CheckButton" to="." method="_on_check_button_toggled"]

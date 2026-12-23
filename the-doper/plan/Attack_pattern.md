@@ -12,7 +12,7 @@
 
 - [ ] ?implement effects (learn shaders, kb animation, freeze frames, sfx)
 
-- [ ] tutorial (new art, ckick through)
+- [x] tutorial (new art, ckick through)
 
 - [ ] win?
 

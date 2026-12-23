@@ -7,6 +7,7 @@
 [ext_resource type="Resource" uid="uid://b6fyrygh8jfqm" path="res://locations/black_market/inventory/dopings.tres" id="3_jxcp3"]
 [ext_resource type="Script" uid="uid://c2yxl1wj70lc7" path="res://locations/lab/item_hand.gd" id="5_16eib"]
 [ext_resource type="PackedScene" uid="uid://cycv8xb7afogt" path="res://locations/black_market/inventory/doping_inv.tscn" id="7_7ebxr"]
+[ext_resource type="AudioStream" uid="uid://bumbplgt7ie3b" path="res://shared/sfx/brew.mp3" id="7_acp8k"]
 [ext_resource type="Texture2D" uid="uid://b02jkae0pqy8n" path="res://shared/backgrounds/LAB.png" id="8_4bi10"]
 
 [node name="laboratory" type="Control" unique_id=145478198]
@@ -182,6 +183,9 @@ offset_bottom = 748.0
 theme_override_font_sizes/font_size = 80
 text = "brew"
 metadata/_edit_use_anchors_ = true
+
+[node name="brew_sound" type="AudioStreamPlayer" parent="." unique_id=152266175]
+stream = ExtResource("7_acp8k")
 
 [node name="doping_inv" parent="." unique_id=25341911 instance=ExtResource("7_7ebxr")]
 layout_mode = 1

@@ -21,7 +21,6 @@ func _on_sprite_2d_mouse_entered() -> void:
 		info_text.text = item.info_text
 		info_text.reset_size()
 		info_text.visible = true
-	get_tree().current_scene.get_node(\"global/AudioStreamPlayer\").play()
 
 func _on_sprite_2d_mouse_exited() -> void:
 	info_text.visible = false
